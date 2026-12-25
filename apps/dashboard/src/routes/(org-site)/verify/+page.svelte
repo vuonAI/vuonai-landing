@@ -72,13 +72,13 @@
 
 <svelte:head>
   <meta name="robots" content="noindex, nofollow" />
-  <title>{titleText} · {data.org?.name ?? 'ClassroomIO'}</title>
+  <title>{titleText} · {data.org?.name ?? 'VuonAI'}</title>
 </svelte:head>
 
 <LandingThemeScope theme={data.theme}>
   {#if NavComponent}
     <NavComponent
-      orgName={data.org?.name ?? 'ClassroomIO'}
+      orgName={data.org?.name ?? 'VuonAI'}
       logoUrl={data.org?.avatarUrl ?? undefined}
       navItems={data.navItems}
       {authAction}

@@ -17,7 +17,7 @@
   const canCreateZap = $derived($isOrgAdmin === true && !isSelfHosted && $hasPublicApiAccess);
 </script>
 
-<svelte:head><title>{t.get(`${T}.page_title`)} - ClassroomIO</title></svelte:head>
+<svelte:head><title>{t.get(`${T}.page_title`)} - VuonAI</title></svelte:head>
 <Page.Header>
   <Page.HeaderContent>
     <Page.Title>{$t(`${T}.page_title`)}</Page.Title>

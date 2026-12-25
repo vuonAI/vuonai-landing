@@ -95,7 +95,7 @@
 </script>
 
 <svelte:head>
-  <title>{pageTitle || $t('org_navigation.learning_paths')} - ClassroomIO</title>
+  <title>{pageTitle || $t('org_navigation.learning_paths')} - VuonAI</title>
 </svelte:head>
 
 {#if mode === 'loading' || accessState === 'loading'}

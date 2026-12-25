@@ -33,16 +33,16 @@ describe('Zapier Workflow Element', () => {
     });
   });
 
-  it('uses ClassroomIO as the last name of a one-word name so Zapier still offers quick account creation', () => {
+  it('uses VuonAI as the last name of a one-word name so Zapier still offers quick account creation', () => {
     expect(getZapierSignUp({ fullname: 'Ada', email: 'ada@example.org' })).toEqual({
       email: 'ada@example.org',
       firstName: 'Ada',
-      lastName: 'ClassroomIO'
+      lastName: 'VuonAI'
     });
     expect(getZapierSignUp({ fullname: ' ada.lovelace ', email: 'ada.lovelace@example.org' })).toEqual({
       email: 'ada.lovelace@example.org',
       firstName: 'ada.lovelace',
-      lastName: 'ClassroomIO'
+      lastName: 'VuonAI'
     });
   });
 

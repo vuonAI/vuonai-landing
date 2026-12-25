@@ -7,12 +7,12 @@ import { resolveOrgSiteOgImageUrl } from '$lib/utils/functions/org-site-og-url';
 
 const isSelfHosted = PUBLIC_IS_SELFHOSTED === 'true';
 
-const DEFAULT_TITLE = 'ClassroomIO | AI-Native Customer Education Platform';
+const DEFAULT_TITLE = 'VuonAI | Nơi gieo hạt kỹ năng AI';
 const DEFAULT_DESCRIPTION =
-  'ClassroomIO is an AI-native customer education platform. Build training once, enroll customers and sync progress to your CRM.';
-const CLOUD_OG_IMAGE = 'https://classroomio.com/og/classroomio.png';
-const CLOUD_OG_IMAGE_ALT = 'ClassroomIO, the AI-native customer education platform';
-const CLOUD_OG_IMAGE_DETAILS = { width: 1200, height: 630, type: 'image/png' };
+  'VuonAI dạy kỹ năng AI cho sinh viên, người đi làm và doanh nghiệp. Học đến đâu, làm được đến đó: mỗi chặng học kết thúc bằng một sản phẩm thật.';
+const CLOUD_OG_IMAGE = 'https://vuonai.com/og-image.jpg';
+const CLOUD_OG_IMAGE_ALT = 'VuonAI, nơi gieo hạt kỹ năng AI';
+const CLOUD_OG_IMAGE_DETAILS = { width: 1200, height: 630, type: 'image/jpeg' };
 const ORG_OG_WIDTH = 1200;
 const ORG_OG_HEIGHT = 630;
 
@@ -107,7 +107,7 @@ export async function getBaseMetaTags(url: URL, orgSiteInfo: OrgSiteInfo): Promi
     orgMeta?.siteName ||
     publicEnv.PUBLIC_APP_TITLE?.trim() ||
     (isSelfHosted && orgSiteInfo.org?.name ? orgSiteInfo.org.name : null) ||
-    'ClassroomIO';
+    'VuonAI';
 
   const ogImageUrl = await resolveOgImageUrl(url, orgSiteInfo);
   const usesDynamicOrgOg =

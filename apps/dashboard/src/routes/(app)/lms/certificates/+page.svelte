@@ -5,7 +5,7 @@
 </script>
 
 <svelte:head>
-  <title>Certificates - ClassroomIO</title>
+  <title>Certificates - VuonAI</title>
 </svelte:head>
 
 <Page.Root class="w-full">

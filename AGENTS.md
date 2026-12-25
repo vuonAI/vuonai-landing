@@ -1,6 +1,6 @@
 # Hướng dẫn cho agent
 
-Repo này là website giới thiệu của VuonAI, nằm ở `apps/website`. Đọc `README.md` trước để biết cấu trúc và nơi sửa nội dung.
+Repo này gồm website giới thiệu của VuonAI ở `apps/website` và phần quản lý khóa học (`apps/dashboard`, `apps/api`, `apps/jobs`, `packages/db`). Đọc `README.md` trước để biết cấu trúc, cách chạy và nơi sửa nội dung. Các quy tắc giao diện bên dưới áp dụng cho website.
 
 ## Quy tắc làm việc
 

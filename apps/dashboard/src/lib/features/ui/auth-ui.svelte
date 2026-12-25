@@ -107,8 +107,8 @@
     <Card.Root class="ui:notch-cutout w-full shadow-none">
       {#if !showOnlyContent || showLogo}
         <Card.Header class="flex flex-col items-center gap-4">
-          <a href={resolve(ROUTE.HOME, {})} class="inline-flex" aria-label={brandName ? brandName : 'ClassroomIO'}>
-            <BrandLogo src={brandAvatarUrl} alt={brandName ? brandName : 'ClassroomIO'} />
+          <a href={resolve(ROUTE.HOME, {})} class="inline-flex" aria-label={brandName ? brandName : 'VuonAI'}>
+            <BrandLogo src={brandAvatarUrl} alt={brandName ? brandName : 'VuonAI'} />
           </a>
 
           {#if !showOnlyContent}

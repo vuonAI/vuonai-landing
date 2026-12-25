@@ -18,9 +18,7 @@
 
   const hasSetupError = $derived(!appInitApi.loading && !!appInitApi.error);
 
-  const pageTitle = $derived(
-    data.isOrgSite && data.org ? data.org.name : 'ClassroomIO | AI-Native Customer Education Platform'
-  );
+  const pageTitle = $derived(data.isOrgSite && data.org ? data.org.name : 'VuonAI | Nơi gieo hạt kỹ năng AI');
 
   const authAction = $derived(
     resolveOrgLandingAuthAction({

@@ -123,7 +123,7 @@ export function hasPolarBillingCustomer(context: Pick<DowngradeContext, 'provide
 /**
  * How an admin of a paid primary organization moves to a lower plan or to Free: always through the Polar billing
  * portal when the org has a Polar customer, even on a plan granted by hand. Only an org with no Polar customer at all
- * is managed by ClassroomIO, so support makes the change. `none` means there is nothing to offer: the org is already
+ * is managed by VuonAI, so support makes the change. `none` means there is nothing to offer: the org is already
  * on Free, or the viewer cannot manage billing here.
  */
 export function getDowngradePath(context: DowngradeContext): DowngradePath {

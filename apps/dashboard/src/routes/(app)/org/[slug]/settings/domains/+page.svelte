@@ -3,7 +3,7 @@
 </script>
 
 <svelte:head>
-  <title>Custom domain - ClassroomIO</title>
+  <title>Custom domain - VuonAI</title>
 </svelte:head>
 
 <DomainsPage />

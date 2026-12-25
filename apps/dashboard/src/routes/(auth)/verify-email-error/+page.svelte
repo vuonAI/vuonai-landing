@@ -7,7 +7,7 @@
   import OctagonAlertIcon from '@lucide/svelte/icons/octagon-alert';
   import TriangleAlertIcon from '@lucide/svelte/icons/triangle-alert';
 
-  const brandName = $derived($page.data.org?.name || 'ClassroomIO');
+  const brandName = $derived($page.data.org?.name || 'VuonAI');
   let type = $derived($page.url.searchParams.get('error') || 'unknown');
 
   let { message, title } = $derived.by(() => {

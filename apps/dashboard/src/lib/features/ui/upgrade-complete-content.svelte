@@ -18,7 +18,7 @@
 <Dialog.Content
   overlayClass="ui:z-dialog-elevated!"
   showCloseButton={false}
-  class="ui:z-dialog-elevated! flex! max-h-[96dvh] w-[min(520px,96vw)]! max-w-[520px]! min-w-0! flex-col gap-0! overflow-hidden overflow-y-auto rounded-2xl! border-0! bg-[#0233BD]! p-0! text-white sm:min-h-[600px]"
+  class="ui:z-dialog-elevated! flex! max-h-[96dvh] w-[min(520px,96vw)]! max-w-[520px]! min-w-0! flex-col gap-0! overflow-hidden overflow-y-auto rounded-2xl! border-0! bg-[#1c5534]! p-0! text-white sm:min-h-[600px]"
   data-testid="upgrade-complete"
 >
   <div class="relative h-[200px] w-full shrink-0 sm:h-[260px]">

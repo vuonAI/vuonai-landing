@@ -1,8 +1,8 @@
 {
   "background_color": "#ffffff",
-  "theme_color": "#333333",
-  "name": "ClassroomIO",
-  "short_name": "ClassroomIO",
+  "theme_color": "#1f3d2b",
+  "name": "VuonAI",
+  "short_name": "VuonAI",
   "display": "minimal-ui",
   "start_url": "/",
   "icons": [

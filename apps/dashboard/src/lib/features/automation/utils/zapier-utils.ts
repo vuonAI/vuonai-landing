@@ -15,7 +15,7 @@ export const ZAPIER_LOGO_URL = '/images/zapier-apps/zapier.svg';
 
 const TEMPLATE_IDS = Object.values(ZAPIER_TEMPLATE_IDS);
 
-/** Every ClassroomIO Zap template, as the Workflow Element's `template-ids` and `template-limit` take them. Zapier leaves out drafts. */
+/** Every VuonAI Zap template, as the Workflow Element's `template-ids` and `template-limit` take them. Zapier leaves out drafts. */
 export const ZAPIER_EMBED_TEMPLATES = {
   ids: TEMPLATE_IDS.join(','),
   limit: TEMPLATE_IDS.length
@@ -29,12 +29,12 @@ export function getZapierEmbedClientId(): string {
   return env.PUBLIC_ZAPIER_EMBED_CLIENT_ID?.trim() ?? '';
 }
 
-const ZAPIER_SIGN_UP_FALLBACK_LAST_NAME = 'ClassroomIO';
+const ZAPIER_SIGN_UP_FALLBACK_LAST_NAME = 'VuonAI';
 
 /**
  * The admin's email and name for the Workflow Element's quick account creation, which Zapier offers only when the
  * first name, last name and email are all set. The full name splits at its first space, and a one-word name gets
- * `ClassroomIO` as its last name.
+ * `VuonAI` as its last name.
  */
 export function getZapierSignUp(profile: { fullname: string | null; email: string | null }): ZapierSignUp {
   const [firstName = '', ...otherNames] = (profile.fullname ?? '').trim().split(/\s+/);

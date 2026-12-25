@@ -1,6 +1,6 @@
 # VuonAI
 
-Website giới thiệu của VuonAI (Vườn AI), nơi dạy kỹ năng AI cho sinh viên, người đi làm và doanh nghiệp. Địa chỉ chính thức: https://vuonai.com
+Website giới thiệu và phần quản lý khóa học của VuonAI (Vườn AI), nơi dạy kỹ năng AI cho sinh viên, người đi làm và doanh nghiệp. Địa chỉ chính thức: https://vuonai.com
 
 ![Ảnh chia sẻ của VuonAI](apps/website/static/og-image.jpg)
 
@@ -29,11 +29,49 @@ pnpm build    # dựng bản tĩnh vào apps/website/.svelte-kit/cloudflare
 ## Cấu trúc
 
 ```
-apps/website      Website (SvelteKit 2, Svelte 5, Tailwind CSS 4, chạy tĩnh trên Cloudflare)
-apps/dashboard    Màn hình đăng nhập và lớp học, giữ lại làm nguồn cho giai đoạn sau, chưa cài và chưa dựng
+apps/website      Website giới thiệu (SvelteKit 2, Svelte 5, Tailwind CSS 4, chạy tĩnh)
+apps/dashboard    Trang quản lý: đăng nhập, khóa học, người học, chấm bài, chứng chỉ
+apps/api          Backend (Hono): tài khoản, khóa học, bài nộp, tệp, email
+apps/jobs         Tiến trình chạy nền: gửi email, xử lý tệp
+packages/db       Cấu trúc cơ sở dữ liệu PostgreSQL và các migration (Drizzle)
+packages/core     Nghiệp vụ dùng chung của backend
 packages/ui       Bộ thành phần giao diện dùng chung
 packages/utils    Hàm tiện ích dùng chung
+docker-compose.yaml  PostgreSQL, Redis và kho tệp để chạy trên máy
 ```
+
+## Chạy phần quản lý trên máy
+
+Cần Docker. Làm một lần:
+
+```bash
+# 1. Tạo tệp môi trường (xem các biến trong apps/api/.env.example và apps/dashboard/.env.example)
+#    PRIVATE_SERVER_KEY ở apps/api/.env và apps/dashboard/.env phải giống nhau.
+ln -s ../api/.env apps/jobs/.env
+cp packages/db/.env.example packages/db/.env   # sửa DATABASE_URL cho khớp apps/api/.env
+
+# 2. Bật PostgreSQL và Redis, dựng các gói dùng chung, tạo bảng và dữ liệu mẫu
+pnpm platform:infra
+pnpm platform:build
+pnpm --filter @cio/db db:setup
+
+# 3. Tạo tổ chức VuonAI kèm tài khoản quản trị, rồi nạp khung chương trình
+ADMIN_PASSWORD=<mật khẩu> pnpm --filter @cio/db db:create-org "VuonAI" <email> ENTERPRISE vuonai
+pnpm --filter @cio/api seed:vuonai
+```
+
+`seed:vuonai` tạo hai lộ trình học tập (AI ứng dụng, AI kỹ thuật), một khóa cho mỗi level của từng hướng, khóa Kết trái, và mỗi chủ đề là một bài học. Dữ liệu lấy từ `apps/website/src/lib/data/vuonai.ts` nên khớp với website. Tất cả ở trạng thái nháp, nội dung bài học để trống. Chạy lại không tạo trùng.
+
+Mỗi lần làm việc, chạy lần lượt (đợi lệnh đầu lên xong rồi mới chạy lệnh sau):
+
+```bash
+pnpm api:dev          # http://localhost:3002
+pnpm dashboard:dev    # http://localhost:5175
+```
+
+Giao diện mặc định là tiếng Việt; bản dịch nằm ở `apps/dashboard/src/lib/utils/translations/vi.json`. Màu thương hiệu đặt ở đầu `apps/dashboard/src/app.css`, logo ở `apps/dashboard/static/logo-*.png`.
+
+Muốn xem dữ liệu mẫu của bản gốc (khóa học và học viên giả để thử tính năng), chạy `pnpm --filter @cio/db db:setup:seed` trên một cơ sở dữ liệu riêng; tài khoản khi đó là `admin@test.com` / `123456`.
 
 ## Sửa nội dung ở đâu
 
@@ -88,4 +126,4 @@ Cấu hình nằm ở `apps/website/wrangler.jsonc`, tiêu đề HTTP ở `apps/
 
 ## Nguồn gốc mã
 
-Website dựng lại từ mã nguồn mở của ClassroomIO. Điều khoản sử dụng xem tệp `LICENSE`.
+Website và phần quản lý dựng lại từ mã nguồn mở của ClassroomIO. Điều khoản sử dụng xem tệp `LICENSE`.

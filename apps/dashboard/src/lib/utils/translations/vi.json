@@ -529,7 +529,7 @@
       "disabled": "Lời mời liên kết đã bị vô hiệu hóa"
     },
     "view_as_student": {
-      "failed": "Không thể mở chế độ xem sinh viên. Vui lòng thử lại."
+      "failed": "Không thể mở chế độ xem học viên. Vui lòng thử lại."
     },
     "lesson_video": {
       "generate_1080_completed": "Đã thêm phiên bản 1080p",
@@ -707,7 +707,7 @@
     "my_learning": "Học tập của tôi",
     "certificates": "Chứng chỉ",
     "exercise": "tập thể dục",
-    "community": "cộng đồng",
+    "community": "Cộng đồng",
     "explore": "Khám phá",
     "help": "Trợ giúp",
     "settings": "Cài đặt",
@@ -775,14 +775,14 @@
     "years_ago": "{count, plural, other {# năm trước}}"
   },
   "audience": {
-    "title": "khán giả",
+    "title": "Người học",
     "export": "Xuất khẩu",
-    "no_audience": "Không có khán giả để quản lý",
-    "manage": "Quản lý tất cả sinh viên của bạn ở đây và duy trì kết nối với họ",
+    "no_audience": "Không có người học để quản lý",
+    "manage": "Quản lý tất cả học viên của bạn ở đây và duy trì kết nối với họ",
     "name": "Tên",
     "email": "Email",
     "date_joined": "Ngày tham gia",
-    "upgrade": "Nâng cấp kế hoạch của bạn để mời thêm sinh viên",
+    "upgrade": "Nâng cấp kế hoạch của bạn để mời thêm học viên",
     "import_users": "Nhập người dùng",
     "search_placeholder": "Tìm kiếm…",
     "status": "Trạng thái",
@@ -878,7 +878,7 @@
     },
     "page_subtitle": "Xem ai thuộc tổ chức của bạn, ai đang học, ai được mời và cách liên hệ với họ.",
     "user_analytics": {
-      "title": "Hồ sơ sinh viên",
+      "title": "Hồ sơ học viên",
       "page_subtitle": "Tiến độ, điểm số và hoạt động trên các khóa học của họ.",
       "in_progress": "Đang tiến hành",
       "not_started": "Chưa bắt đầu",
@@ -888,15 +888,15 @@
       "score": "Điểm số",
       "status": "Trạng thái",
       "export_progress": "Xuất tiến độ",
-      "student_actions": "Hành động của học sinh",
+      "student_actions": "Hành động của học viên",
       "no_courses_title": "Chưa có khóa học nào",
-      "no_courses_description": "Đăng ký cho học sinh này để bắt đầu theo dõi tiến độ.",
+      "no_courses_description": "Đăng ký cho học viên này để bắt đầu theo dõi tiến độ.",
       "no_exercises_title": "Không có bài tập nào trong khóa học này",
-      "no_exercises_description": "Thêm bài tập vào bài học và các lần làm bài của mỗi học sinh sẽ hiển thị ở đây.",
+      "no_exercises_description": "Thêm bài tập vào bài học và các lần làm bài của mỗi học viên sẽ hiển thị ở đây.",
       "no_grades_title": "Chưa có gì được chấm điểm",
-      "no_grades_description": "Điểm sẽ xuất hiện sau khi học sinh này nộp bài tập.",
-      "load_failed_title": "Không thể tải thông tin sinh viên này",
-      "load_failed_description": "Đã xảy ra lỗi khi tải thông tin sinh viên này. Vui lòng thử lại.",
+      "no_grades_description": "Điểm sẽ xuất hiện sau khi học viên này nộp bài tập.",
+      "load_failed_title": "Không thể tải thông tin học viên này",
+      "load_failed_description": "Đã xảy ra lỗi khi tải thông tin học viên này. Vui lòng thử lại.",
       "retry": "Thử lại",
       "exercise": "Bài tập",
       "exercise_load_failed": "Không thể tải bài tập cho khóa học này.",
@@ -924,7 +924,7 @@
       "confirm": "Xóa",
       "snackbar_success": "Thành viên đã bị xóa"
     },
-    "import_limit_reached": "Bạn đã đạt đến giới hạn sinh viên trong kế hoạch của mình. Nâng cấp để nhập thêm sinh viên.",
+    "import_limit_reached": "Bạn đã đạt đến giới hạn học viên trong kế hoạch của mình. Nâng cấp để nhập thêm học viên.",
     "never": "Chưa bao giờ",
     "progress": "Tiến độ",
     "enrolled_ratio": "{completed} / {total}",
@@ -954,21 +954,21 @@
         "delete": "Thao tác này sẽ xóa họ khỏi tổ chức, các khóa học và các nhóm học tập của tổ chức, và không thể hoàn tác. Tài khoản và bài nộp của họ vẫn được giữ nguyên; kết quả hoàn thành khóa học và tiến độ mục tiêu của nhóm học tập sẽ bị xóa."
       },
       "confirm_title": {
-        "archive": "Lưu trữ {count} học sinh?",
-        "unarchive": "Bỏ lưu trữ {count} học sinh?",
-        "delete": "Xóa vĩnh viễn {count} học sinh?"
+        "archive": "Lưu trữ {count} học viên?",
+        "unarchive": "Bỏ lưu trữ {count} học viên?",
+        "delete": "Xóa vĩnh viễn {count} học viên?"
       },
       "action": {
-        "archive": "Lưu trữ {count} học sinh",
-        "unarchive": "Bỏ lưu trữ {count} học sinh",
-        "delete": "Xóa {count} học sinh"
+        "archive": "Lưu trữ {count} học viên",
+        "unarchive": "Bỏ lưu trữ {count} học viên",
+        "delete": "Xóa {count} học viên"
       },
       "queued_failed": "Thao tác hàng loạt này không hoàn tất. Không có gì khác được áp dụng.",
       "queued_lost": "Chúng tôi đã mất dấu vết của lần chạy này. Tải lại để xem trạng thái hiện tại.",
-      "all_matching_selected": "Tất cả {count} học sinh phù hợp đã được chọn",
-      "not_archived_blocker": "{count} học sinh trong số này chưa được lưu trữ. Hãy lưu trữ họ trước.",
-      "success": "Học sinh đã được cập nhật",
-      "queued_running": "Đang áp dụng cho {count} học sinh. Bạn có thể tiếp tục làm việc — chúng tôi sẽ thông báo cho bạn khi hoàn tất.",
+      "all_matching_selected": "Tất cả {count} học viên phù hợp đã được chọn",
+      "not_archived_blocker": "{count} học viên trong số này chưa được lưu trữ. Hãy lưu trữ họ trước.",
+      "success": "Học viên đã được cập nhật",
+      "queued_running": "Đang áp dụng cho {count} học viên. Bạn có thể tiếp tục làm việc — chúng tôi sẽ thông báo cho bạn khi hoàn tất.",
       "undo_dismiss": "Đóng",
       "clear": "Xóa"
     },
@@ -995,7 +995,7 @@
       "exclude_recent_joiners": "Loại trừ người mới tham gia",
       "clear": "Xóa bộ lọc",
       "empty_description": "Hãy thử mở rộng phạm vi ngày hoặc xóa một bộ lọc.",
-      "exclude_recent_joiners_hint": "Loại bỏ những học sinh mới tham gia quá gần đây để được coi là không hoạt động.",
+      "exclude_recent_joiners_hint": "Loại bỏ những học viên mới tham gia quá gần đây để được coi là không hoạt động.",
       "empty_title": "Không có học viên nào phù hợp với các bộ lọc này",
       "invite_status": "Trạng thái mời",
       "certificate": "Chứng chỉ",
@@ -1011,13 +1011,13 @@
       "custom": "Bộ lọc tùy chỉnh",
       "all": "Tất cả học viên"
     },
-    "learner_count": "{count} học sinh",
+    "learner_count": "{count} học viên",
     "certificate_earned": "Đã đạt được {count} chứng chỉ",
     "certificates_earned": "Đã đạt được {count} chứng chỉ",
     "path_only_badge": "Chỉ lộ trình"
   },
   "community": {
-    "title": "cộng đồng",
+    "title": "Cộng đồng",
     "ask_button": "Hỏi cộng đồng",
     "find_question": "Tìm câu hỏi",
     "asked": "hỏi",
@@ -1100,10 +1100,10 @@
         "access": "Khi tắt, học viên chỉ có thể tham gia qua liên kết mời hoặc khi được thêm từ mục {people}.",
         "access_people": "Mọi người",
         "publish": "Xuất bản khóa học",
-        "determines": "Điều này xác định xem khóa học của bạn có hiển thị trên trang đích hay không",
+        "determines": "Điều này xác định xem khóa học của bạn có hiển thị trên trang giới thiệu hay không",
         "private": {
           "label": "Khóa học riêng tư",
-          "description": "Được ẩn khỏi trang đích, mục khám phá và tìm kiếm của bạn. Học viên chỉ có thể truy cập khóa học này khi bạn ghi danh cho họ.",
+          "description": "Được ẩn khỏi trang giới thiệu, mục khám phá và tìm kiếm của bạn. Học viên chỉ có thể truy cập khóa học này khi bạn ghi danh cho họ.",
           "public_type_blocked": "Loại khóa học công khai mở cho bất kỳ ai có liên kết, nên không thể đặt riêng tư.",
           "badge": "Riêng tư"
         },
@@ -1118,7 +1118,7 @@
         "save": "Lưu thay đổi",
         "tags": {
           "title": "Thẻ",
-          "description": "Gán thẻ để sinh viên có thể khám phá khóa học này bằng các bộ lọc.",
+          "description": "Gán thẻ để học viên có thể khám phá khóa học này bằng các bộ lọc.",
           "empty": "Không có thẻ nào được chọn",
           "add": "Thêm thẻ",
           "popover_title": "Chọn thẻ",
@@ -1139,7 +1139,7 @@
         },
         "callout": {
           "legend": "Chú thích khóa học công khai",
-          "description": "Hiển thị ở cuối mỗi bài học và thay cho các mục bạn chưa phát hành. Sử dụng nó để thu hút sinh viên đến trang web của bạn hoặc một khóa học trả phí.",
+          "description": "Hiển thị ở cuối mỗi bài học và thay cho các mục bạn chưa phát hành. Sử dụng nó để thu hút học viên đến trang web của bạn hoặc một khóa học trả phí.",
           "title_label": "Tiêu đề",
           "title_placeholder": "Bạn muốn đi sâu hơn về điều này?",
           "description_label": "Mô tả",
@@ -1162,7 +1162,7 @@
         "back_to_certificate_settings": "Quay lại cài đặt chứng chỉ",
         "welcome_email": {
           "title": "Email chào mừng",
-          "description": "Tùy chỉnh email sinh viên nhận được sau khi đăng ký. Thêm ghi chú cá nhân, hướng dẫn hoặc liên kết phiên trực tiếp.",
+          "description": "Tùy chỉnh email học viên nhận được sau khi đăng ký. Thêm ghi chú cá nhân, hướng dẫn hoặc liên kết phiên trực tiếp.",
           "placeholder": "Viết lời chào mừng mà học viên nhận được khi đăng ký…"
         },
         "general_card_title": "Chung",
@@ -1322,7 +1322,7 @@
         "successful_sub": "Bạn đã được thêm thành công. Cảm ơn bạn đã đăng ký.",
         "enter": "Nhập email của bạn...",
         "powered_by": "Được cung cấp bởi",
-        "landing_page": "Trang đích",
+        "landing_page": "Trang giới thiệu",
         "explore": "Khám phá các khóa học",
         "find": "Tìm các khóa học bạn sẽ yêu thích từ những giáo viên giỏi nhất trên toàn thế giới",
         "find_course": "Tìm một khóa học...",
@@ -1339,7 +1339,7 @@
           "join_course": "Tham gia khóa học",
           "enrolled_success": "Bạn đã ghi danh khóa học này.",
           "enrolled_verify_email": "Bạn đã ghi danh! Xác minh email để truy cập khóa học này.",
-          "student_limit_reached": "{orgName} đã đạt đủ số lượng sinh viên. Vui lòng liên hệ với quản trị viên tổ chức của bạn.",
+          "student_limit_reached": "{orgName} đã đạt đủ số lượng học viên. Vui lòng liên hệ với quản trị viên tổ chức của bạn.",
           "members_only": "Chỉ thành viên của tổ chức này mới có thể đăng ký. Hãy yêu cầu quản trị viên gửi lời mời.",
           "invite_restricted_email": "Lời mời này được gửi đến {inviteEmail}, nhưng bạn đang đăng nhập với {currentEmail}. Hãy đăng xuất và tiếp tục với email được mời.",
           "invite_restricted": "Lời mời này chỉ dành cho một tài khoản khác. Hãy đăng xuất và tiếp tục với tài khoản được mời.",
@@ -1464,7 +1464,7 @@
         "goto_settings": "Đi tới Cài đặt",
         "description": "Mô tả khóa học",
         "placeholder": "một chút mô tả về khóa học",
-        "allow": "Cho phép sinh viên tải xuống chứng chỉ",
+        "allow": "Cho phép học viên tải xuống chứng chỉ",
         "locked": "Đã khóa",
         "unlocked": "Đã mở khóa",
         "save": "Lưu thay đổi",
@@ -1652,16 +1652,16 @@
           "select": "Lựa chọn gia sư trong tổ chức...",
           "to_add": "Để thêm gia sư vào tổ chức của bạn,",
           "go_to": "đi tới cài đặt tổ chức",
-          "invite_students": "Mời sinh viên",
-          "via_link": "Bạn có thể mời sinh viên thông qua liên kết mời",
-          "via_qr": "Bạn có thể mời sinh viên qua QR",
+          "invite_students": "Mời học viên",
+          "via_link": "Bạn có thể mời học viên thông qua liên kết mời",
+          "via_qr": "Bạn có thể mời học viên qua QR",
           "download_qr": "Tải xuống mã QR",
           "qr_downloading_snackbar": "Mã QR được tạo thành công, vui lòng đợi trong khi tải xuống",
           "copy_link": "Sao chép liên kết",
           "success": "Đã sao chép thành công",
           "finish": "Kết thúc",
           "loading": "Đang tải...",
-          "student_invite_settings": "Cài đặt mời sinh viên",
+          "student_invite_settings": "Cài đặt mời học viên",
           "student_invite_settings_description": "Chọn thời gian hiệu lực của lời mời và số lượng học viên có thể sử dụng lời mời đó.",
           "preset": "cài sẵn",
           "expires_at": "Hết hạn vào lúc",
@@ -1678,7 +1678,7 @@
           "send_invite_emails": "Gửi email mời ngay lập tức",
           "create_email_invites": "Tạo lời mời qua email",
           "existing_students_title": "Thêm học viên hiện có trong tổ chức",
-          "existing_students_description": "Chọn những sinh viên đã tham gia tổ chức này và cấp cho họ quyền truy cập trực tiếp vào khóa học này.",
+          "existing_students_description": "Chọn những học viên đã tham gia tổ chức này và cấp cho họ quyền truy cập trực tiếp vào khóa học này.",
           "existing_students_search": "Tìm kiếm học viên trong tổ chức",
           "loading_existing_students": "Đang tải học viên trong tổ chức...",
           "no_existing_students": "Không có học viên nào trong tổ chức để thêm.",
@@ -1717,7 +1717,7 @@
           "audit_actor": "Người thực hiện",
           "audit_ip": "IP",
           "scan_qr": "Quét mã QR",
-          "classroomio_brand": "ClassroomIO.com",
+          "classroomio_brand": "VuonAI.com",
           "snackbar_invite_link_copied": "Đã sao chép liên kết mời",
           "snackbar_invite_link_regenerated": "Một liên kết mời mới đã được tạo",
           "snackbar_failed_generate_link": "Không tạo được liên kết mời",
@@ -1735,7 +1735,7 @@
             "multi_use_30d": "Sử dụng nhiều lần (30 ngày)",
             "custom": "tùy chỉnh"
           },
-          "student_limit_reached": "Bạn đã đạt đến giới hạn sinh viên trong kế hoạch của mình. Nâng cấp để mời thêm sinh viên.",
+          "student_limit_reached": "Bạn đã đạt đến giới hạn học viên trong kế hoạch của mình. Nâng cấp để mời thêm học viên.",
           "student_limit_existing_seats_only": "Bạn đã đạt giới hạn học viên của gói. Bạn vẫn có thể thêm những người đã có chỗ học viên trong tài khoản này.",
           "revoke_course_access": "Thu hồi quyền truy cập khóa học này",
           "outcomes": {
@@ -1853,7 +1853,7 @@
         "title": "Điểm",
         "student": "Học viên",
         "total": "Tổng",
-        "no_student": "Không có sinh viên nào được thêm vào",
+        "no_student": "Không có học viên nào được thêm vào",
         "export": {
           "csv": "Xuất dưới dạng CSV",
           "pdf": "Xuất dưới dạng PDF"
@@ -1922,10 +1922,10 @@
         "title": "Tham dự",
         "present": "hiện tại",
         "absent": "Vắng mặt",
-        "search_students": "Tìm kiếm sinh viên",
+        "search_students": "Tìm kiếm học viên",
         "student": "Học viên",
         "lesson": "Bài học",
-        "no_student": "Không có sinh viên nào được thêm vào"
+        "no_student": "Không có học viên nào được thêm vào"
       },
       "lessons": {
         "heading": "Bài học",
@@ -2114,7 +2114,7 @@
                 "passed": "Đạt",
                 "not_passed": "Không đạt",
                 "no_submission_title": "Người dùng này chưa nộp bài tập này.",
-                "no_submission_description": "Bài nộp sẽ hiển thị ở đây sau khi sinh viên này hoàn thành bài tập.",
+                "no_submission_description": "Bài nộp sẽ hiển thị ở đây sau khi học viên này hoàn thành bài tập.",
                 "optional": "Không bắt buộc"
               },
               "summary": {
@@ -2129,7 +2129,7 @@
               },
               "loading_submissions": "Đang tải nội dung gửi...",
               "empty_title": "Chưa có bài nộp nào",
-              "empty_description": "Bài nộp sẽ xuất hiện ở đây khi học sinh hoàn thành bài tập này."
+              "empty_description": "Bài nộp sẽ xuất hiện ở đây khi học viên hoàn thành bài tập này."
             },
             "view_mode": {
               "no_question": "Không có câu hỏi nào được thêm vào cho bài tập này",
@@ -2217,7 +2217,7 @@
             "description": {
               "title": "Tiêu đề",
               "heading": "Mô tả",
-              "describe": "Mô tả bài tập cho học sinh của bạn",
+              "describe": "Mô tả bài tập cho học viên của bạn",
               "no": "Không có mô tả",
               "expand": "Mở rộng"
             },
@@ -2230,7 +2230,7 @@
                   "range_error": "Câu trả lời phải có từ {min} đến {max} ký tự."
                 },
                 "edit": {
-                  "placeholder": "Học sinh sẽ trả lời bằng văn bản dài",
+                  "placeholder": "Học viên sẽ trả lời bằng văn bản dài",
                   "min_characters_label": "Số ký tự tối thiểu",
                   "min_characters_placeholder": "Số ký tự tối thiểu",
                   "max_characters_label": "Số ký tự tối đa",
@@ -2293,8 +2293,8 @@
                   "add_button": "Thêm liên kết"
                 },
                 "edit": {
-                  "instructions_placeholder": "Hướng dẫn tùy chọn cho học sinh",
-                  "helper": "Học sinh có thể gửi một hoặc nhiều URL hợp lệ (http/https)."
+                  "instructions_placeholder": "Hướng dẫn tùy chọn cho học viên",
+                  "helper": "Học viên có thể gửi một hoặc nhiều URL hợp lệ (http/https)."
                 }
               },
               "file_upload": {
@@ -2343,7 +2343,7 @@
                 },
                 "edit": {
                   "correct_value_label": "Giá trị đúng",
-                  "correct_value_info": "Câu trả lời bằng số dự kiến ​​mà học sinh phải nộp để được đánh dấu là đúng.",
+                  "correct_value_info": "Câu trả lời bằng số dự kiến ​​mà học viên phải nộp để được đánh dấu là đúng.",
                   "tolerance_label": "Dung sai",
                   "tolerance_info": "Chênh lệch được phép so với giá trị chính xác (ví dụ: 0,5 chấp nhận +/- 0,5).",
                   "correct_value_placeholder": "Giá trị đúng",
@@ -2471,7 +2471,7 @@
                 "edit": {
                   "template_label": "Mẫu câu",
                   "template_placeholder": "Các phép đo để mô tả dữ liệu của chúng tôi được gọi là ___. ___ là một hàm...",
-                  "template_helper": "Sử dụng ba dấu gạch dưới (___) cho mỗi chỗ trống. Học sinh sẽ thấy một ngân hàng từ có câu trả lời đúng và các từ gây phân tâm.",
+                  "template_helper": "Sử dụng ba dấu gạch dưới (___) cho mỗi chỗ trống. Học viên sẽ thấy một ngân hàng từ có câu trả lời đúng và các từ gây phân tâm.",
                   "no_blanks_warning": "Thêm ít nhất một điểm đánh dấu trống ___ vào mẫu của bạn.",
                   "correct_answers_heading": "Câu trả lời đúng cho mỗi chỗ trống",
                   "blank_label": "Chỗ trống",
@@ -2491,9 +2491,9 @@
                 },
                 "edit": {
                   "correct_value_label": "Giá trị sao chính xác",
-                  "correct_value_info": "Số sao mà học sinh phải chọn để đạt được điểm tối đa.",
+                  "correct_value_info": "Số sao mà học viên phải chọn để đạt được điểm tối đa.",
                   "max_stars_label": "Số sao tối đa",
-                  "max_stars_info": "Học sinh nhìn thấy bao nhiêu ngôi sao (1–10). Mặc định là 5.",
+                  "max_stars_info": "Học viên nhìn thấy bao nhiêu ngôi sao (1–10). Mặc định là 5.",
                   "correct_value_placeholder": "ví dụ: 3",
                   "max_stars_placeholder": "ví dụ: 5"
                 }
@@ -2510,7 +2510,7 @@
                 },
                 "preview": {
                   "max_duration_label": "Thời lượng tối đa",
-                  "manual_grading": "Học sinh ghi lại một đoạn video ngắn phản hồi. Yêu cầu phân loại thủ công."
+                  "manual_grading": "Học viên ghi lại một đoạn video ngắn phản hồi. Yêu cầu phân loại thủ công."
                 },
                 "take": {
                   "unsupported": "Quay video không được hỗ trợ trong trình duyệt này.",
@@ -2538,7 +2538,7 @@
                 },
                 "edit": {
                   "max_duration_label": "Thời lượng tối đa",
-                  "max_duration_helper": "Học sinh ghi bài trên trình duyệt và có thể thi lại trước khi nộp. Tối đa là 2 phút.",
+                  "max_duration_helper": "Học viên ghi bài trên trình duyệt và có thể thi lại trước khi nộp. Tối đa là 2 phút.",
                   "max_duration_placeholder": "60",
                   "manual_grading": "Yêu cầu phân loại thủ công"
                 }
@@ -2546,7 +2546,7 @@
             },
             "settings": "Cài đặt",
             "settings_allow_multiple": "Cho phép thử nhiều lần",
-            "settings_allow_multiple_helper": "Học sinh có thể gửi nhiều lần và xem lại các lần thử trước đây trên màn hình kết quả.",
+            "settings_allow_multiple_helper": "Học viên có thể gửi nhiều lần và xem lại các lần thử trước đây trên màn hình kết quả.",
             "settings_save": "Lưu cài đặt",
             "add": "Thêm",
             "add_section": "Thêm phần",
@@ -2575,12 +2575,12 @@
             "settings_completion_passed": "Đạt - yêu cầu điểm tối thiểu",
             "settings_pass_threshold": "Ngưỡng vượt qua (%)",
             "notify": {
-              "action": "Thông báo cho sinh viên",
-              "sending": "Thông báo cho học sinh…",
-              "sent": "Đã thông báo cho {count} sinh viên",
-              "failed": "Không thể thông báo cho sinh viên"
+              "action": "Thông báo cho học viên",
+              "sending": "Thông báo cho học viên…",
+              "sent": "Đã thông báo cho {count} học viên",
+              "failed": "Không thể thông báo cho học viên"
             },
-            "zero_points_warning": "Đặt điểm trên 0, nếu không học sinh sẽ không được chấm điểm cho câu hỏi này.",
+            "zero_points_warning": "Đặt điểm trên 0, nếu không học viên sẽ không được chấm điểm cho câu hỏi này.",
             "settings_completion_passed_helper": "Học viên phải đạt điểm qua trước khi bài tập này được tính là hoàn thành.",
             "settings_manual_grading_warning": "Bài nộp chấm thủ công phải được chấm trước khi có thể tính là đạt.",
             "settings_single_attempt_warning": "Với một lần làm, học viên không đạt cần giảng viên can thiệp trước khi có thể tiếp tục.",
@@ -2589,15 +2589,15 @@
             "question_manual_grading_badge": "Chấm thủ công",
             "guard": {
               "title": "Xem lại trước khi lưu",
-              "attempts_title": "Điều gì xảy ra nếu một học sinh thất bại?",
-              "description": "Bài tập này chỉ được tính là hoàn thành khi một học sinh vượt qua.",
+              "attempts_title": "Điều gì xảy ra nếu một học viên thất bại?",
+              "description": "Bài tập này chỉ được tính là hoàn thành khi một học viên vượt qua.",
               "retry_option": "Hãy để họ thử lại cho đến khi họ vượt qua",
               "retry_option_description": "Học viên có thể nộp lại nhiều lần nếu cần.",
               "single_attempt_option": "Chỉ một lần thử",
-              "single_attempt_option_description": "Học sinh không đạt sẽ bị chặn cho đến khi bạn thay đổi trạng thái gửi bài của họ theo cách thủ công.",
+              "single_attempt_option_description": "Học viên không đạt sẽ bị chặn cho đến khi bạn thay đổi trạng thái gửi bài của họ theo cách thủ công.",
               "recommended": "Được đề xuất",
               "manual_notice_title": "Một số câu hỏi cần chấm điểm thủ công",
-              "manual_notice_description": "Điểm đậu của học sinh không phải là điểm cuối cùng cho đến khi bạn chấm điểm những câu hỏi sau:",
+              "manual_notice_description": "Điểm đậu của học viên không phải là điểm cuối cùng cho đến khi bạn chấm điểm những câu hỏi sau:",
               "cancel": "Hủy bỏ",
               "save_anyway": "Vẫn lưu",
               "save_continue": "Lưu và tiếp tục",
@@ -3256,7 +3256,7 @@
           "lesson_title": "Bài học",
           "lesson_description": "Dạy bằng ghi chú, slide và video.",
           "exercise_title": "tập thể dục",
-          "exercise_description": "Đánh giá học sinh bằng các câu hỏi và nhiệm vụ.",
+          "exercise_description": "Đánh giá học viên bằng các câu hỏi và nhiệm vụ.",
           "activity_scorm_title": "Gói SCORM",
           "activity_scorm_description": "Chạy gói tương tác từ Storyline, Captivate hoặc iSpring.",
           "activity_scorm_title_label": "Tiêu đề gói",
@@ -3292,7 +3292,7 @@
           "cta": "Bật phần",
           "header": "Bật phần",
           "title": "Chúng tôi đã ra mắt các phần khóa học",
-          "description": "Giờ đây, bạn có thể nhóm các bài học thành các phần để sắp xếp nội dung và giúp học sinh học tập suôn sẻ hơn.",
+          "description": "Giờ đây, bạn có thể nhóm các bài học thành các phần để sắp xếp nội dung và giúp học viên học tập suôn sẻ hơn.",
           "activate": "Kích hoạt",
           "cancel": "Hủy bỏ"
         },
@@ -3313,7 +3313,7 @@
           "none_label": "Không",
           "none_description": "Bài học này không chặn tiến trình khóa học.",
           "watch_threshold": "Ngưỡng xem (%)",
-          "video_watch_description": "Bài học tự động hoàn thành sau khi học sinh xem các video đã tải lên đã chọn. Không thể theo dõi YouTube và các nội dung nhúng bên ngoài."
+          "video_watch_description": "Bài học tự động hoàn thành sau khi học viên xem các video đã tải lên đã chọn. Không thể theo dõi YouTube và các nội dung nhúng bên ngoài."
         },
         "settings": {
           "comments": {
@@ -3332,7 +3332,7 @@
             "watch_videos_helper": "Chỉ video đã tải lên mới có thể áp dụng. YouTube và nhúng bên ngoài không thể theo dõi.",
             "watch_videos_required": "Chọn ít nhất một video khi dùng theo dõi xem.",
             "students_only_note": "Các quy tắc này chỉ áp dụng cho học viên. Giảng viên có thể xem trước và điều hướng tự do.",
-            "watch_videos_empty": "Xem video chỉ theo dõi các video đã tải lên. Không thể theo dõi nội dung nhúng trên YouTube và bên ngoài, vì vậy bài học này không thể tự động hoàn thành và học sinh không thể đánh dấu bài học là hoàn thành. Tải video lên trong tab Video hoặc đặt quy tắc hoàn thành thành Thủ công.",
+            "watch_videos_empty": "Xem video chỉ theo dõi các video đã tải lên. Không thể theo dõi nội dung nhúng trên YouTube và bên ngoài, vì vậy bài học này không thể tự động hoàn thành và học viên không thể đánh dấu bài học là hoàn thành. Tải video lên trong tab Video hoặc đặt quy tắc hoàn thành thành Thủ công.",
             "watch_videos_no_uploads_title": "Không có video nào được tải lên trong bài học này",
             "watch_videos_learn_more": "Tìm hiểu thêm"
           },
@@ -3367,10 +3367,10 @@
           "timezone_helper": "Lời nhắc và lời mời lịch sử dụng múi giờ này để hiển thị.",
           "save": "Lưu phiên",
           "saved": "Đã lưu phiên",
-          "notified": "Sinh viên được thông báo về phiên cập nhật",
-          "notify_failed": "Không thể thông báo cho sinh viên về sự thay đổi",
-          "confirm_title": "Thông báo cho sinh viên về sự thay đổi?",
-          "confirm_body": "Việc lưu sẽ gửi email cho tất cả sinh viên đã đăng ký về phiên cập nhật, kèm theo lời mời lịch mới cập nhật sự kiện trên lịch của họ.",
+          "notified": "Học viên được thông báo về phiên cập nhật",
+          "notify_failed": "Không thể thông báo cho học viên về sự thay đổi",
+          "confirm_title": "Thông báo cho học viên về sự thay đổi?",
+          "confirm_body": "Việc lưu sẽ gửi email cho tất cả học viên đã đăng ký về phiên cập nhật, kèm theo lời mời lịch mới cập nhật sự kiện trên lịch của họ.",
           "confirm_cancel": "Hủy bỏ",
           "confirm_save": "Lưu và thông báo",
           "live_indicator": "Bài học này là một buổi học trực tiếp",
@@ -3446,7 +3446,7 @@
           "results_placeholder_description": "Điểm số, số lần thử và thời gian sẽ hiển thị ở đây khi học viên mở gói.",
           "settings": {
             "completion_rule": "Quy tắc hoàn thành",
-            "completion_rule_helper": "Cách ClassroomIO quyết định gói đã hoàn thành.",
+            "completion_rule_helper": "Cách VuonAI quyết định gói đã hoàn thành.",
             "rule_auto": "Tự động",
             "rule_completed": "Đã hoàn thành",
             "rule_passed": "Đã đạt",
@@ -3469,8 +3469,8 @@
             "completion_modules_single_note": "Gói này chỉ có một mô-đun duy nhất, do đó phạm vi hoàn thành không áp dụng.",
             "completion_modules_no_package_note": "Chưa có gói nào được đính kèm. Các quy tắc đa mô-đun sẽ được áp dụng sau khi gói được tải lên.",
             "rule_auto_no_package_hint": "Sử dụng điểm đạt yêu cầu của gói phần mềm nếu có, hoặc đánh dấu là hoàn thành khi kết thúc.",
-            "rule_completed_hint": "Học sinh hoàn thành hoạt động này chỉ bằng cách đọc hết nội dung, bất kể điểm số.",
-            "rule_score_hint": "Học sinh hoàn thành hoạt động này bằng cách đọc hết nội dung và đạt ít nhất {score}%."
+            "rule_completed_hint": "Học viên hoàn thành hoạt động này chỉ bằng cách đọc hết nội dung, bất kể điểm số.",
+            "rule_score_hint": "Học viên hoàn thành hoạt động này bằng cách đọc hết nội dung và đạt ít nhất {score}%."
           },
           "instructions": {
             "label": "Hướng dẫn dành cho người học",
@@ -3589,7 +3589,7 @@
               "library": "Thư viện"
             },
             "scorm_format": "Định dạng SCORM",
-            "created": "Tạo",
+            "created": "Ngày tạo",
             "manifest_id": "Mã định danh bản kê khai"
           },
           "gating": {
@@ -3760,7 +3760,7 @@
           "title": "Thêm",
           "edit_post": "Chỉnh sửa bài đăng",
           "make_a_post": "Tạo một bài đăng",
-          "placeholder": "Chia sẻ thông tin cập nhật với học sinh của bạn",
+          "placeholder": "Chia sẻ thông tin cập nhật với học viên của bạn",
           "cancel": "Hủy bỏ",
           "post": "bài viết"
         },
@@ -3811,15 +3811,15 @@
         "not_compliance_title": "Tuân thủ chưa được kích hoạt",
         "not_compliance_description": "Khóa học này không được cấu hình như một khóa học tuân thủ.",
         "loading": "Đang tải hồ sơ tuân thủ...",
-        "learners": "Sinh viên",
-        "learners_description": "Bảng này hiển thị chu kỳ mới nhất cho mỗi học sinh.",
+        "learners": "Học viên",
+        "learners_description": "Bảng này hiển thị chu kỳ mới nhất cho mỗi học viên.",
         "current_cycle": "Chu kỳ hiện tại",
         "current_cycle_description": "Chu kỳ tuân thủ hiện hoạt và ngày gia hạn của bạn.",
         "history": "Chu kỳ trước",
         "history_description": "Mỗi hàng là một chu kỳ tuân thủ được ghi lại cho khóa học này.",
         "no_active_cycle": "Không có chu kỳ tuân thủ tích cực",
         "empty_history": "Chưa có lịch sử tuân thủ nào được ghi lại.",
-        "empty_overview": "Chưa có hồ sơ tuân thủ của học sinh.",
+        "empty_overview": "Chưa có hồ sơ tuân thủ của học viên.",
         "not_available": "Không có sẵn",
         "status": {
           "no_record": "Không có hồ sơ",
@@ -3832,7 +3832,7 @@
           "waived": "Miễn trừ"
         },
         "summary": {
-          "total_learners": "Tổng số học sinh",
+          "total_learners": "Tổng số học viên",
           "no_record": "Không có hồ sơ",
           "not_started": "Chưa bắt đầu",
           "in_progress": "Đang tiến hành",
@@ -3855,34 +3855,34 @@
         },
         "bulk_actions": {
           "title": "Hành động hàng loạt",
-          "description": "Chọn sinh viên và áp dụng hành động tuân thủ cho chu kỳ hiện tại của họ.",
-          "select_all": "Chọn tất cả học sinh có thể nhìn thấy",
+          "description": "Chọn học viên và áp dụng hành động tuân thủ cho chu kỳ hiện tại của họ.",
+          "select_all": "Chọn tất cả học viên có thể nhìn thấy",
           "selected_count": "đã chọn {count}",
           "clear_selection": "Xóa lựa chọn",
           "due_date_label": "Ngày đến hạn",
           "due_date_helper": "Được sử dụng để thiết lập lại và mở rộng hành động.",
           "reset_action": "Đặt lại chu kỳ",
           "extend_action": "Gia hạn ngày đáo hạn",
-          "waive_title": "Từ bỏ những học sinh được chọn",
-          "waive_description": "Áp dụng sự miễn trừ cho các sinh viên được chọn. Bạn có thể để trống thời hạn hết hạn đối với quyền miễn trừ có thời hạn.",
+          "waive_title": "Từ bỏ những học viên được chọn",
+          "waive_description": "Áp dụng sự miễn trừ cho các học viên được chọn. Bạn có thể để trống thời hạn hết hạn đối với quyền miễn trừ có thời hạn.",
           "waiver_reason_label": "Lý do miễn trừ",
           "waiver_reason_helper": "Bối cảnh tùy chọn cho việc kiểm tra và xem xét trong tương lai.",
           "waiver_expires_at_label": "Miễn trừ hết hạn vào",
           "waiver_expires_at_helper": "Để trống nếu quyền miễn trừ không tự động hết hạn.",
           "waive_action": "Áp dụng miễn trừ",
           "modal": {
-            "description": "Bạn đang cập nhật {count} học sinh đã chọn.",
+            "description": "Bạn đang cập nhật {count} học viên đã chọn.",
             "cancel": "Hủy bỏ",
             "apply": "Áp dụng hành động"
           }
         },
         "tabs": {
           "overview": "Tổng quan",
-          "learners": "Sinh viên"
+          "learners": "Học viên"
         },
         "overview_metrics": {
           "heading": "Ảnh chụp nhanh khóa học",
-          "description": "Số lượng sinh viên theo trạng thái cho khóa học này."
+          "description": "Số lượng học viên theo trạng thái cho khóa học này."
         },
         "empty_overview_description": "Giúp nhân viên của bạn luôn tuân thủ và theo dõi xem ai đứng sau."
       }
@@ -3894,7 +3894,7 @@
     "header": {
       "preview": "Xem trước khóa học",
       "preview_missing_slug": "Tạo và lưu slug khóa học trước khi xem trước.",
-      "view_as_student": "Xem với tư cách sinh viên",
+      "view_as_student": "Xem với tư cách học viên",
       "view_course_site": "Xem trang khóa học",
       "assistant_pop_out": "Trò chuyện bật ra",
       "assistant_close_floating": "Đóng trò chuyện nổi",
@@ -3963,7 +3963,7 @@
       "nav_people": "mọi người",
       "nav_analytics": "Phân tích",
       "nav_certificates": "Chứng chỉ",
-      "nav_landing_page": "Trang đích",
+      "nav_landing_page": "Trang giới thiệu",
       "nav_settings": "Cài đặt",
       "nav_ai_assistant": "Trợ lý",
       "nav_ai_tutor": "Gia sư AI",
@@ -4015,7 +4015,7 @@
     },
     "creator": {
       "heading": "Bạn muốn tạo khóa học nào?",
-      "placeholder": "Hãy yêu cầu ClassroomIO tạo một khóa học cho bạn...",
+      "placeholder": "Hãy yêu cầu VuonAI tạo một khóa học cho bạn...",
       "type": {
         "self_paced": "tự nhịp độ",
         "live_class": "Lớp học trực tiếp"
@@ -4043,7 +4043,7 @@
         "field": {
           "product_name": "Tên sản phẩm",
           "product_summary": "Sản phẩm có tác dụng gì?",
-          "audience": "Khán giả là ai?",
+          "audience": "Người học là ai?",
           "outcome": "Học viên có thể làm được gì sau khóa học?",
           "depth": "Khóa học nên đi sâu đến mức nào?",
           "topic": "Chủ đề hoặc niche",
@@ -4055,7 +4055,7 @@
         },
         "expert_on_x": {
           "title": "Trở thành chuyên gia về X",
-          "description": "Một khóa học chuyên sâu biến sinh viên thành chuyên gia về một chủ đề hoặc lĩnh vực cụ thể.",
+          "description": "Một khóa học chuyên sâu biến học viên thành chuyên gia về một chủ đề hoặc lĩnh vực cụ thể.",
           "form_title": "Hãy cho chúng tôi biết về chủ đề"
         },
         "product_onboarding": {
@@ -4071,7 +4071,7 @@
       }
     },
     "view_as_student": {
-      "title": "Thao tác này sẽ chuyển hướng bạn đến LMS dành cho sinh viên.",
+      "title": "Thao tác này sẽ chuyển hướng bạn đến LMS dành cho học viên.",
       "description": "Bạn sắp biết học viên sẽ thấy gì khi họ đăng ký khóa học này",
       "copy_link": "Sao chép liên kết",
       "go_to_lms": "Đi tới LMS"
@@ -4135,11 +4135,11 @@
     },
     "course_card": {
       "empty_title": "Không có khóa học nào được tạo",
-      "empty_description": "Chia sẻ kiến thức của bạn với thế giới bằng cách tạo các khóa học hấp dẫn cho sinh viên của bạn.",
+      "empty_description": "Chia sẻ kiến thức của bạn với thế giới bằng cách tạo các khóa học hấp dẫn cho học viên của bạn.",
       "error_message": "Đã xảy ra lỗi.",
       "lessons_number": "bài học",
       "exercise": "bài tập",
-      "students": "sinh viên",
+      "students": "học viên",
       "published": "Đã xuất bản",
       "unpublished": "Chưa được xuất bản",
       "continue_course": "Tiếp tục",
@@ -4151,7 +4151,7 @@
         "title": "Tiêu đề",
         "description": "Mô tả",
         "lessons": "Bài học",
-        "students": "Sinh viên",
+        "students": "Học viên",
         "published": "Đã xuất bản",
         "type": "Loại",
         "tags": "Thẻ"
@@ -4243,17 +4243,17 @@
     "view_courses": "Xem khóa học",
     "no_of_courses": "Số lượng khóa học",
     "no_courses_description": "Các khóa học được tạo trong tổ chức này",
-    "total_students": "Tổng số học sinh",
+    "total_students": "Tổng số học viên",
     "total_students_description": "Căn cứ vào số lượng tuyển sinh",
     "top_courses": "Các khóa học hàng đầu",
-    "students": "sinh viên",
+    "students": "học viên",
     "student": "học viên",
     "completion": "hoàn thành",
     "create_first_course": "Tạo khóa học đầu tiên của bạn",
     "create_first_course_description": "Bắt đầu tạo các khóa học để theo dõi tiến độ khóa học",
     "recent_enrollments": "Đăng ký gần đây",
     "publish_first_course": "Xuất bản khóa học đầu tiên của bạn",
-    "publish_first_course_description": "Để theo dõi việc ghi danh, xuất bản một khóa học và mời sinh viên",
+    "publish_first_course_description": "Để theo dõi việc ghi danh, xuất bản một khóa học và mời học viên",
     "publish_course": "Xuất bản khóa học",
     "items_completed": "Các hạng mục đã hoàn thành",
     "currently_learning": "Hiện đang học",
@@ -4274,7 +4274,7 @@
     "streak": "Chuỗi ngày",
     "days_active": "ngày hoạt động",
     "items_done": "{completed} trong tổng số {total} đã hoàn thành",
-    "login_activity_title": "Hoạt động đăng nhập của sinh viên",
+    "login_activity_title": "Hoạt động đăng nhập của học viên",
     "login_activity_description": "Những ngày hoạt động tích cực nhất trong tuần (90 ngày qua)",
     "login_activity_no_data": "Chưa có hoạt động đăng nhập",
     "login_activity_logins": "lần đăng nhập",
@@ -4336,7 +4336,7 @@
         },
         "dashboard": {
           "title": "Bảng điều khiển",
-          "community": "cộng đồng",
+          "community": "Cộng đồng",
           "exercises": "Bài tập",
           "banner_image": "Hình ảnh biểu ngữ",
           "banner_image_btn": "Cập nhật hình ảnh biểu ngữ",
@@ -4353,10 +4353,10 @@
         "page_subtitle": "Chọn các tab, biểu ngữ, công cụ khóa học và các tính năng bổ sung mà học viên sẽ thấy.",
         "student_home": {
           "heading": "Trang chủ học viên",
-          "description": "Chọn nơi sinh viên đã đăng nhập đến khi họ mở trang chủ học viện của bạn. Khách truy cập chưa đăng nhập và nhóm của bạn vẫn nhìn thấy trang đích của bạn.",
+          "description": "Chọn nơi học viên đã đăng nhập đến khi họ mở trang chủ học viện của bạn. Khách truy cập chưa đăng nhập và nhóm của bạn vẫn nhìn thấy trang giới thiệu của bạn.",
           "label": "Trang chủ học viên đã đăng nhập",
           "placeholder": "Tìm kiếm trang và khóa học",
-          "option_default": "Trang đích (mặc định)",
+          "option_default": "Trang giới thiệu (mặc định)",
           "group_pages": "Cổng thông tin học tập",
           "group_courses": "Khóa học",
           "reason_disabled_toggle": "Bật nó ở phần Bảng điều khiển bên dưới",
@@ -4364,10 +4364,10 @@
           "courses_empty": "Chưa có khóa học nào được xuất bản",
           "load_more": "Tải thêm",
           "search_empty": "Không có trang hoặc khóa học nào khớp với \"{query}\"",
-          "warning_unavailable": "{destination} hiện không có sẵn cho sinh viên nên thay vào đó, chúng sẽ được gửi tới Trang tổng quan. Chọn một điểm đến khác hoặc cung cấp lại điểm đến đó.",
-          "warning_course_missing": "Khóa học bạn chọn đã bị xóa hoặc chưa được xuất bản, vì vậy, thay vào đó, sinh viên sẽ được gửi tới Trang tổng quan.",
-          "course_hint_open": "Học viên đã đăng ký sẽ đi thẳng vào bài học tiếp theo. Những sinh viên chưa đăng ký có thể tham gia chỉ bằng một cú nhấp chuột.",
-          "course_hint_restricted": "Học viên đã đăng ký sẽ đi thẳng vào bài học tiếp theo. Khóa học này được trả phí hoặc chỉ dành cho người được mời, vì vậy những sinh viên chưa đăng ký sẽ truy cập Trang tổng quan.",
+          "warning_unavailable": "{destination} hiện không có sẵn cho học viên nên thay vào đó, chúng sẽ được gửi tới Trang tổng quan. Chọn một điểm đến khác hoặc cung cấp lại điểm đến đó.",
+          "warning_course_missing": "Khóa học bạn chọn đã bị xóa hoặc chưa được xuất bản, vì vậy, thay vào đó, học viên sẽ được gửi tới Trang tổng quan.",
+          "course_hint_open": "Học viên đã đăng ký sẽ đi thẳng vào bài học tiếp theo. Những học viên chưa đăng ký có thể tham gia chỉ bằng một cú nhấp chuột.",
+          "course_hint_restricted": "Học viên đã đăng ký sẽ đi thẳng vào bài học tiếp theo. Khóa học này được trả phí hoặc chỉ dành cho người được mời, vì vậy những học viên chưa đăng ký sẽ truy cập Trang tổng quan.",
           "unavailable_badge": "Không có sẵn",
           "course_type_live": "Trực tiếp",
           "course_type_compliance": "Tuân thủ",
@@ -4423,7 +4423,7 @@
       },
       "landing_page": {
         "student_home_notice": {
-          "notice": "Sinh viên đã đăng nhập bỏ qua trang này và đi đến {destination}.",
+          "notice": "Học viên đã đăng nhập bỏ qua trang này và đi đến {destination}.",
           "change": "Thay đổi"
         }
       }
@@ -4455,7 +4455,7 @@
       "type_answer": "Nhập câu trả lời",
       "label": "Vui lòng nhập nhãn",
       "no_quizz": "Không có bài kiểm tra nào được tạo",
-      "interactive": "Tạo các câu đố tương tác với bảng điểm cho học sinh của bạn."
+      "interactive": "Tạo các câu đố tương tác với bảng điểm cho học viên của bạn."
     }
   },
   "markdown_editor": {
@@ -4466,7 +4466,7 @@
     "goto": "đi đến",
     "courses": "Khóa học",
     "home": "Trang chủ",
-    "classroomio_home": "Trang chủ ClassroomIO",
+    "classroomio_home": "Trang chủ VuonAI",
     "dashboard": "Bảng điều khiển",
     "discussion": "Thảo luận",
     "people": "mọi người",
@@ -4524,12 +4524,12 @@
     },
     "exercise": {
       "title": "Tạo một bài tập",
-      "desc": "Kiểm tra học sinh của bạn cho phép họ thể hiện sự hiểu biết của mình về vấn đề này",
+      "desc": "Kiểm tra học viên của bạn cho phép họ thể hiện sự hiểu biết của mình về vấn đề này",
       "button_label": "Tạo bài tập"
     },
     "lesson": {
       "title": "Tạo một bài học",
-      "desc": "Chia khóa học của bạn thành bài học mà học sinh có thể dễ dàng hiểu được",
+      "desc": "Chia khóa học của bạn thành bài học mà học viên có thể dễ dàng hiểu được",
       "button_label": "Tạo bài học"
     },
     "course": {
@@ -4568,7 +4568,7 @@
         "eyebrow_today": "Giá Early Adopter · Kết thúc hôm nay",
         "title": "Giá thấp có chủ đích. Không kéo dài lâu.",
         "title_closing": "Giá thấp có chủ đích. Sắp đóng.",
-        "body": "Chúng tôi giữ ClassroomIO ở mức giá phải chăng vì chúng tôi xây dựng nó cùng khách hàng, không chỉ dành cho họ. Hãy chốt mức giá hôm nay trước {date}. Sau đó, gói Early Adopter sẽ đóng và giá mới sẽ được áp dụng.",
+        "body": "Chúng tôi giữ VuonAI ở mức giá phải chăng vì chúng tôi xây dựng nó cùng khách hàng, không chỉ dành cho họ. Hãy chốt mức giá hôm nay trước {date}. Sau đó, gói Early Adopter sẽ đóng và giá mới sẽ được áp dụng.",
         "link": "Đọc lý do chúng tôi làm vậy"
       },
       "cta": {
@@ -4597,7 +4597,7 @@
         "body": "Cảm ơn bạn đã tin tưởng giao việc đào tạo khách hàng cho chúng tôi. Chúng tôi xây dựng sản phẩm này cho những đội như của bạn, và chúng tôi không chậm lại.",
         "start": "Bắt đầu xây dựng",
         "see_included": "Xem những gì được bao gồm",
-        "photo_alt": "Đội ngũ ClassroomIO tại DevFest"
+        "photo_alt": "Đội ngũ VuonAI tại DevFest"
       },
       "downgrade": {
         "cta_free": "Hạ xuống gói Free",
@@ -4617,7 +4617,7 @@
         "features_heading": "Tính năng bạn sẽ mất",
         "feature": {
           "customDomain": "Tên miền tùy chỉnh",
-          "removeBranding": "Gỡ thương hiệu ClassroomIO",
+          "removeBranding": "Gỡ thương hiệu VuonAI",
           "customBranding": "Thương hiệu tùy chỉnh",
           "certificates": "Chứng chỉ",
           "verifiableCertificates": "Ngày hết hạn chứng chỉ",
@@ -4641,9 +4641,9 @@
         "addons_note": "Giới hạn hiển thị là mức {plan} bao gồm. Các tiện ích bổ sung đang hoạt động và phần bổ sung được cấp có thể tăng thêm, nhưng phần bổ sung được cấp không có ngày kết thúc chỉ áp dụng với gói trả phí.",
         "portal_note": "Hủy gói đăng ký của bạn trong cổng thanh toán, cổng này mở trong tab mới. Bạn vẫn dùng {current} cho đến khi việc hủy có hiệu lực, sau đó tài khoản chuyển sang Free. Mỗi tiện ích bổ sung, như dung lượng lưu trữ thêm hoặc tổ chức bổ sung, là một gói đăng ký riêng: hãy hủy cả nó trong cổng, nếu không nó vẫn tiếp tục bị tính phí.",
         "portal_note_plan": "Thực hiện việc chuyển sang {plan} trong cổng thanh toán, cổng này mở trong tab mới. Bạn vẫn dùng {current} cho đến khi thay đổi có hiệu lực. Mỗi tiện ích bổ sung, như dung lượng lưu trữ thêm hoặc tổ chức bổ sung, là một gói đăng ký riêng và vẫn bị tính phí cho đến khi bạn hủy nó trong cổng.",
-        "portal_note_manual": "Cổng thanh toán quản lý các gói đăng ký Polar của bạn, chẳng hạn như tiện ích bổ sung. Gói {current} của bạn do ClassroomIO cấp, vì vậy ClassroomIO sẽ chuyển gói sang {plan}.",
-        "portal_support_link": "Gửi email cho bộ phận hỗ trợ ClassroomIO để đổi gói",
-        "support_note": "Gói của bạn do ClassroomIO quản lý nên không có cổng thanh toán. Hãy gửi email cho bộ phận hỗ trợ ClassroomIO để chuyển sang {plan}.",
+        "portal_note_manual": "Cổng thanh toán quản lý các gói đăng ký Polar của bạn, chẳng hạn như tiện ích bổ sung. Gói {current} của bạn do VuonAI cấp, vì vậy VuonAI sẽ chuyển gói sang {plan}.",
+        "portal_support_link": "Gửi email cho bộ phận hỗ trợ VuonAI để đổi gói",
+        "support_note": "Gói của bạn do VuonAI quản lý nên không có cổng thanh toán. Hãy gửi email cho bộ phận hỗ trợ VuonAI để chuyển sang {plan}.",
         "cancel": "Giữ {current}",
         "confirm_portal": "Mở cổng thanh toán",
         "confirm_support": "Liên hệ hỗ trợ"
@@ -4662,8 +4662,8 @@
     "people": "Mọi người",
     "dashboard": "Bảng điều khiển",
     "courses": "Khóa học",
-    "community": "cộng đồng",
-    "audience": "khán giả",
+    "community": "Cộng đồng",
+    "audience": "Người học",
     "media": "Phương tiện",
     "setup": "thiết lập",
     "help": "Trợ giúp",
@@ -4684,7 +4684,7 @@
     "upgrade_left": "còn {count}",
     "back_to_app": "Quay lại ứng dụng",
     "create": "Tạo",
-    "distribute": "phân phối",
+    "distribute": "Phân phối",
     "tools": "Công cụ",
     "marketing": "Tiếp thị",
     "org_analytics": "Học viện",
@@ -4693,7 +4693,7 @@
     "plan_usage": "Mức sử dụng gói"
   },
   "media_manager": {
-    "page_title": "Trình quản lý phương tiện - ClassroomIO",
+    "page_title": "Trình quản lý phương tiện - VuonAI",
     "heading": "Trình quản lý phương tiện",
     "empty": "Không tìm thấy nội dung nào",
     "usage": {
@@ -4957,7 +4957,7 @@
         "of_limit": "{used} / {limit}"
       },
       "plans_heading": "Gói",
-      "page_subtitle": "Gói của bạn, cổng thanh toán và cách bạn thanh toán cho ClassroomIO.",
+      "page_subtitle": "Gói của bạn, cổng thanh toán và cách bạn thanh toán cho VuonAI.",
       "banner": {
         "label": "Gói của bạn",
         "upgrade": "Nâng cấp gói",
@@ -4986,7 +4986,7 @@
     "integrations": {
       "heading": "Telegram",
       "sub_heading": "Kết nối tài khoản của bạn với điện tín để nhận thông báo về bất kỳ thay đổi nào trong ứng dụng.",
-      "step_authenticate": "Bước 1: Xác thực tài khoản của bạn thông qua bot ClassroomIO.",
+      "step_authenticate": "Bước 1: Xác thực tài khoản của bạn thông qua bot VuonAI.",
       "open_bot_button": "Mở Bot",
       "step_chatId": "Bước 2: Nhập ID trò chuyện được bot cung cấp cho bạn.",
       "connect_button": "Kết nối",
@@ -4995,7 +4995,7 @@
       "page_subtitle": "Kết nối Telegram để nhận thông báo khi có sự kiện quan trọng."
     },
     "landing_page": {
-      "heading": "Trang đích",
+      "heading": "Trang giới thiệu",
       "show_section": "Hiển thị phần",
       "hide_section": "Ẩn phần",
       "title": "Tiêu đề",
@@ -5199,7 +5199,7 @@
             "remove": "Xóa chỉ số",
             "label_field": "Nhãn",
             "value_field": "Giá trị",
-            "label_placeholder": "Sinh viên năng động",
+            "label_placeholder": "Học viên năng động",
             "value_placeholder": "1,200"
           }
         },
@@ -5207,7 +5207,7 @@
           "hero": "anh hùng",
           "hero_desc": "Dòng tiêu đề, nút hành động và hình ảnh chính.",
           "navigation": "Điều hướng",
-          "navigation_desc": "Các liên kết được hiển thị trong tiêu đề trang đích.",
+          "navigation_desc": "Các liên kết được hiển thị trong tiêu đề trang giới thiệu.",
           "callout": "Chú thích",
           "callout_desc": "Biểu ngữ quảng cáo tùy chọn hiển thị sau các khóa học.",
           "embed": "Nhúng",
@@ -5236,7 +5236,7 @@
           "card_title_placeholder": "ví dụ: Trung tâm trợ giúp",
           "card_placeholder_help": "Trung tâm trợ giúp",
           "card_placeholder_webinars": "Hội thảo trên web",
-          "card_placeholder_community": "cộng đồng",
+          "card_placeholder_community": "Cộng đồng",
           "card_description": "Mô tả thẻ",
           "card_description_placeholder": "ví dụ: Duyệt qua hướng dẫn và câu hỏi thường gặp",
           "card_href": "URL liên kết",
@@ -5250,7 +5250,7 @@
             "life_buoy": "Hỗ trợ",
             "book_open": "Tài liệu",
             "video": "Video / hội thảo trên web",
-            "users": "cộng đồng",
+            "users": "Cộng đồng",
             "message_circle": "Trò chuyện",
             "newspaper": "Tin tức",
             "rocket": "Bắt đầu",
@@ -5289,7 +5289,7 @@
       },
       "theme": {
         "heading": "Chọn một chủ đề",
-        "description": "Chọn phong cách trực quan mà khách truy cập nhìn thấy trên trang đích công khai của bạn.",
+        "description": "Chọn phong cách trực quan mà khách truy cập nhìn thấy trên trang giới thiệu công khai của bạn.",
         "cards": {
           "classic": {
             "title": "cổ điển",
@@ -5340,7 +5340,7 @@
       "gallery": {
         "heading": "Chủ đề phổ biến",
         "description": "Được tạo bằng các tính năng cốt lõi, bạn có thể dễ dàng tùy chỉnh — không cần mã hóa.",
-        "by_classroomio": "bởi ClassroomIO",
+        "by_classroomio": "bởi VuonAI",
         "add": "Thêm",
         "upgrade": "Nâng cấp",
         "apply_theme": "Áp dụng chủ đề",
@@ -5356,7 +5356,7 @@
         "field_nav_count_one": "{count} liên kết",
         "field_nav_count_other": "{count} liên kết",
         "hero_empty": "—",
-        "customize": "Tùy chỉnh trang đích"
+        "customize": "Tùy chỉnh trang giới thiệu"
       },
       "preview_tabs": {
         "label": "Trang xem trước",
@@ -5380,13 +5380,13 @@
         "custom_domain": {
           "heading": "Tên miền tùy chỉnh",
           "sub_heading": "Tùy chỉnh tên miền của bạn",
-          "body": "Tạo một URL tùy chỉnh để khán giả có thể truy cập tổ chức của bạn một cách dễ dàng",
+          "body": "Tạo một URL tùy chỉnh để người học có thể truy cập tổ chức của bạn một cách dễ dàng",
           "button": "Chỉnh sửa tên miền"
         },
         "customize_lms": {
           "heading": "Tùy chỉnh LMS",
           "sub_heading": "Cá nhân hóa tổ chức của bạn LMS",
-          "body": "Kiểm soát trải nghiệm học tập của học sinh. Bạn có thể bật hoặc tắt các tab và trang, cập nhật biểu ngữ LMS và nhận xét trong ứng dụng theo yêu cầu của tổ chức bạn",
+          "body": "Kiểm soát trải nghiệm học tập của học viên. Bạn có thể bật hoặc tắt các tab và trang, cập nhật biểu ngữ LMS và nhận xét trong ứng dụng theo yêu cầu của tổ chức bạn",
           "button": "Tùy chỉnh LMS"
         },
         "theme": {
@@ -5396,7 +5396,7 @@
           "add_theme": "Thêm chủ đề"
         }
       },
-      "page_subtitle": "Đặt tên, logo và chủ đề mà học sinh thấy cho tổ chức này."
+      "page_subtitle": "Đặt tên, logo và chủ đề mà học viên thấy cho tổ chức này."
     },
     "profile": {
       "heading": "Hồ sơ",
@@ -5419,12 +5419,12 @@
         "accepted": "Đã chấp nhận:",
         "validation_error": "Kích thước tệp vượt quá giới hạn tối đa:"
       },
-      "page_subtitle": "Tên, email và cách bạn xuất hiện ở mọi nơi bạn làm việc trong ClassroomIO."
+      "page_subtitle": "Tên, email và cách bạn xuất hiện ở mọi nơi bạn làm việc trong VuonAI."
     },
     "tabs": {
       "profile_tab": "Hồ sơ",
       "organization_tab": "Tổ chức",
-      "landing_page_tab": "Trang đích",
+      "landing_page_tab": "Trang giới thiệu",
       "billing_tab": "Thanh toán",
       "integrations_tab": "Tích hợp",
       "language_tab": "Ngôn ngữ",
@@ -5530,7 +5530,7 @@
         },
         "internal_enrollment_only": {
           "label": "Chỉ đăng ký nội bộ",
-          "description": "Khi được bật, chỉ những thành viên hiện tại trong tổ chức của bạn mới có thể đăng ký các khóa học của bạn. Mọi người khác phải được mời — họ không thể tự đăng ký từ trang khóa học, ngay cả khi khóa học mở cho sinh viên mới."
+          "description": "Khi được bật, chỉ những thành viên hiện tại trong tổ chức của bạn mới có thể đăng ký các khóa học của bạn. Mọi người khác phải được mời — họ không thể tự đăng ký từ trang khóa học, ngay cả khi khóa học mở cho học viên mới."
         }
       },
       "login": {
@@ -5733,7 +5733,7 @@
           "description": "Ghi danh, bài nộp, bài học, thông báo và hoàn thành trong các khóa học của bạn."
         }
       },
-      "personal_page_subtitle": "Chọn thông báo email bạn nhận từ ClassroomIO."
+      "personal_page_subtitle": "Chọn thông báo email bạn nhận từ VuonAI."
     },
     "account": {
       "language": "Ngôn ngữ",
@@ -5741,13 +5741,13 @@
     },
     "emails": {
       "page_title": "Mẫu email",
-      "language_note": "Email của sinh viên sử dụng ngôn ngữ bắt buộc của tổ chức bạn. Khi nó không được thực thi, email sẽ sử dụng tiếng Anh.",
-      "heading": "Mẫu email sinh viên",
-      "description": "Tùy chỉnh các email sinh viên nhận được. Email nhân viên luôn gửi bằng tiếng Anh.",
-      "paid_plan_note": "Nâng cấp gói dịch và tùy chỉnh email của sinh viên.",
+      "language_note": "Email của học viên sử dụng ngôn ngữ bắt buộc của tổ chức bạn. Khi nó không được thực thi, email sẽ sử dụng tiếng Anh.",
+      "heading": "Mẫu email học viên",
+      "description": "Tùy chỉnh các email học viên nhận được. Email nhân viên luôn gửi bằng tiếng Anh.",
+      "paid_plan_note": "Nâng cấp gói dịch và tùy chỉnh email của học viên.",
       "sending_in": "Gửi vào",
       "change": "Thay đổi",
-      "template_navigation": "Các loại email sinh viên",
+      "template_navigation": "Các loại email học viên",
       "edited": "Đã chỉnh sửa",
       "insert": "Chèn",
       "link_chip": "liên kết",
@@ -5767,7 +5767,7 @@
       "dynamic_content_description": "Chèn các giá trị hoặc một liên kết tùy chọn vào con trỏ. Giữ các dấu ngoặc nhọn không thay đổi để giá trị có thể được thêm vào lúc gửi.",
       "dynamic_link": "Chèn liên kết động",
       "protected_content": "Nội dung email được bảo vệ",
-      "protected_content_description": "Nút hành động, đích đến, nhãn hiệu và chân trang bắt buộc do ClassroomIO quản lý và không thể xóa được.",
+      "protected_content_description": "Nút hành động, đích đến, nhãn hiệu và chân trang bắt buộc do VuonAI quản lý và không thể xóa được.",
       "reset": "Đặt lại về mặc định đã dịch",
       "templates": {
         "studentCourseInvite": "Lời mời khóa học",
@@ -5786,16 +5786,16 @@
       "descriptions": {
         "studentCourseInvite": "Không còn gửi nữa; lời mời qua email dùng Lời mời tổ chức.",
         "studentOrgInvite": "Được gửi khi bạn mời ai đó vào tổ chức của mình.",
-        "studentCourseWelcome": "Được gửi khi một sinh viên nhận được quyền truy cập vào một khóa học.",
-        "studentCohortWelcome": "Được gửi khi một học sinh nhận được quyền truy cập vào một nhóm.",
-        "quizAssigned": "Được gửi khi một bài kiểm tra được giao cho một học sinh.",
-        "submissionGraded": "Được gửi khi bài tập nộp của học sinh được xem xét.",
+        "studentCourseWelcome": "Được gửi khi một học viên nhận được quyền truy cập vào một khóa học.",
+        "studentCohortWelcome": "Được gửi khi một học viên nhận được quyền truy cập vào một nhóm.",
+        "quizAssigned": "Được gửi khi một bài kiểm tra được giao cho một học viên.",
+        "submissionGraded": "Được gửi khi bài tập nộp của học viên được xem xét.",
         "cohortGoalReminder": "Được gửi khi mục tiêu nhóm thuần tập đến hạn hoặc quá hạn.",
         "studentCourseCompletion": "Gửi khi học viên hoàn thành khóa học.",
         "sessionReminder": "Được gửi trước phiên trực tiếp đã lên lịch.",
         "sessionUpdated": "Được gửi khi chi tiết phiên trực tiếp thay đổi.",
         "newsfeedPost": "Được gửi khi một bài viết khóa học mới được xuất bản.",
-        "studentProvePayment": "Được gửi khi sinh viên cần cung cấp bằng chứng thanh toán."
+        "studentProvePayment": "Được gửi khi học viên cần cung cấp bằng chứng thanh toán."
       },
       "groups": {
         "enrollment": "tuyển sinh",
@@ -5808,7 +5808,7 @@
         "expires_at": "Ngày hết hạn",
         "course_name": "Tên khóa học",
         "cohort_name": "Tên nhóm",
-        "student_name": "Tên sinh viên",
+        "student_name": "Tên học viên",
         "course_message": "Tin nhắn của giảng viên",
         "course_names": "Khóa học",
         "teacher_name": "Tên giáo viên",
@@ -5946,8 +5946,8 @@
       "command_palette": {
         "title": "Bảng lệnh",
         "description": "Tìm kiếm và điều hướng trong tổ chức của bạn",
-        "placeholder": "Tìm kiếm các khóa học, nhóm thuần tập, lộ trình học tập, tiện ích, sinh viên, thẻ, cài đặt...",
-        "org_placeholder": "Tìm kiếm các khóa học, nhóm thuần tập, lộ trình học tập, tiện ích, sinh viên, thẻ, cài đặt...",
+        "placeholder": "Tìm kiếm các khóa học, nhóm thuần tập, lộ trình học tập, tiện ích, học viên, thẻ, cài đặt...",
+        "org_placeholder": "Tìm kiếm các khóa học, nhóm thuần tập, lộ trình học tập, tiện ích, học viên, thẻ, cài đặt...",
         "lms_placeholder": "Tìm kiếm các khóa học, nhóm thuần tập, lộ trình học tập và trang học tập của bạn...",
         "lms_description": "Tìm kiếm và điều hướng trong học viện của bạn",
         "empty": "Không tìm thấy kết quả nào",
@@ -5962,7 +5962,7 @@
           "courses": "Khóa học",
           "widgets": "Widget",
           "tags": "Thẻ",
-          "students": "Sinh viên",
+          "students": "Học viên",
           "settings": "Cài đặt",
           "cohorts": "Nhóm học tập",
           "learning_paths": "Lộ trình học tập"
@@ -5977,10 +5977,10 @@
   "welcome_modal": {
     "label": "Bạn đã sẵn sàng",
     "title": "Chào mừng bạn. Chúng tôi rất vui khi bạn ở đây.",
-    "body": "Chúng tôi là đội ngũ xây dựng ClassroomIO. Chúng tôi tạo ra nó để khách hàng của bạn có thể học sản phẩm của bạn mà không cần gọi điện. Hãy thiết lập học viện của bạn.",
+    "body": "Chúng tôi là đội ngũ xây dựng VuonAI. Chúng tôi tạo ra nó để khách hàng của bạn có thể học sản phẩm của bạn mà không cần gọi điện. Hãy thiết lập học viện của bạn.",
     "create_course": "Tạo khóa học",
     "crash_course_link": "Tham gia khóa học cấp tốc",
-    "photo_alt": "Đội ngũ ClassroomIO trước trụ sở ClassroomIO",
+    "photo_alt": "Đội ngũ VuonAI trước trụ sở VuonAI",
     "close": "Đóng"
   },
   "onboarding": {
@@ -6030,7 +6030,7 @@
       "subtitle": "Chọn một cái gần nhất với cách nó hoạt động ngay bây giờ."
     },
     "use_cases": {
-      "label": "Bạn muốn sử dụng ClassroomIO để làm gì?",
+      "label": "Bạn muốn sử dụng VuonAI để làm gì?",
       "customer_training": "Đào tạo khách hàng về sản phẩm của tôi",
       "customer_certification": "Chứng nhận khách hàng hoặc đối tác",
       "partner_training": "Đào tạo đối tác hoặc đại lý",
@@ -6097,7 +6097,7 @@
     "live_class_label": "Lớp học trực tiếp",
     "live_class_subtitle": "Lý tưởng cho các chương trình đào tạo nơi các bài học dựa trên thời gian",
     "self_paced_label": "tự nhịp độ",
-    "self_paced_subtitle": "Tốt nhất cho các khóa học mà sinh viên có thể học theo tốc độ của riêng mình",
+    "self_paced_subtitle": "Tốt nhất cho các khóa học mà học viên có thể học theo tốc độ của riêng mình",
     "compliance_label": "Tuân thủ",
     "compliance_subtitle": "Đào tạo định kỳ với tính năng thi lại, nhắc nhở và theo dõi gia hạn",
     "public_label": "công cộng",
@@ -6189,7 +6189,7 @@
     "confirm_link_suffix": "để xác nhận email của bạn"
   },
   "public_courses": {
-    "page_title": "Khóa học - ClassroomIO",
+    "page_title": "Khóa học - VuonAI",
     "heading": "Khóa học",
     "subtitle": "Duyệt tất cả các khóa học được xuất bản",
     "clear_filters": "Xóa bộ lọc",
@@ -6222,7 +6222,7 @@
     "activities_label": "Hoạt động"
   },
   "tags_admin": {
-    "page_title": "Thẻ - ClassroomIO",
+    "page_title": "Thẻ - VuonAI",
     "heading": "Thẻ",
     "create": "Tạo",
     "tag_modal": {
@@ -6276,7 +6276,7 @@
   },
   "invite": {
     "organization": {
-      "page_title": "Tham gia cùng {orgName} trên ClassroomIO",
+      "page_title": "Tham gia cùng {orgName} trên VuonAI",
       "heading": "Bạn đã được mời",
       "description": "Hãy chấp nhận lời mời bên dưới để bắt đầu.",
       "heading_expired": "Lời mời này đã hết hạn",
@@ -6312,7 +6312,7 @@
       },
       "limit_reached": {
         "title": "Học viện này hiện đã đầy rồi",
-        "description": "{orgName} đã đạt đến giới hạn số sinh viên trong gói hiện tại nên chúng tôi không thể thêm bạn. Tài khoản của bạn vẫn ổn và bạn không làm gì gây ra điều này.",
+        "description": "{orgName} đã đạt đến giới hạn số học viên trong gói hiện tại nên chúng tôi không thể thêm bạn. Tài khoản của bạn vẫn ổn và bạn không làm gì gây ra điều này.",
         "technical_details": "Chi tiết kỹ thuật",
         "error_code": "Lỗi"
       },
@@ -6320,8 +6320,8 @@
       "loading": "Đang tải lời mời..."
     },
     "link": {
-      "page_title": "Tham gia cùng {orgName} trên ClassroomIO",
-      "invitation_student": "Bạn đã được mời tham gia {orgName} với tư cách là sinh viên.",
+      "page_title": "Tham gia cùng {orgName} trên VuonAI",
+      "invitation_student": "Bạn đã được mời tham gia {orgName} với tư cách là học viên.",
       "invitation_teacher": "Bạn đã được mời tham gia {orgName} với tư cách là giáo viên.",
       "invitation_admin": "Bạn đã được mời tham gia {orgName} với tư cách quản trị viên.",
       "invitation_fallback": "Bạn đã được mời tham gia {orgName} với tư cách là {role}.",
@@ -6367,17 +6367,17 @@
         "deprecated_badge": "Không dùng nữa",
         "secret_once": "Bí mật này được hiển thị một lần. Sao chép nó vào ứng dụng khách MCP của bạn ngay bây giờ."
       },
-      "page_subtitle": "Kết nối công cụ AI với ClassroomIO bằng cách đăng nhập. Gỡ một ứng dụng bất cứ lúc nào để cắt quyền truy cập của nó.",
+      "page_subtitle": "Kết nối công cụ AI với VuonAI bằng cách đăng nhập. Gỡ một ứng dụng bất cứ lúc nào để cắt quyền truy cập của nó.",
       "connections_tab": "Kết nối"
     },
     "api": {
-      "subtitle": "Quản lý khóa API để tích hợp với API công khai ClassroomIO.",
+      "subtitle": "Quản lý khóa API để tích hợp với API công khai VuonAI.",
       "keys": {
         "title": "Khóa API",
-        "description": "Các khóa này xác thực tổ chức hiện tại khi gọi API công khai ClassroomIO.",
+        "description": "Các khóa này xác thực tổ chức hiện tại khi gọi API công khai VuonAI.",
         "generate": "Tạo khóa API",
         "empty_title": "Chưa có khóa API",
-        "empty_description": "Tạo khóa API trong phạm vi tổ chức đầu tiên để sử dụng API công khai ClassroomIO.",
+        "empty_description": "Tạo khóa API trong phạm vi tổ chức đầu tiên để sử dụng API công khai VuonAI.",
         "modal": {
           "title": "Tạo khóa API",
           "description": "Chọn tên cho khóa API này trước khi tạo.",
@@ -6439,12 +6439,12 @@
       "disabled_description": "Chỉ quản trị viên tổ chức mới có thể quản lý tự động hóa, bao gồm các ứng dụng đã kết nối và khóa."
     },
     "zapier": {
-      "page_subtitle": "Tự động hóa ClassroomIO với hàng nghìn ứng dụng qua Zapier.",
+      "page_subtitle": "Tự động hóa VuonAI với hàng nghìn ứng dụng qua Zapier.",
       "permissions_description": "Chỉ quản trị viên tổ chức mới có thể kết nối Zapier và quản lý các kết nối của tổ chức.",
       "create_zap": "Tạo một Zap",
       "upgrade": {
         "title": "Nâng cấp để kết nối Zapier",
-        "description": "Gói hiện tại của bạn không bao gồm Zapier. Hãy nâng cấp để kết nối ClassroomIO với hàng nghìn ứng dụng.",
+        "description": "Gói hiện tại của bạn không bao gồm Zapier. Hãy nâng cấp để kết nối VuonAI với hàng nghìn ứng dụng.",
         "cta": "Nâng cấp gói"
       },
       "error": {
@@ -6457,7 +6457,7 @@
         "description": "Gói của bạn không còn bao gồm Zapier. Các Zap sẽ thất bại cho đến khi bạn nâng cấp; các kết nối của bạn vẫn được giữ nguyên."
       },
       "selfhosted": {
-        "title": "Zapier có sẵn trên ClassroomIO Cloud",
+        "title": "Zapier có sẵn trên VuonAI Cloud",
         "description": "Trên bản cài đặt tự lưu trữ (self-hosted), hãy sử dụng Webhooks với trigger Webhooks by Zapier và khóa API cho các hành động."
       },
       "page_title": "Zap",
@@ -6466,7 +6466,7 @@
       },
       "my_zaps": "Zap của tôi",
       "listing_card": {
-        "title": "Xem ClassroomIO trên Zapier",
+        "title": "Xem VuonAI trên Zapier",
         "description": "Xem mọi trình kích hoạt và hành động, cùng các Zap dựng sẵn cho những ứng dụng bạn dùng."
       },
       "connection": {
@@ -6491,13 +6491,13 @@
         "title": "Ngắt kết nối Zapier?",
         "description": "Các Zap sử dụng kết nối này sẽ dừng ngay lập tức và trình kích hoạt hoạt động {count} của nó sẽ bị xóa. Kết nối lại từ Zapier để sử dụng lại chúng.",
         "confirm": "Ngắt kết nối",
-        "zapier_side": "ClassroomIO không thể xóa kết nối khỏi tài khoản Zapier của bạn, vì vậy hãy xóa kết nối đó luôn.",
+        "zapier_side": "VuonAI không thể xóa kết nối khỏi tài khoản Zapier của bạn, vì vậy hãy xóa kết nối đó luôn.",
         "open_zapier_connections": "Mở kết nối Zapier"
       }
     },
     "webhooks": {
-      "page_subtitle": "Gửi các sự kiện ClassroomIO theo thời gian thực đến Slack, CRM hoặc backend của riêng bạn.",
-      "description": "ClassroomIO gửi một HTTP POST đã ký đến URL của bạn mỗi khi một sự kiện được chọn xảy ra. Các lần gửi thất bại sẽ được tự động thử lại.",
+      "page_subtitle": "Gửi các sự kiện VuonAI theo thời gian thực đến Slack, CRM hoặc backend của riêng bạn.",
+      "description": "VuonAI gửi một HTTP POST đã ký đến URL của bạn mỗi khi một sự kiện được chọn xảy ra. Các lần gửi thất bại sẽ được tự động thử lại.",
       "permissions_description": "Chỉ quản trị viên tổ chức mới có thể tạo, chỉnh sửa hoặc xóa webhook.",
       "create": "Webhook mới",
       "empty_title": "Chưa có webhook nào",
@@ -6538,7 +6538,7 @@
       "form": {
         "create_title": "Webhook mới",
         "edit_title": "Chỉnh sửa webhook",
-        "description": "Chọn nơi ClassroomIO gửi sự kiện và những sự kiện nào sẽ được gửi.",
+        "description": "Chọn nơi VuonAI gửi sự kiện và những sự kiện nào sẽ được gửi.",
         "sections": {
           "endpoint": "Điểm cuối",
           "events": "Sự kiện"
@@ -6549,7 +6549,7 @@
         "payload_url_help": "Phải là URL HTTPS công khai trả về phản hồi 2xx trong vòng 10 giây.",
         "secret": "Khóa bí mật ký",
         "secret_placeholder": "Để trống để tạo tự động",
-        "secret_help": "Dùng để ký mọi yêu cầu để bạn có thể xác minh yêu cầu đó đến từ ClassroomIO.",
+        "secret_help": "Dùng để ký mọi yêu cầu để bạn có thể xác minh yêu cầu đó đến từ VuonAI.",
         "secret_edit_placeholder": "Để trống để giữ khóa bí mật hiện tại",
         "secret_edit_help": "Nhập giá trị mới để thay thế khóa bí mật. Khóa hiện tại không bao giờ được hiển thị.",
         "verify_ssl": "Xác minh chứng chỉ SSL",
@@ -6689,7 +6689,7 @@
         "add_questions": "Đang thêm câu hỏi",
         "update_questions": "Đang cập nhật câu hỏi",
         "reorder_content": "Đang sắp xếp lại nội dung",
-        "update_course_landing_page": "Đang cập nhật trang đích",
+        "update_course_landing_page": "Đang cập nhật trang giới thiệu",
         "check_course_go_live_readiness": "Đang kiểm tra điều kiện xuất bản",
         "go_live_course": "Đang xuất bản khóa học",
         "generate_course_plan": "Đang tạo kế hoạch khóa học",
@@ -6743,7 +6743,7 @@
         "get_lesson_content": "Đã tải nội dung bài học",
         "get_exercise_details": "Đã tải bài tập",
         "reorder_content": "Đã sắp xếp lại nội dung",
-        "update_course_landing_page": "Đã cập nhật trang đích: {title}",
+        "update_course_landing_page": "Đã cập nhật trang giới thiệu: {title}",
         "check_go_live_ready": "{warningCount, plural, =0{Sẵn sàng xuất bản} other{Sẵn sàng xuất bản — # cảnh báo}}",
         "check_go_live_blocked": "{blockerCount, plural, one{# vấn đề cần giải quyết trước khi xuất bản} other{# vấn đề cần giải quyết trước khi xuất bản}}",
         "go_live_published": "Đã xuất bản khóa học: {title}",
@@ -7041,11 +7041,11 @@
     },
     "layout_description": {
       "card_grid": "Danh mục mục đích chung với nhiều không gian thở.",
-      "tag_filter": "Hãy để học sinh thu hẹp một danh mục rộng theo chủ đề.",
+      "tag_filter": "Hãy để học viên thu hẹp một danh mục rộng theo chủ đề.",
       "carousel": "Các hàng nổi bật trong phần trang chủ chặt chẽ.",
       "primary_course": "Quảng bá một khóa học hàng đầu hoặc mới ra mắt.",
       "compact_list": "Nhúng thanh bên và các trang có dấu chân tối thiểu.",
-      "editorial_spotlight": "Các trang đích theo phong cách blog và các lựa chọn được tuyển chọn.",
+      "editorial_spotlight": "Các trang giới thiệu theo phong cách blog và các lựa chọn được tuyển chọn.",
       "category_shelf": "Danh mục lớn được nhóm theo chủ đề, dễ quét."
     },
     "layout": {
@@ -7147,9 +7147,9 @@
     "title": "Tuân thủ",
     "subtitle": "Theo dõi trạng thái chứng nhận trên mọi khóa học tuân thủ trong tổ chức của bạn.",
     "learners": {
-      "heading": "Sinh viên",
+      "heading": "Học viên",
       "subtitle": "{count, number} khớp",
-      "empty": "Không có học sinh nào phù hợp với bộ lọc này",
+      "empty": "Không có học viên nào phù hợp với bộ lọc này",
       "learner": "Học viên",
       "course": "Khóa học",
       "status": "Trạng thái",
@@ -7158,10 +7158,10 @@
     },
     "courses": {
       "heading": "Khóa học",
-      "description": "Các khóa học tuân thủ về số lượng tình trạng sinh viên",
+      "description": "Các khóa học tuân thủ về số lượng tình trạng học viên",
       "empty": "Chưa có khóa học tuân thủ nào",
       "course": "Khóa học",
-      "learners": "Sinh viên",
+      "learners": "Học viên",
       "completion": "Hoàn thành"
     },
     "filter": {
@@ -7187,11 +7187,11 @@
     },
     "tabs": {
       "courses": "Theo khóa học",
-      "learners": "Sinh viên"
+      "learners": "Học viên"
     },
     "summary": {
       "heading": "Trạng thái học viên",
-      "description": "Đếm số học sinh trong tất cả các khóa học tuân thủ."
+      "description": "Đếm số học viên trong tất cả các khóa học tuân thủ."
     }
   },
   "public_course": {
@@ -7206,7 +7206,7 @@
     },
     "powered_by": {
       "label": "Được cung cấp bởi",
-      "brand": "ClassroomIO"
+      "brand": "VuonAI"
     },
     "footer_nav": {
       "previous": "trước đó",
@@ -7301,8 +7301,8 @@
       "tutorSummaryTitle": "Gia sư AI sử dụng hợp lý",
       "atCap": "Ở mức tối đa",
       "approaching": "Đang đến gần nắp",
-      "totalActive": "Sinh viên năng động trong tháng này",
-      "learnersHeading": "Sinh viên",
+      "totalActive": "Học viên năng động trong tháng này",
+      "learnersHeading": "Học viên",
       "headerLearner": "Học viên",
       "headerMessages": "Tin nhắn",
       "headerTokens": "Mã thông báo",
@@ -7330,7 +7330,7 @@
     "assessmentMode": {
       "hint_only": "Chỉ gợi ý (không có câu trả lời trực tiếp)",
       "direct_answer": "Cho phép trả lời trực tiếp",
-      "block_during_exercise": "Chặn trợ giúp khi học sinh đang làm bài tập"
+      "block_during_exercise": "Chặn trợ giúp khi học viên đang làm bài tập"
     },
     "responseLength": {
       "short": "Ngắn (1–3 câu)",
@@ -7348,16 +7348,16 @@
       "enabled": "Đã bật gia sư AI",
       "persona": "Persona gia sư",
       "customPersona": "Tính cách tùy chỉnh",
-      "customPersona_description": "Mô tả cách phát âm của gia sư - giọng điệu, phong cách xưng hô, bất cứ điều gì cụ thể đối với khán giả của bạn.",
+      "customPersona_description": "Mô tả cách phát âm của gia sư - giọng điệu, phong cách xưng hô, bất cứ điều gì cụ thể đối với người học của bạn.",
       "responseLength": "Độ dài phản hồi",
       "welcomeMessage": "Tin nhắn chào mừng",
       "welcomeMessage_description": "Hiển thị ở trên câu trả lời của gia sư đầu tiên trong mỗi cuộc trò chuyện mới.",
       "disclaimerFooter": "Chân trang từ chối trách nhiệm",
-      "disclaimerFooter_description": "Được thêm vào mỗi câu trả lời của gia sư để học sinh nhớ rằng gia sư không phải là một con người.",
+      "disclaimerFooter_description": "Được thêm vào mỗi câu trả lời của gia sư để học viên nhớ rằng gia sư không phải là một con người.",
       "thingsToSay": "Những điều cần nói",
-      "thingsToSay_description": "Ví dụ: “Luôn nhắc học sinh đọc giáo trình trước tuần thứ 3”. “Khuyến khích học sinh tóm tắt bài học bằng lời lẽ của mình.”",
+      "thingsToSay_description": "Ví dụ: “Luôn nhắc học viên đọc giáo trình trước tuần thứ 3”. “Khuyến khích học viên tóm tắt bài học bằng lời lẽ của mình.”",
       "thingsNotToSay": "Những điều không nên nói",
-      "thingsNotToSay_description": "Ví dụ: \"Đừng tiết lộ câu trả lời cho bài kiểm tra cuối kỳ.\" \"Đừng bao giờ nói với học sinh bạn đã viết bài đánh giá nào.\"",
+      "thingsNotToSay_description": "Ví dụ: \"Đừng tiết lộ câu trả lời cho bài kiểm tra cuối kỳ.\" \"Đừng bao giờ nói với học viên bạn đã viết bài đánh giá nào.\"",
       "forbiddenTopics": "Chủ đề bị cấm",
       "forbiddenTopics_description": "Danh sách được phân tách bằng dấu phẩy. Gia sư sẽ từ chối thảo luận về những điều này.",
       "forbiddenTopics_placeholder": "chính trị, tôn giáo, tư vấn y tế cá nhân",
@@ -7381,11 +7381,11 @@
       "guidance": "Điều nên nói · điều không nên nói",
       "guidance_description": "Hướng dẫn bằng văn bản tự do mà gia sư sẽ tuân theo trong mỗi câu trả lời, cùng với danh sách tùy chọn các chủ đề không được phép.",
       "assessment": "Bài tập và đánh giá",
-      "assessment_description": "Cách gia sư cư xử khi học sinh yêu cầu giúp đỡ làm bài tập.",
+      "assessment_description": "Cách gia sư cư xử khi học viên yêu cầu giúp đỡ làm bài tập.",
       "grounding": "Căn cứ & trích dẫn",
       "grounding_description": "Giới hạn những gì gia sư có thể nói và liệu nó có trích dẫn tài liệu khóa học hay không.",
       "escalation": "Leo thang",
-      "escalation_description": "Nơi chỉ điểm cho học sinh khi họ cần một con người thực sự.",
+      "escalation_description": "Nơi chỉ điểm cho học viên khi họ cần một con người thực sự.",
       "inheritance": "Kế thừa khóa học",
       "inheritance_description": "Kế thừa mặc định của tổ chức hoặc đặt ghi đè cho từng khóa học."
     },
@@ -7478,7 +7478,7 @@
       "views": {
         "all": "Tất cả mọi người",
         "tutors": "Gia sư",
-        "students": "Sinh viên",
+        "students": "Học viên",
         "pending_invites": "Lời mời đang chờ xử lý",
         "never_logged_in": "Chưa bao giờ đăng nhập"
       },
@@ -7501,8 +7501,8 @@
       "no_matching_courses": "Không có khóa học phù hợp với tìm kiếm của bạn.",
       "no_matching_cohort_courses": "Không có nhóm học tập khóa học phù hợp với tìm kiếm của bạn.",
       "pagination_status": "Trang {page} trong tổng số {totalPages}",
-      "published_access_callout_title": "Quyền truy cập của sinh viên",
-      "published_access_callout_description": "Sinh viên chỉ có quyền truy cập vào các khóa học được xuất bản. Các khóa học có thể nằm trong nhóm này cho nhóm của bạn mặc dù vẫn chưa được xuất bản nhưng chúng vẫn bị ẩn với học sinh cho đến khi bạn xuất bản chúng.",
+      "published_access_callout_title": "Quyền truy cập của học viên",
+      "published_access_callout_description": "Học viên chỉ có quyền truy cập vào các khóa học được xuất bản. Các khóa học có thể nằm trong nhóm này cho nhóm của bạn mặc dù vẫn chưa được xuất bản nhưng chúng vẫn bị ẩn với học viên cho đến khi bạn xuất bản chúng.",
       "empty_student_description": "Chưa có khóa học nào được xuất bản trong nhóm này.",
       "add_count": "Thêm {count} {count, plural, other {khóa học}}",
       "adding": "Đang thêm khóa học…",
@@ -7557,7 +7557,7 @@
       "analytics": "Phân tích",
       "identity": {
         "label": "Nhóm học tập",
-        "students": "{count, plural, other {# sinh viên}}",
+        "students": "{count, plural, other {# học viên}}",
         "courses": "{count, plural, other {# khóa học}}",
         "back_to_list": "Tất cả nhóm học tập",
         "switch": "Chuyển nhóm học tập",
@@ -7575,12 +7575,12 @@
     "no_matching_cohorts": "Không có nhóm học tập nào phù hợp với bộ lọc của bạn.",
     "card": {
       "courses": "Khóa học",
-      "students": "Sinh viên"
+      "students": "Học viên"
     },
     "table": {
       "name": "Tên",
       "courses": "Khóa học",
-      "students": "Sinh viên",
+      "students": "Học viên",
       "status": "Trạng thái",
       "description": "Mô tả"
     },
@@ -7595,7 +7595,7 @@
       "descending": "Giảm dần",
       "sort_name": "Tên",
       "sort_courses": "Khóa học",
-      "sort_students": "Sinh viên",
+      "sort_students": "Học viên",
       "sort_status": "Trạng thái"
     },
     "invite_sent": "Đã gửi lời mời",
@@ -7608,7 +7608,7 @@
       "created": "Đã tạo mục tiêu",
       "updated": "Đã cập nhật mục tiêu",
       "deleted": "Đã xóa mục tiêu",
-      "delete_confirm": "Xóa mục tiêu này? Lịch sử trạng thái của mỗi học sinh sẽ bị xóa.",
+      "delete_confirm": "Xóa mục tiêu này? Lịch sử trạng thái của mỗi học viên sẽ bị xóa.",
       "lms": {
         "heading": "Mục tiêu của bạn",
         "empty_title": "Không có mục tiêu nào được giao",
@@ -7635,7 +7635,7 @@
       },
       "deadline_kind": {
         "absolute": "Ngày tuyệt đối",
-        "relative_to_join": "Liên quan đến việc sinh viên tham gia",
+        "relative_to_join": "Liên quan đến việc học viên tham gia",
         "recurring": "Định kỳ",
         "none": "Không có thời hạn"
       },
@@ -7656,7 +7656,7 @@
         "type_label": "Loại",
         "courses_label": "Khóa học",
         "required_count_label": "Số lượng khóa học yêu cầu",
-        "score_threshold_label": "Điểm đậu của mỗi học sinh (%)",
+        "score_threshold_label": "Điểm đậu của mỗi học viên (%)",
         "team_pass_rate_label": "Tỷ lệ vượt qua của đội (%)",
         "deadline_label": "Hạn chót",
         "deadline_date_label": "Ngày hết hạn",
@@ -7687,7 +7687,7 @@
       "disabled": "Liên kết mời đã bị vô hiệu hóa"
     },
     "join": {
-      "page_title": "Tham gia {resourceName} trên ClassroomIO",
+      "page_title": "Tham gia {resourceName} trên VuonAI",
       "invitation": "Bạn đã được mời tham gia {resourceName} tại {orgName}.",
       "course_button": "Tham gia khóa học",
       "cohort_button": "Tham gia nhóm",
@@ -7813,14 +7813,14 @@
     },
     "gallery": {
       "title": "Thư viện mẫu",
-      "subtitle": "Bắt đầu một khóa học từ một trong các mẫu của bạn hoặc một mẫu do ClassroomIO xây dựng.",
+      "subtitle": "Bắt đầu một khóa học từ một trong các mẫu của bạn hoặc một mẫu do VuonAI xây dựng.",
       "search": "Tìm mẫu",
       "scope_all": "Tất cả các mẫu",
       "scope_org": "Mẫu của tôi",
       "scope_global": "Lớp họcIO",
       "empty_org": "Bạn chưa tạo bất kỳ mẫu nào. Lưu bất kỳ khóa học nào dưới dạng mẫu từ menu ⋯ của nó.",
       "no_match": "Không có mẫu nào khớp với “{query}”.",
-      "empty_global": "Chưa có mẫu của ClassroomIO.",
+      "empty_global": "Chưa có mẫu của VuonAI.",
       "back": "Tất cả các khóa học",
       "scope_account": "Đã chia sẻ"
     },
@@ -7864,8 +7864,8 @@
       "copy": "Lưu một bản sao làm mẫu",
       "copy_description": "Khóa học vẫn như cũ.",
       "convert": "Chuyển đổi khóa học này",
-      "convert_description": "Khóa học trở thành một khuôn mẫu. Nó không thể được xuất bản hoặc có sinh viên.",
-      "has_students": "Có {count, plural, one {# học sinh} other {# học sinh}} — thay vào đó hãy lưu một bản sao.",
+      "convert_description": "Khóa học trở thành một khuôn mẫu. Nó không thể được xuất bản hoặc có học viên.",
+      "has_students": "Có {count, plural, one {# học viên} other {# học viên}} — thay vào đó hãy lưu một bản sao.",
       "unpublish": "Chuyển đổi chưa xuất bản khóa học này.",
       "name": "Tên mẫu",
       "save_button": "Lưu mẫu",
@@ -8440,7 +8440,7 @@
       "status": "Trạng thái",
       "trend": "Xu hướng",
       "cohort": "đoàn hệ",
-      "created": "Tạo",
+      "created": "Ngày tạo",
       "overdue": "Quá hạn",
       "health": "Sức khỏe",
       "section": "Phần khóa học",
@@ -8558,7 +8558,7 @@
       "dashboard_failed": "Phân tích không thể tải",
       "not_permitted": "Bạn không có quyền truy cập vào những phân tích này",
       "no_exercises": "Không có bài tập nào trong khóa học này",
-      "no_exercises_description": "Điểm sẽ xuất hiện khi bài tập được thêm vào và học sinh nộp bài.",
+      "no_exercises_description": "Điểm sẽ xuất hiện khi bài tập được thêm vào và học viên nộp bài.",
       "no_growth_yet": "Chưa ghi nhận tăng trưởng học viên trong kỳ này."
     },
     "scope_empty": {
@@ -8765,8 +8765,8 @@
   },
   "oauth": {
     "consent": {
-      "page_title": "Kết nối ứng dụng với ClassroomIO",
-      "title": "Kết nối {client} với ClassroomIO",
+      "page_title": "Kết nối ứng dụng với VuonAI",
+      "title": "Kết nối {client} với VuonAI",
       "subtitle": "Chọn tổ chức mà {client} có thể truy cập.",
       "organization_label": "Tổ chức",
       "no_organizations_title": "Không có tổ chức nào",
@@ -8824,7 +8824,7 @@
       },
       "organization": {
         "read": "Xem cài đặt tổ chức",
-        "write": "Chỉnh sửa cài đặt tổ chức, trang đích và mẫu email"
+        "write": "Chỉnh sửa cài đặt tổ chức, trang giới thiệu và mẫu email"
       },
       "analytics": {
         "read": "Xem phân tích",
@@ -8849,10 +8849,10 @@
     },
     "connect": {
       "title": "Kết nối từ Claude hoặc ChatGPT",
-      "description": "Thêm ClassroomIO làm trình kết nối tùy chỉnh trong ứng dụng AI của bạn bằng URL này, sau đó đăng nhập và phê duyệt quyền truy cập.",
+      "description": "Thêm VuonAI làm trình kết nối tùy chỉnh trong ứng dụng AI của bạn bằng URL này, sau đó đăng nhập và phê duyệt quyền truy cập.",
       "step_1": "Trong ứng dụng AI, mở cài đặt trình kết nối hoặc tích hợp và thêm một trình kết nối tùy chỉnh.",
       "step_2": "Dán URL ở trên và bắt đầu kết nối.",
-      "step_3": "Đăng nhập vào ClassroomIO, chọn tổ chức này và phê duyệt các quyền."
+      "step_3": "Đăng nhập vào VuonAI, chọn tổ chức này và phê duyệt các quyền."
     },
     "connected_apps": {
       "title": "Ứng dụng đã kết nối",
@@ -8869,8 +8869,8 @@
     "watch_video": "Xem video",
     "new_badge": "Mới",
     "connect_claude": {
-      "title": "Kết nối ClassroomIO với Claude",
-      "description": "Xem cách kết nối ClassroomIO với Claude và những gì bạn có thể yêu cầu. 4 phút."
+      "title": "Kết nối VuonAI với Claude",
+      "description": "Xem cách kết nối VuonAI với Claude và những gì bạn có thể yêu cầu. 4 phút."
     },
     "lesson_blocks": {
       "title": "Giới thiệu khối bài học",
@@ -9226,7 +9226,7 @@
         "completed": "Đã hoàn thành"
       },
       "table": {
-        "learner": "Sinh viên",
+        "learner": "Học viên",
         "progress": "Tiến trình đường dẫn",
         "current_course": "Khóa học hiện tại",
         "enrolled": "Đã đăng ký",
@@ -9237,7 +9237,7 @@
         "not_started": "Chưa bắt đầu"
       },
       "remove": {
-        "title": "Xóa sinh viên",
+        "title": "Xóa học viên",
         "title_non_student": "Xóa thành viên",
         "confirm": "Bạn có chắc muốn xóa {name} khỏi lộ trình học tập này không? Họ sẽ mất quyền truy cập khóa học mà lộ trình này cấp, nhưng vẫn giữ tiến độ của mình.",
         "confirm_non_student": "Bạn có chắc muốn xóa {name} khỏi lộ trình này? Người này sẽ mất quyền quản lý lộ trình.",
@@ -9245,14 +9245,14 @@
         "yes": "Xóa"
       },
       "change_role_to_tutor": "Làm gia sư",
-      "change_role_to_student": "Làm sinh viên",
-      "empty": "Chưa có học viên nào đăng ký. Thêm sinh viên để bắt đầu.",
-      "no_results": "Không có sinh viên phù hợp với tìm kiếm của bạn.",
+      "change_role_to_student": "Làm học viên",
+      "empty": "Chưa có học viên nào đăng ký. Thêm học viên để bắt đầu.",
+      "no_results": "Không có học viên phù hợp với tìm kiếm của bạn.",
       "invite": {
-        "title": "Thêm sinh viên vào đường dẫn",
+        "title": "Thêm học viên vào đường dẫn",
         "bulk_title": "Mời qua email",
         "bulk_description": "Nhập các địa chỉ email được phân tách bằng dấu phẩy hoặc dòng mới.",
-        "bulk_submit": "Thêm sinh viên"
+        "bulk_submit": "Thêm học viên"
       },
       "add": "Thêm",
       "last_login_at": "Lần đăng nhập cuối",
@@ -9261,9 +9261,9 @@
       "delete_profile": "Xóa",
       "invite_modal": {
         "loading": "Đang thêm…",
-        "student_limit_reached": "Bạn đã đạt đến giới hạn sinh viên trong gói của mình. Nâng cấp để thêm sinh viên.",
+        "student_limit_reached": "Bạn đã đạt đến giới hạn học viên trong gói của mình. Nâng cấp để thêm học viên.",
         "invite": "Mời gia sư",
-        "invite_students": "Mời sinh viên",
+        "invite_students": "Mời học viên",
         "finish": "Kết thúc",
         "bulk_enroll_queued": "Đang đăng ký {count} thành viên ở chế độ nền…",
         "bulk_enroll_success": "Đã đăng ký {enrolled} thành viên ({invited} đã mời)",
@@ -9275,10 +9275,10 @@
     },
     "analytics": {
       "title": "Phân tích",
-      "subtitle": "Học sinh đang di chuyển trên con đường như thế nào.",
+      "subtitle": "Học viên đang di chuyển trên con đường như thế nào.",
       "stat": {
         "learners": "Học viên",
-        "active": "Sinh viên năng động",
+        "active": "Học viên năng động",
         "active_desc": "đã làm việc trong 14 ngày qua",
         "completion_rate": "Tỷ lệ hoàn thành",
         "completion_desc": "{completed} trong tổng số {total} đã hoàn thành",
@@ -9292,7 +9292,7 @@
       },
       "funnel": {
         "title": "Kênh khóa học",
-        "subtitle": "Có bao nhiêu học sinh đã đạt và hoàn thành mỗi khóa học theo thứ tự.",
+        "subtitle": "Có bao nhiêu học viên đã đạt và hoàn thành mỗi khóa học theo thứ tự.",
         "completed": "hoàn thành",
         "in_progress": "đang tiến hành",
         "drop": "{count} {count, plural, =1 {học viên} other {học viên}} đã bỏ học sau Khóa học {n}",
@@ -9300,13 +9300,13 @@
         "certificates": "{count} {count, plural, =1 {chứng chỉ} other {chứng chỉ}} khác được trao"
       },
       "stuck": {
-        "title": "Nơi học sinh mắc kẹt",
+        "title": "Nơi học viên mắc kẹt",
         "subtitle": "Những bài học, bài tập gây cản trở cho học viên nhiều nhất hiện nay.",
         "badge": "{count} bị kẹt",
         "lesson_desc": "{count} {count, plural, =1 {học viên} other {học viên}} đã dừng lại ở bài học này.",
         "exercise_desc": "{count} {count, plural, =1 {học viên} other {học viên}} đã dừng lại ở bài tập này.",
-        "empty": "Hiện tại không có học sinh nào bị mắc kẹt. Tiến bộ lớn!",
-        "empty_desc": "Khi học sinh gặp khó khăn, họ sẽ xuất hiện ở đây.",
+        "empty": "Hiện tại không có học viên nào bị mắc kẹt. Tiến bộ lớn!",
+        "empty_desc": "Khi học viên gặp khó khăn, họ sẽ xuất hiện ở đây.",
         "lesson_prefix": "Bài học:",
         "exercise_prefix": "Bài tập:",
         "showing": "Đang hiển thị {start} đến {end} trong tổng số {total} mục",
@@ -9316,9 +9316,9 @@
         }
       },
       "students": {
-        "subtitle": "Tiến trình lộ trình của mỗi học sinh, khóa học hiện tại và ngày ghi danh.",
+        "subtitle": "Tiến trình lộ trình của mỗi học viên, khóa học hiện tại và ngày ghi danh.",
         "courses_completed": "Khóa học đã hoàn thành",
-        "title": "Tổng quan về tiến bộ của học sinh"
+        "title": "Tổng quan về tiến bộ của học viên"
       },
       "member": {
         "courses_title": "Các khóa học trong lộ trình này",
@@ -9332,14 +9332,14 @@
         "export": "Xuất CSV",
         "progress_label": "Tiến trình đường dẫn"
       },
-      "empty": "Chưa có dữ liệu. Ghi danh sinh viên và họ sẽ bắt đầu xuất hiện ở đây.",
-      "empty_desc": "Ghi danh học sinh vào lộ trình này và tiến bộ của họ sẽ hiển thị ở đây.",
+      "empty": "Chưa có dữ liệu. Ghi danh học viên và họ sẽ bắt đầu xuất hiện ở đây.",
+      "empty_desc": "Ghi danh học viên vào lộ trình này và tiến bộ của họ sẽ hiển thị ở đây.",
       "export": {
         "status": "Trạng thái"
       }
     },
     "landing_editor": {
-      "heading": "Trang đích",
+      "heading": "Trang giới thiệu",
       "subtitle": "Kiểm soát những gì khách truy cập nhìn thấy trên trang lộ trình công khai tại /path/{slug}.",
       "headline": "Tiêu đề",
       "subheadline": "Tiêu đề phụ",
@@ -9358,7 +9358,7 @@
     "certificate": {
       "title": "Chứng chỉ",
       "awarded_count": "{count, plural, =0 {Chưa có chứng chỉ nào được cấp} =1 {1 chứng chỉ đã được cấp cho đến nay} other {# chứng chỉ đã được cấp cho đến nay}}",
-      "allow": "Cho phép sinh viên tải xuống chứng chỉ",
+      "allow": "Cho phép học viên tải xuống chứng chỉ",
       "email_message_label": "Tin nhắn email",
       "email_message_placeholder": "ví dụ: Chúc mừng bạn đã hoàn thành lộ trình học tập!",
       "editor": {
@@ -9411,11 +9411,11 @@
       },
       "private": {
         "label": "Lộ trình riêng tư",
-        "description": "Ẩn khỏi trang đích, danh mục và khám phá của bạn. Học viên không thể tự đăng ký; họ chỉ tham gia qua liên kết mời hoặc khi bạn ghi danh cho họ."
+        "description": "Ẩn khỏi trang giới thiệu, danh mục và khám phá của bạn. Học viên không thể tự đăng ký; họ chỉ tham gia qua liên kết mời hoặc khi bạn ghi danh cho họ."
       },
       "publishing": {
         "legend": "Xuất bản",
-        "desc": "Hiển thị lộ trình học tập này cho học viên. Lộ trình riêng tư không bao giờ xuất hiện trên trang đích của bạn. Khi chưa được xuất bản, học viên trong lộ trình cũng không thể xem nó. Xuất bản lộ trình cũng sẽ xuất bản các khóa học chưa xuất bản trong đó mà bạn giảng dạy hoặc quản trị. Mẫu khóa học, khóa học tuân thủ không có hạn chót và khóa học trả phí không có liên kết thanh toán vẫn chưa được xuất bản.",
+        "desc": "Hiển thị lộ trình học tập này cho học viên. Lộ trình riêng tư không bao giờ xuất hiện trên trang giới thiệu của bạn. Khi chưa được xuất bản, học viên trong lộ trình cũng không thể xem nó. Xuất bản lộ trình cũng sẽ xuất bản các khóa học chưa xuất bản trong đó mà bạn giảng dạy hoặc quản trị. Mẫu khóa học, khóa học tuân thủ không có hạn chót và khóa học trả phí không có liên kết thanh toán vẫn chưa được xuất bản.",
         "published": "Đã xuất bản",
         "unpublished": "Chưa được xuất bản"
       },
@@ -9433,7 +9433,7 @@
     },
     "listing": {
       "title": "Lộ trình học tập",
-      "subtitle": "Tạo và quản lý trải nghiệm học tập có cấu trúc nhằm hướng dẫn sinh viên qua nhiều khóa học.",
+      "subtitle": "Tạo và quản lý trải nghiệm học tập có cấu trúc nhằm hướng dẫn học viên qua nhiều khóa học.",
       "learn_more": "Tìm hiểu cách lộ trình học tập hoạt động",
       "create_path": "Tạo Lộ Trình Học Tập",
       "load_error_title": "Không tải được lộ trình học tập",
@@ -9490,7 +9490,7 @@
       "title": "Các khóa học",
       "subtitle": "Thêm các khóa học và kéo để thiết lập thứ tự học viên hoàn thành các khóa học.",
       "empty_title": "Chưa có khóa học nào trong lộ trình học tập này",
-      "empty_description": "Thêm các khóa học để hướng dẫn sinh viên theo một trình tự có cấu trúc. Bắt đầu bằng cách nhấp vào nút Thêm.",
+      "empty_description": "Thêm các khóa học để hướng dẫn học viên theo một trình tự có cấu trúc. Bắt đầu bằng cách nhấp vào nút Thêm.",
       "unlock_rule_title": "Mở khóa các khóa học theo thứ tự",
       "unlock_rule_desc": "Mỗi khóa học sẽ được mở khi học viên hoàn thành tất cả các khóa học đã xuất bản trước đó. Khóa học không có nội dung cần hoàn thành được tính là xong khi học viên đến lượt. Tắt tùy chọn này để cho phép học theo thứ tự bất kỳ.",
       "drag_hint": "Kéo để sắp xếp lại",
@@ -9503,7 +9503,7 @@
       "end_reorder": "Kết thúc sắp xếp lại",
       "course_actions": "Thao tác khóa học",
       "unpublish_course": "Hủy xuất bản khóa học",
-      "edit_landing_page": "Chỉnh sửa trang đích",
+      "edit_landing_page": "Chỉnh sửa trang giới thiệu",
       "course_people": "Quản lý thành viên",
       "course_settings": "Cài đặt khóa học",
       "unpublished_alert": {
@@ -9520,7 +9520,7 @@
       "progress": "{completed} trong số {total} khóa học đã hoàn thành",
       "done": "Xong",
       "launch_title": "{count} {count, plural, =1 {bước} other {bước}} còn lại để ra mắt",
-      "launch_desc": "Đặt hàng các khóa học, đặt giá, hoàn thiện trang đích và kích hoạt.",
+      "launch_desc": "Đặt hàng các khóa học, đặt giá, hoàn thiện trang giới thiệu và kích hoạt.",
       "activate_now": "Kích hoạt ngay",
       "step_name_title": "Đặt tên và mô tả lộ trình của bạn",
       "step_name_desc": "Đặt tên rõ ràng, dựa trên kết quả và tóm tắt ngắn gọn cho lộ trình.",
@@ -9535,11 +9535,11 @@
       "step_price_title": "Thiết lập giá",
       "step_price_desc": "Định giá toàn bộ khóa học theo gói — học viên sẽ thấy được khoản tiết kiệm so với việc mua từng khóa học riêng lẻ.",
       "step_price_action": "Thiết lập giá",
-      "step_landing_title": "Tùy chỉnh trang đích",
+      "step_landing_title": "Tùy chỉnh trang giới thiệu",
       "step_landing_desc": "Mục tiêu, kỹ năng, giảng viên, đánh giá và Câu hỏi thường gặp trên trang khóa học công khai.",
       "step_landing_action": "Tùy chỉnh",
       "step_publish_title": "Xuất bản đường dẫn",
-      "step_publish_desc": "Xuất bản lộ trình cùng các khóa học bạn quản lý trong đó để lộ trình xuất hiện trên trang đích và LMS của bạn.",
+      "step_publish_desc": "Xuất bản lộ trình cùng các khóa học bạn quản lý trong đó để lộ trình xuất hiện trên trang giới thiệu và LMS của bạn.",
       "step_publish_action": "Xuất bản"
     },
     "view_path_site": {
@@ -9569,7 +9569,7 @@
         "courses": "Khóa học",
         "people": "Người dùng",
         "analytics": "Phân tích",
-        "landing": "Trang đích",
+        "landing": "Trang giới thiệu",
         "certificate": "Chứng chỉ",
         "settings": "Cài đặt"
       },
@@ -9586,7 +9586,7 @@
       "share": "Chia sẻ",
       "invite": "Mời",
       "delete": "Xóa",
-      "view_as_student": "Xem với tư cách sinh viên"
+      "view_as_student": "Xem với tư cách học viên"
     },
     "modals": {
       "create": {
@@ -9594,7 +9594,7 @@
         "name_label": "Tên Lộ trình",
         "name_placeholder": "Ví dụ: Phát triển Web Fullstack",
         "desc_label": "Mô tả",
-        "desc_placeholder": "Một bản tóm tắt ngắn gọn về những gì học sinh sẽ đạt được...",
+        "desc_placeholder": "Một bản tóm tắt ngắn gọn về những gì học viên sẽ đạt được...",
         "cancel": "Hủy",
         "submit": "Tạo lộ trình học tập",
         "failed": "Không tạo được lộ trình học tập"
@@ -9624,12 +9624,12 @@
       "courses_added": "Đã thêm khóa học",
       "course_removed": "Đã xóa khóa học",
       "members_add_partial": "{added} đã thêm, {invited} đã mời, không thể thêm {notAdded}",
-      "member_removed": "Học sinh bị xóa khỏi đường dẫn",
+      "member_removed": "Học viên bị xóa khỏi đường dẫn",
       "member_role_updated": "Đã cập nhật vai trò thành viên",
       "tutor_removed": "Đã xóa gia sư khỏi lộ trình",
       "certificate_saved": "Đã lưu cài đặt chứng chỉ",
-      "landing_saved": "Đã cập nhật trang đích",
-      "landing_save_failed": "Không thể lưu trang đích",
+      "landing_saved": "Đã cập nhật trang giới thiệu",
+      "landing_save_failed": "Không thể lưu trang giới thiệu",
       "link_generated": "Đã tạo liên kết mời và sao chép vào bảng nhớ tạm",
       "settings_saved": "Đã cập nhật cài đặt lộ trình học tập",
       "delete_failed": "Không xóa được lộ trình học tập",
@@ -9642,7 +9642,7 @@
       "display_section": "Hiển thị phần này",
       "header": {
         "title_placeholder": "Ví dụ: Phát triển Web Fullstack",
-        "description_placeholder": "Một cái nhìn tổng quan toàn diện về những gì học sinh sẽ đạt được...",
+        "description_placeholder": "Một cái nhìn tổng quan toàn diện về những gì học viên sẽ đạt được...",
         "title": "Tiêu đề",
         "title_label": "Tiêu đề",
         "description_label": "Mô tả"
@@ -9666,7 +9666,7 @@
       },
       "skills": {
         "title": "Kỹ năng",
-        "help": "Nhấn Enter để thêm. Chúng xuất hiện dưới dạng chip trên trang đích của bạn.",
+        "help": "Nhấn Enter để thêm. Chúng xuất hiện dưới dạng chip trên trang giới thiệu của bạn.",
         "placeholder": "ví dụ: TypeScript, Docker, PostgreSQL"
       },
       "instructors": {

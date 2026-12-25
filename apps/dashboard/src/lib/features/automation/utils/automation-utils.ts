@@ -97,11 +97,11 @@ func main() {
 export function getDefaultAutomationKeyLabel(type: AutomationKeyType) {
   switch (type) {
     case 'mcp':
-      return 'ClassroomIO MCP';
+      return 'VuonAI MCP';
     case 'api':
-      return 'ClassroomIO API';
+      return 'VuonAI API';
     case 'zapier':
-      return 'ClassroomIO Zapier';
+      return 'VuonAI Zapier';
   }
 }
 

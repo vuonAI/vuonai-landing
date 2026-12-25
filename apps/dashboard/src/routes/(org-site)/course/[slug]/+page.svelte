@@ -7,7 +7,7 @@
 
   let { data } = $props();
 
-  const orgName = $derived(data.org?.name ?? data.course?.org?.name ?? 'ClassroomIO');
+  const orgName = $derived(data.org?.name ?? data.course?.org?.name ?? 'VuonAI');
   const courseImage = $derived(data.course?.bannerImage || '');
   const heroVideo = $derived(toLandingHeroVideo(data.course?.heroVideo));
 

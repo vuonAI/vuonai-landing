@@ -264,7 +264,7 @@
 
 <style>
   .plan-banner {
-    --primary: #0233bd;
+    --primary: #1c5534;
     --primary-foreground: #ffffff;
     --secondary: #f4f4f5;
     --secondary-foreground: #17140f;

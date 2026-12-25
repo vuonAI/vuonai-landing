@@ -35,7 +35,7 @@
   let savedCustomizationSnapshot = $state('');
   let capturedOrgId = $state('');
   let coursesListedOrgId = $state('');
-  let languageLocale = $state<TLocale>('en');
+  let languageLocale = $state<TLocale>('vi');
   let languageEnforced = $state(false);
   let studentHome = $state<TStudentHomeDestination | null>(null);
 
@@ -80,7 +80,7 @@
 
     capturedOrgId = organizationId;
     customization = $state.snapshot($currentOrg.customization);
-    languageLocale = $currentOrg.settings?.language?.locale ?? 'en';
+    languageLocale = $currentOrg.settings?.language?.locale ?? 'vi';
     languageEnforced = $currentOrg.settings?.language?.enforced ?? false;
     studentHome = toStudentHomeDestination($currentOrg);
     savedCustomizationSnapshot = '';

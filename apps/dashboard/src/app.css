@@ -8,6 +8,45 @@
 
 @custom-variant dark (&:where(.dark, .dark *));
 
+/* Màu thương hiệu VuonAI: xanh lá thay cho xanh dương của bản gốc. */
+@theme {
+  --color-blue-50: #f1f7f1;
+  --color-blue-100: #e6f0e6;
+  --color-blue-200: #c9dfcc;
+  --color-blue-300: #a3c7a8;
+  --color-blue-400: #6fa67a;
+  --color-blue-500: #3f8a56;
+  --color-blue-600: #2a7a49;
+  --color-blue-700: #1f6b3f;
+  --color-blue-800: #1c5534;
+  --color-blue-900: #1f3d2b;
+  --color-blue-950: #12261a;
+}
+
+:root {
+  --primary: #1f6b3f;
+  --primary-foreground: #f5f9f5;
+  --chart-1: #a3c7a8;
+  --chart-2: #6fa67a;
+  --chart-3: #3f8a56;
+  --chart-4: #1f6b3f;
+  --chart-5: #1f3d2b;
+  --sidebar-primary: #1f6b3f;
+  --sidebar-primary-foreground: #f5f9f5;
+}
+
+.dark {
+  --primary: #2a7a49;
+  --primary-foreground: #f5f9f5;
+  --chart-1: #c9dfcc;
+  --chart-2: #a3c7a8;
+  --chart-3: #6fa67a;
+  --chart-4: #3f8a56;
+  --chart-5: #2a7a49;
+  --sidebar-primary: #3f8a56;
+  --sidebar-primary-foreground: #f5f9f5;
+}
+
 @utility grid-cols-cards {
   grid-template-columns: repeat(auto-fill, minmax(min(100%, 17rem), 1fr));
 }

@@ -14,12 +14,12 @@
 </script>
 
 <svelte:head>
-  <title>Reset Password - {org.name || 'ClassroomIO'}</title>
+  <title>Reset Password - {org.name || 'VuonAI'}</title>
 </svelte:head>
 
 <AuthUI isLogin={false} showOnlyContent={true}>
   <div class="flex flex-col items-center gap-4">
-    <BrandLogo src={org.avatarUrl} alt={org.name ? org.name : 'ClassroomIO'} />
+    <BrandLogo src={org.avatarUrl} alt={org.name ? org.name : 'VuonAI'} />
 
     <p class="text-xl font-semibold">Something went wrong</p>
 

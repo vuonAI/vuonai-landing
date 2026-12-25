@@ -1,7 +1,12 @@
+import 'dayjs/locale/vi';
+
 import dayjs from 'dayjs';
 import relativeTime from 'dayjs/plugin/relativeTime';
 import utc from 'dayjs/plugin/utc';
 import timezone from 'dayjs/plugin/timezone';
+import { get } from 'svelte/store';
+
+import { locale } from './translations';
 
 dayjs.extend(relativeTime);
 dayjs.extend(utc);
@@ -39,6 +44,9 @@ export function instantToZonedWallClock(iso: string | null | undefined, timeZone
 }
 
 export const calDateDiff = (date: string | number | Date): string => {
+  // Chỉ tiếng Việt có bản dịch cho khoảng thời gian; các ngôn ngữ khác giữ cách hiển thị cũ.
+  if (get(locale) === 'vi') return dayjs(date).locale('vi').fromNow();
+
   return dayjs(date).fromNow(true) + ` ago`;
 };
 

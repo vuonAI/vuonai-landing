@@ -76,7 +76,10 @@ export const config = {
 
 export const { t, loading, locales, locale, initialized, translations, loadTranslations } = new i18n(config);
 
-export const selectedLocale = writable<string>('en');
+/** VuonAI dạy bằng tiếng Việt, nên mọi chỗ chưa có lựa chọn ngôn ngữ đều dùng tiếng Việt. */
+export const DEFAULT_LOCALE = 'vi' satisfies TLocale;
+
+export const selectedLocale = writable<string>(DEFAULT_LOCALE);
 export const LOCALE_STORAGE_KEY = 'classroomio_locale';
 export const LOCALE_COOKIE_KEY = 'classroomio_locale';
 

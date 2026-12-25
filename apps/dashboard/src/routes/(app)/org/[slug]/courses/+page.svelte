@@ -246,7 +246,7 @@
 </script>
 
 <svelte:head>
-  <title>Courses - ClassroomIO</title>
+  <title>Courses - VuonAI</title>
 </svelte:head>
 
 {#snippet emptyMedia()}

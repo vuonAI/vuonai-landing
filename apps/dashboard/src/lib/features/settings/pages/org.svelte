@@ -124,11 +124,11 @@
       <div class="flex items-center gap-5">
         <button
           class="cursor-pointer rounded-full border-2 {$currentOrg.theme === themes.blue &&
-            'border-[#1d4ee2]'} flex h-fit items-center justify-center"
+            'border-[#1f6b3f]'} flex h-fit items-center justify-center"
           onclick={handleChangeTheme(themes.blue)}
           aria-label="Default blue theme"
         >
-          <div class="m-1 h-6 w-6 rounded-full bg-[#1d4ee2] md:h-6 md:w-6"></div>
+          <div class="m-1 h-6 w-6 rounded-full bg-[#1f6b3f] md:h-6 md:w-6"></div>
         </button>
 
         <button

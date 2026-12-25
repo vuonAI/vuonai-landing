@@ -1,12 +1,17 @@
 {
   "$schema": "https://turborepo.org/schema.json",
+  "globalEnv": ["PUBLIC_IS_SELFHOSTED"],
   "pipeline": {
     "@cio/ui#build": {
       "outputs": ["src/output.css"]
     },
+    "@cio/dashboard#build": {
+      "dependsOn": ["@cio/api#build", "@cio/ui#build", "@cio/db#build", "@cio/tracking#build"],
+      "outputs": [".svelte-kit/**", "build/**"]
+    },
     "build": {
       "dependsOn": ["^build"],
-      "outputs": [".svelte-kit/**", "dist/**", "build/**"]
+      "outputs": [".next/**", "!.next/cache/**", ".svelte-kit/**", ".vercel/**", "dist/**", "build/**"]
     },
     "start": {
       "cache": false,
@@ -15,8 +20,14 @@
     "lint": {
       "dependsOn": ["^build"]
     },
-    "format": { "cache": true },
+    "format": {
+      "cache": true
+    },
     "dev": {
+      "cache": false,
+      "persistent": true
+    },
+    "dashboard:dev": {
       "cache": false,
       "persistent": true
     },
@@ -24,6 +35,11 @@
       "dependsOn": ["^build"],
       "persistent": true
     },
-    "clean": { "cache": false }
+    "clean": {
+      "cache": false
+    },
+    "db": {
+      "cache": false
+    }
   }
 }

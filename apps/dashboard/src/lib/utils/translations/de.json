@@ -1717,7 +1717,7 @@
           "audit_actor": "Akteur",
           "audit_ip": "IP",
           "scan_qr": "QR scannen",
-          "classroomio_brand": "ClassroomIO.com",
+          "classroomio_brand": "VuonAI.com",
           "snackbar_invite_link_copied": "Einladungslink kopiert",
           "snackbar_invite_link_regenerated": "Ein neuer Einladungslink wurde generiert",
           "snackbar_failed_generate_link": "Der Einladungslink konnte nicht generiert werden",
@@ -3446,7 +3446,7 @@
           "results_placeholder_description": "Punktzahl, Versuche und Zeit werden hier angezeigt, sobald die Lernenden das Paket öffnen.",
           "settings": {
             "completion_rule": "Abschlussregel",
-            "completion_rule_helper": "So entscheidet ClassroomIO, ob ein Paket abgeschlossen ist.",
+            "completion_rule_helper": "So entscheidet VuonAI, ob ein Paket abgeschlossen ist.",
             "rule_auto": "Automatisch",
             "rule_completed": "Abgeschlossen",
             "rule_passed": "Bestanden",
@@ -4015,7 +4015,7 @@
     },
     "creator": {
       "heading": "Welchen Kurs möchten Sie erstellen?",
-      "placeholder": "Bitten Sie ClassroomIO, einen Kurs für Sie zu erstellen ...",
+      "placeholder": "Bitten Sie VuonAI, einen Kurs für Sie zu erstellen ...",
       "type": {
         "self_paced": "Eigenständig",
         "live_class": "Live-Klasse"
@@ -4466,13 +4466,13 @@
     "goto": "Gehe zu",
     "courses": "Kurse",
     "home": "Zuhause",
-    "classroomio_home": "ClassroomIO Startseite",
+    "classroomio_home": "VuonAI Startseite",
     "dashboard": "Dashboard",
     "discussion": "Diskussion",
     "people": "Menschen",
     "goto_lms": "Gehen Sie zu LMS",
     "join_academy": "Akademie beitreten",
-    "goto_home": "Gehen Sie zur ClassroomIO-Startseite",
+    "goto_home": "Gehen Sie zur VuonAI-Startseite",
     "login": "Anmelden",
     "signup": "Melden Sie sich an",
     "redirecting": "Umleiten",
@@ -4568,7 +4568,7 @@
         "eyebrow_today": "Early-Adopter-Preis · Endet heute",
         "title": "Bewusst günstig. Nicht für lange.",
         "title_closing": "Bewusst günstig. Bald vorbei.",
-        "body": "Wir halten ClassroomIO bezahlbar, weil wir es gemeinsam mit unseren Kunden aufbauen, nicht nur für sie. Sichern Sie sich den heutigen Preis vor dem {date}. Danach wird der Early-Adopter-Tarif geschlossen und neue Preise gelten.",
+        "body": "Wir halten VuonAI bezahlbar, weil wir es gemeinsam mit unseren Kunden aufbauen, nicht nur für sie. Sichern Sie sich den heutigen Preis vor dem {date}. Danach wird der Early-Adopter-Tarif geschlossen und neue Preise gelten.",
         "link": "Warum wir das tun"
       },
       "cta": {
@@ -4597,7 +4597,7 @@
         "body": "Danke, dass Sie uns Ihre Kundenschulung anvertrauen. Wir haben das für Teams wie Ihres gebaut, und wir werden nicht langsamer.",
         "start": "Loslegen",
         "see_included": "Enthaltene Leistungen ansehen",
-        "photo_alt": "Das ClassroomIO-Team auf der DevFest"
+        "photo_alt": "Das VuonAI-Team auf der DevFest"
       },
       "downgrade": {
         "cta_free": "Auf Free herabstufen",
@@ -4617,7 +4617,7 @@
         "features_heading": "Funktionen, die Sie verlieren",
         "feature": {
           "customDomain": "Eigene Domain",
-          "removeBranding": "Entfernen des ClassroomIO-Brandings",
+          "removeBranding": "Entfernen des VuonAI-Brandings",
           "customBranding": "Eigenes Branding",
           "certificates": "Zertifikate",
           "verifiableCertificates": "Ablaufdaten für Zertifikate",
@@ -4641,9 +4641,9 @@
         "addons_note": "Die angezeigten Limits sind das, was {plan} enthält. Aktive Add-ons und gewährte Extras können sie erhöhen, aber gewährte Extras ohne Enddatum gelten nur in einem kostenpflichtigen Plan.",
         "portal_note": "Kündigen Sie Ihr Abonnement im Abrechnungsportal, das sich in einem neuen Tab öffnet. Sie behalten {current}, bis die Kündigung wirksam wird; danach wechselt das Konto zu Free. Jedes Add-on, etwa zusätzlicher Speicher oder eine zusätzliche Organisation, ist ein eigenes Abonnement: Kündigen Sie es ebenfalls im Portal, sonst wird es weiter abgerechnet.",
         "portal_note_plan": "Nehmen Sie den Wechsel zu {plan} im Abrechnungsportal vor, das sich in einem neuen Tab öffnet. Sie behalten {current}, bis die Änderung wirksam wird. Jedes Add-on, etwa zusätzlicher Speicher oder eine zusätzliche Organisation, ist ein eigenes Abonnement und wird weiter abgerechnet, bis Sie es im Portal kündigen.",
-        "portal_note_manual": "Das Abrechnungsportal verwaltet Ihre Polar-Abonnements, etwa Add-ons. Ihr {current}-Plan wurde von ClassroomIO gewährt, daher stellt ClassroomIO ihn auf {plan} um.",
-        "portal_support_link": "ClassroomIO-Support schreiben, um den Plan zu ändern",
-        "support_note": "Ihr Plan wird von ClassroomIO verwaltet und hat daher kein Abrechnungsportal. Schreiben Sie dem ClassroomIO-Support, um zu {plan} zu wechseln.",
+        "portal_note_manual": "Das Abrechnungsportal verwaltet Ihre Polar-Abonnements, etwa Add-ons. Ihr {current}-Plan wurde von VuonAI gewährt, daher stellt VuonAI ihn auf {plan} um.",
+        "portal_support_link": "VuonAI-Support schreiben, um den Plan zu ändern",
+        "support_note": "Ihr Plan wird von VuonAI verwaltet und hat daher kein Abrechnungsportal. Schreiben Sie dem VuonAI-Support, um zu {plan} zu wechseln.",
         "cancel": "{current} behalten",
         "confirm_portal": "Abrechnungsportal öffnen",
         "confirm_support": "Support kontaktieren"
@@ -4693,7 +4693,7 @@
     "plan_usage": "Plannutzung"
   },
   "media_manager": {
-    "page_title": "Medienverwaltung - ClassroomIO",
+    "page_title": "Medienverwaltung - VuonAI",
     "heading": "Medienmanager",
     "empty": "Keine Vermögenswerte gefunden",
     "usage": {
@@ -4957,7 +4957,7 @@
         "of_limit": "{used} von {limit}"
       },
       "plans_heading": "Pläne",
-      "page_subtitle": "Ihr Plan, Abrechnungsportal und wie Sie ClassroomIO bezahlen.",
+      "page_subtitle": "Ihr Plan, Abrechnungsportal und wie Sie VuonAI bezahlen.",
       "banner": {
         "label": "Ihr Tarif",
         "upgrade": "Tarif upgraden",
@@ -4986,7 +4986,7 @@
     "integrations": {
       "heading": "Telegram",
       "sub_heading": "Verbinden Sie Ihr Konto mit Telegram, um über jede Änderung innerhalb der Anwendung benachrichtigt zu werden.",
-      "step_authenticate": "Schritt 1: Authentifizieren Sie Ihr Konto über den ClassroomIO-Bot.",
+      "step_authenticate": "Schritt 1: Authentifizieren Sie Ihr Konto über den VuonAI-Bot.",
       "open_bot_button": "Bot öffnen",
       "step_chatId": "Schritt 2: Geben Sie die Chat-ID ein, die Ihnen der Bot gegeben hat.",
       "connect_button": "Verbinden",
@@ -5340,7 +5340,7 @@
       "gallery": {
         "heading": "Beliebte Themen",
         "description": "Entwickelt mit Kernfunktionen, die Sie einfach anpassen können – keine Programmierung erforderlich.",
-        "by_classroomio": "von ClassroomIO",
+        "by_classroomio": "von VuonAI",
         "add": "Hinzufügen",
         "upgrade": "Upgrade",
         "apply_theme": "Theme anwenden",
@@ -5419,7 +5419,7 @@
         "accepted": "Akzeptiert:",
         "validation_error": "Die Dateigröße überschreitet die maximale Grenze:"
       },
-      "page_subtitle": "Ihr Name, Ihre E-Mail und wie Sie überall in ClassroomIO erscheinen."
+      "page_subtitle": "Ihr Name, Ihre E-Mail und wie Sie überall in VuonAI erscheinen."
     },
     "tabs": {
       "profile_tab": "Profil",
@@ -5733,7 +5733,7 @@
           "description": "Anmeldungen, Abgaben, Lektionen, Ankündigungen und Abschlüsse in Ihren Kursen."
         }
       },
-      "personal_page_subtitle": "Wählen Sie, welche E-Mail-Benachrichtigungen Sie von ClassroomIO erhalten."
+      "personal_page_subtitle": "Wählen Sie, welche E-Mail-Benachrichtigungen Sie von VuonAI erhalten."
     },
     "account": {
       "language": "Sprache",
@@ -5767,7 +5767,7 @@
       "dynamic_content_description": "Fügen Sie am Cursor Werte oder einen optionalen Link ein. Lassen Sie die Klammern unverändert, damit der Wert zum Zeitpunkt des Sendens hinzugefügt werden kann.",
       "dynamic_link": "Dynamischen Link einfügen",
       "protected_content": "Geschützter E-Mail-Inhalt",
-      "protected_content_description": "Die erforderliche Aktionsschaltfläche, das Ziel, das Branding und die Fußzeile werden von ClassroomIO verwaltet und können nicht entfernt werden.",
+      "protected_content_description": "Die erforderliche Aktionsschaltfläche, das Ziel, das Branding und die Fußzeile werden von VuonAI verwaltet und können nicht entfernt werden.",
       "reset": "Zurücksetzen auf die übersetzte Standardeinstellung",
       "templates": {
         "studentCourseInvite": "Kurseinladung",
@@ -5977,10 +5977,10 @@
   "welcome_modal": {
     "label": "Du bist dabei",
     "title": "Willkommen an Bord. Schön, dass du da bist.",
-    "body": "Wir sind das Team hinter ClassroomIO. Wir haben es gebaut, damit deine Kunden dein Produkt ohne Anruf kennenlernen können. Lass uns deine Akademie einrichten.",
+    "body": "Wir sind das Team hinter VuonAI. Wir haben es gebaut, damit deine Kunden dein Produkt ohne Anruf kennenlernen können. Lass uns deine Akademie einrichten.",
     "create_course": "Kurs erstellen",
     "crash_course_link": "Zum Crashkurs",
-    "photo_alt": "Das ClassroomIO-Team vor der ClassroomIO-Zentrale",
+    "photo_alt": "Das VuonAI-Team vor der VuonAI-Zentrale",
     "close": "Schließen"
   },
   "onboarding": {
@@ -6030,7 +6030,7 @@
       "subtitle": "Wählen Sie diejenige aus, die der aktuellen Funktionsweise am nächsten kommt."
     },
     "use_cases": {
-      "label": "Wofür möchten Sie ClassroomIO nutzen?",
+      "label": "Wofür möchten Sie VuonAI nutzen?",
       "customer_training": "Schulen Sie meine Kunden in Bezug auf mein Produkt",
       "customer_certification": "Zertifizieren Sie Kunden oder Partner",
       "partner_training": "Schulungspartner oder Wiederverkäufer",
@@ -6189,7 +6189,7 @@
     "confirm_link_suffix": "um Ihre E-Mail zu bestätigen"
   },
   "public_courses": {
-    "page_title": "Kurse - ClassroomIO",
+    "page_title": "Kurse - VuonAI",
     "heading": "Kurse",
     "subtitle": "Durchsuchen Sie alle veröffentlichten Kurse",
     "clear_filters": "Filter löschen",
@@ -6222,7 +6222,7 @@
     "activities_label": "Aktivitäten"
   },
   "tags_admin": {
-    "page_title": "Schlagwörter - ClassroomIO",
+    "page_title": "Schlagwörter - VuonAI",
     "heading": "Schlagwörter",
     "create": "Erstellen",
     "tag_modal": {
@@ -6276,7 +6276,7 @@
   },
   "invite": {
     "organization": {
-      "page_title": "Treten Sie {orgName} auf ClassroomIO bei",
+      "page_title": "Treten Sie {orgName} auf VuonAI bei",
       "heading": "Sie wurden eingeladen",
       "description": "Nehmen Sie die Einladung unten an, um loszulegen.",
       "heading_expired": "Diese Einladung ist abgelaufen",
@@ -6320,7 +6320,7 @@
       "loading": "Einladung wird geladen…"
     },
     "link": {
-      "page_title": "Treten Sie {orgName} auf ClassroomIO bei",
+      "page_title": "Treten Sie {orgName} auf VuonAI bei",
       "invitation_student": "Sie wurden eingeladen, sich {orgName} als Student anzuschließen.",
       "invitation_teacher": "Sie wurden eingeladen, sich {orgName} als Lehrer anzuschließen.",
       "invitation_admin": "Sie wurden eingeladen, {orgName} als Administrator beizutreten.",
@@ -6367,17 +6367,17 @@
         "deprecated_badge": "Veraltet",
         "secret_once": "Dieses Geheimnis wird einmal gezeigt. Kopieren Sie es jetzt in Ihren MCP-Client."
       },
-      "page_subtitle": "Verbinde KI-Tools mit ClassroomIO, indem du dich anmeldest. Entferne eine App jederzeit, um ihren Zugriff zu beenden.",
+      "page_subtitle": "Verbinde KI-Tools mit VuonAI, indem du dich anmeldest. Entferne eine App jederzeit, um ihren Zugriff zu beenden.",
       "connections_tab": "Verbindungen"
     },
     "api": {
-      "subtitle": "Verwalten Sie API-Schlüssel zur Integration mit der öffentlichen ClassroomIO-API.",
+      "subtitle": "Verwalten Sie API-Schlüssel zur Integration mit der öffentlichen VuonAI-API.",
       "keys": {
         "title": "API-Schlüssel",
-        "description": "Diese Schlüssel authentifizieren die aktuelle Organisation beim Aufruf der öffentlichen ClassroomIO-API.",
+        "description": "Diese Schlüssel authentifizieren die aktuelle Organisation beim Aufruf der öffentlichen VuonAI-API.",
         "generate": "API-Schlüssel generieren",
         "empty_title": "Noch keine API-Schlüssel",
-        "empty_description": "Erstellen Sie den ersten organisationsbezogenen API-Schlüssel, um die öffentliche ClassroomIO-API zu nutzen.",
+        "empty_description": "Erstellen Sie den ersten organisationsbezogenen API-Schlüssel, um die öffentliche VuonAI-API zu nutzen.",
         "modal": {
           "title": "API-Schlüssel erstellen",
           "description": "Wählen Sie einen Namen für diesen API-Schlüssel, bevor er generiert wird.",
@@ -6439,12 +6439,12 @@
       "disabled_description": "Nur Organisationsadministratoren können Automatisierungen verwalten, einschließlich verbundener Apps und Schlüssel."
     },
     "zapier": {
-      "page_subtitle": "Automatisieren Sie ClassroomIO mit Tausenden von Apps über Zapier.",
+      "page_subtitle": "Automatisieren Sie VuonAI mit Tausenden von Apps über Zapier.",
       "permissions_description": "Nur Organisations-Admins können Zapier verbinden und dessen Verbindungen verwalten.",
       "create_zap": "Einen Zap erstellen",
       "upgrade": {
         "title": "Upgrade, um Zapier zu verbinden",
-        "description": "Ihr aktueller Plan enthält Zapier nicht. Upgraden Sie, um ClassroomIO mit Tausenden von Apps zu verbinden.",
+        "description": "Ihr aktueller Plan enthält Zapier nicht. Upgraden Sie, um VuonAI mit Tausenden von Apps zu verbinden.",
         "cta": "Plan upgraden"
       },
       "error": {
@@ -6457,7 +6457,7 @@
         "description": "Ihr Tarif enthält Zapier nicht mehr. Zaps schlagen fehl, bis Sie upgraden; Ihre Verbindungen bleiben erhalten."
       },
       "selfhosted": {
-        "title": "Zapier ist in ClassroomIO Cloud verfügbar",
+        "title": "Zapier ist in VuonAI Cloud verfügbar",
         "description": "Verwenden Sie bei einer selbst gehosteten Installation Webhooks mit dem Webhooks by Zapier-Trigger und API-Schlüssel für Aktionen."
       },
       "page_title": "Zaps",
@@ -6466,7 +6466,7 @@
       },
       "my_zaps": "Meine Zaps",
       "listing_card": {
-        "title": "ClassroomIO auf Zapier ansehen",
+        "title": "VuonAI auf Zapier ansehen",
         "description": "Sehen Sie alle Trigger und Aktionen sowie fertige Zaps für die Apps, die Sie nutzen."
       },
       "connection": {
@@ -6491,13 +6491,13 @@
         "title": "Zapier trennen?",
         "description": "Zaps, die diese Verbindung verwenden, werden sofort gestoppt und ihre {count} aktiven Trigger werden entfernt. Stellen Sie die Verbindung von Zapier erneut her, um sie erneut zu verwenden.",
         "confirm": "Trennen",
-        "zapier_side": "ClassroomIO kann die Verbindung nicht von Ihrem Zapier-Konto entfernen, also löschen Sie sie auch dort.",
+        "zapier_side": "VuonAI kann die Verbindung nicht von Ihrem Zapier-Konto entfernen, also löschen Sie sie auch dort.",
         "open_zapier_connections": "Zapier-Verbindungen öffnen"
       }
     },
     "webhooks": {
-      "page_subtitle": "Senden Sie ClassroomIO-Ereignisse in Echtzeit an Slack, Ihr CRM oder Ihr eigenes Backend.",
-      "description": "ClassroomIO sendet einen signierten HTTP-POST an Ihre URL, sobald ein ausgewähltes Ereignis eintritt. Fehlgeschlagene Zustellungen werden automatisch wiederholt.",
+      "page_subtitle": "Senden Sie VuonAI-Ereignisse in Echtzeit an Slack, Ihr CRM oder Ihr eigenes Backend.",
+      "description": "VuonAI sendet einen signierten HTTP-POST an Ihre URL, sobald ein ausgewähltes Ereignis eintritt. Fehlgeschlagene Zustellungen werden automatisch wiederholt.",
       "permissions_description": "Nur Organisationsadministratoren können Webhooks erstellen, bearbeiten oder löschen.",
       "create": "Neuer Webhook",
       "empty_title": "Noch keine Webhooks",
@@ -6538,7 +6538,7 @@
       "form": {
         "create_title": "Neuer Webhook",
         "edit_title": "Webhook bearbeiten",
-        "description": "Wählen Sie, wohin ClassroomIO Ereignisse sendet und welche Ereignisse gesendet werden.",
+        "description": "Wählen Sie, wohin VuonAI Ereignisse sendet und welche Ereignisse gesendet werden.",
         "sections": {
           "endpoint": "Endpunkt",
           "events": "Ereignisse"
@@ -6549,7 +6549,7 @@
         "payload_url_help": "Muss eine öffentliche HTTPS-URL sein, die innerhalb von 10 Sekunden mit einer 2xx-Antwort antwortet.",
         "secret": "Signaturgeheimnis",
         "secret_placeholder": "Leer lassen, um eines zu generieren",
-        "secret_help": "Wird zum Signieren jeder Anfrage verwendet, damit Sie prüfen können, dass sie von ClassroomIO stammt.",
+        "secret_help": "Wird zum Signieren jeder Anfrage verwendet, damit Sie prüfen können, dass sie von VuonAI stammt.",
         "secret_edit_placeholder": "Leer lassen, um das aktuelle Geheimnis beizubehalten",
         "secret_edit_help": "Geben Sie einen neuen Wert ein, um das Geheimnis zu ersetzen. Das aktuelle wird nie angezeigt.",
         "verify_ssl": "SSL-Zertifikat überprüfen",
@@ -7206,7 +7206,7 @@
     },
     "powered_by": {
       "label": "Unterstützt von",
-      "brand": "ClassroomIO"
+      "brand": "VuonAI"
     },
     "footer_nav": {
       "previous": "Zurück",
@@ -7687,7 +7687,7 @@
       "disabled": "Einladungslink deaktiviert"
     },
     "join": {
-      "page_title": "Treten Sie {resourceName} auf ClassroomIO bei",
+      "page_title": "Treten Sie {resourceName} auf VuonAI bei",
       "invitation": "Sie wurden eingeladen, {resourceName} bei {orgName} beizutreten.",
       "course_button": "Kurs beitreten",
       "cohort_button": "Gruppe beitreten",
@@ -7813,14 +7813,14 @@
     },
     "gallery": {
       "title": "Vorlagengalerie",
-      "subtitle": "Starten Sie einen Kurs mit einer Ihrer Vorlagen oder einer von ClassroomIO erstellten Vorlage.",
+      "subtitle": "Starten Sie einen Kurs mit einer Ihrer Vorlagen oder einer von VuonAI erstellten Vorlage.",
       "search": "Vorlage finden",
       "scope_all": "Alle Vorlagen",
       "scope_org": "Meine Vorlagen",
       "scope_global": "KlassenzimmerIO",
       "empty_org": "Sie haben noch keine Vorlagen erstellt. Speichern Sie jeden Kurs als Vorlage aus dem ⋯-Menü.",
       "no_match": "Keine Vorlage entspricht „{query}“.",
-      "empty_global": "Noch keine ClassroomIO-Vorlagen.",
+      "empty_global": "Noch keine VuonAI-Vorlagen.",
       "back": "Alle Kurse",
       "scope_account": "Geteilt"
     },
@@ -8765,8 +8765,8 @@
   },
   "oauth": {
     "consent": {
-      "page_title": "Eine App mit ClassroomIO verbinden",
-      "title": "{client} mit ClassroomIO verbinden",
+      "page_title": "Eine App mit VuonAI verbinden",
+      "title": "{client} mit VuonAI verbinden",
       "subtitle": "Wähle die Organisation, auf die {client} zugreifen darf.",
       "organization_label": "Organisation",
       "no_organizations_title": "Keine Organisation verfügbar",
@@ -8849,10 +8849,10 @@
     },
     "connect": {
       "title": "Über Claude oder ChatGPT verbinden",
-      "description": "Füge ClassroomIO mit dieser URL als benutzerdefinierten Connector in deiner KI-App hinzu, melde dich an und genehmige den Zugriff.",
+      "description": "Füge VuonAI mit dieser URL als benutzerdefinierten Connector in deiner KI-App hinzu, melde dich an und genehmige den Zugriff.",
       "step_1": "Öffne in deiner KI-App die Einstellungen für Connectors oder Integrationen und füge einen benutzerdefinierten Connector hinzu.",
       "step_2": "Füge die obige URL ein und starte die Verbindung.",
-      "step_3": "Melde dich bei ClassroomIO an, wähle diese Organisation und genehmige die Berechtigungen."
+      "step_3": "Melde dich bei VuonAI an, wähle diese Organisation und genehmige die Berechtigungen."
     },
     "connected_apps": {
       "title": "Verbundene Apps",
@@ -8869,8 +8869,8 @@
     "watch_video": "Video ansehen",
     "new_badge": "Neu",
     "connect_claude": {
-      "title": "Verbinden Sie ClassroomIO mit Claude",
-      "description": "Erfahren Sie, wie Sie ClassroomIO mit Claude verbinden und was Sie fragen können. 4 Minuten."
+      "title": "Verbinden Sie VuonAI mit Claude",
+      "description": "Erfahren Sie, wie Sie VuonAI mit Claude verbinden und was Sie fragen können. 4 Minuten."
     },
     "lesson_blocks": {
       "title": "Einführung in Unterrichtsblöcke",

@@ -5,7 +5,7 @@
 </script>
 
 <svelte:head>
-  <title>Learning Path - ClassroomIO</title>
+  <title>Learning Path - VuonAI</title>
 </svelte:head>
 
 <Page.Root class="mx-auto w-full max-w-5xl">

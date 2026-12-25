@@ -114,7 +114,7 @@
         </Button>
       </div>
       <div class="flex grow flex-col gap-3 px-6 pt-7 pb-8 sm:px-8">
-        <p class="font-mono text-xs font-medium text-[#0233BD] uppercase">{$t('welcome_modal.label')}</p>
+        <p class="font-mono text-xs font-medium text-[#1c5534] uppercase">{$t('welcome_modal.label')}</p>
         <Dialog.Title class="text-[28px] leading-[1.15] font-bold tracking-[-0.03em] text-[#17140F]">
           {$t('welcome_modal.title')}
         </Dialog.Title>
@@ -127,7 +127,7 @@
             href={ACADEMY_URL}
             target="_blank"
             rel="noopener noreferrer"
-            class="inline-flex items-center gap-1.5 text-sm font-medium text-[#17140F] no-underline transition-colors hover:text-[#0233BD] hover:no-underline"
+            class="inline-flex items-center gap-1.5 text-sm font-medium text-[#17140F] no-underline transition-colors hover:text-[#1c5534] hover:no-underline"
           >
             {$t('welcome_modal.crash_course_link')}
             <SquareArrowOutUpRightIcon class="size-4" aria-hidden="true" />

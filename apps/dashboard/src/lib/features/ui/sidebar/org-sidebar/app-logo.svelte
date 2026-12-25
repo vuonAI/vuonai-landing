@@ -32,10 +32,10 @@
           {...props}
         >
           <Avatar.Root class="flex size-6 items-center justify-center">
-            <Avatar.Image src="/logo-192.png" alt="ClassroomIO logo" />
+            <Avatar.Image src="/logo-192.png" alt="VuonAI logo" />
           </Avatar.Root>
 
-          <span class="truncate font-normal">ClassroomIO</span>
+          <span class="truncate font-normal">VuonAI</span>
           <Badge variant="outline" class="capitalize" style={planBadgeStyle}>
             {PLAN_NAMES[plan] || plan}
           </Badge>

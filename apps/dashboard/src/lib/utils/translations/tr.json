@@ -285,7 +285,7 @@
     },
     "powered_by": {
       "label": "Powered by",
-      "brand": "ClassroomIO"
+      "brand": "VuonAI"
     },
     "exercise": {
       "submit": "Yanıtlarımı kontrol et",
@@ -392,7 +392,7 @@
       "no_training": "Henüz eğitimimiz yok"
     },
     "use_cases": {
-      "label": "ClassroomIO'yu ne için kullanmak istiyorsunuz?",
+      "label": "VuonAI'yu ne için kullanmak istiyorsunuz?",
       "customer_training": "Müşterilerimi ürünüm hakkında eğitin",
       "customer_certification": "Müşterileri veya iş ortaklarını sertifikalandırın",
       "partner_training": "İş ortaklarını veya satıcıları eğitin",
@@ -438,10 +438,10 @@
   "welcome_modal": {
     "label": "Aramızdasınız",
     "title": "Hoş geldiniz. Burada olmanıza sevindik.",
-    "body": "Biz ClassroomIO'yu geliştiren ekibiz. Müşterileriniz ürününüzü bir görüşmeye gerek kalmadan öğrenebilsin diye yaptık. Haydi akademinizi kuralım.",
+    "body": "Biz VuonAI'yu geliştiren ekibiz. Müşterileriniz ürününüzü bir görüşmeye gerek kalmadan öğrenebilsin diye yaptık. Haydi akademinizi kuralım.",
     "create_course": "Kurs oluştur",
     "crash_course_link": "Hızlandırılmış kursa katılın",
-    "photo_alt": "ClassroomIO genel merkezinin önünde ClassroomIO ekibi",
+    "photo_alt": "VuonAI genel merkezinin önünde VuonAI ekibi",
     "close": "Kapat"
   },
   "app": {
@@ -735,7 +735,7 @@
       "heading": "Bildirimler",
       "page_title": "Bildirimler",
       "page_subtitle": "Hangi e-posta bildirimlerini alacağınızı seçin ve yönetici olarak kuruluşunuzun gönderdiği e-postaları seçin.",
-      "personal_page_subtitle": "ClassroomIO'dan hangi e-posta bildirimlerini alacağınızı seçin.",
+      "personal_page_subtitle": "VuonAI'dan hangi e-posta bildirimlerini alacağınızı seçin.",
       "personal": {
         "heading": "E-posta tercihleriniz",
         "description": "Bunlar, bu kuruluşta size gönderilen e-postalar için geçerlidir. Kuruluşunuz yine de belirli e-postaları herkes için devre dışı bırakabilir.",
@@ -1092,7 +1092,7 @@
       "gallery": {
         "heading": "Popüler temalar",
         "description": "Kolayca özelleştirebileceğiniz temel özelliklerle üretilmiştir; kodlamaya gerek yoktur.",
-        "by_classroomio": "ClassroomIO",
+        "by_classroomio": "VuonAI",
         "add": "Add",
         "upgrade": "Yükseltme",
         "apply_theme": "Temayı Uygula",
@@ -1392,7 +1392,7 @@
       "page_subtitle": "Önemli şeyler olduğunda bildirim almak için Telegram'a bağlanın olur.",
       "heading": "Telegram",
       "sub_heading": "Uygulama içindeki herhangi bir değişiklikten haberdar olmak için hesabınızı telegrama bağlayın.",
-      "step_authenticate": "1. Adım: ClassroomIO bot aracılığıyla hesabınızı doğrulayın.",
+      "step_authenticate": "1. Adım: VuonAI bot aracılığıyla hesabınızı doğrulayın.",
       "open_bot_button": "Open Bot",
       "step_chatId": "2. Adım: Size verilen Sohbet Kimliğini girin. bot.",
       "connect_button": "Connect",
@@ -1512,7 +1512,7 @@
       "dynamic_content_description": "İmlecin üzerine değerler veya isteğe bağlı bir bağlantı ekleyin. Değerin gönderme sırasında eklenebilmesi için parantezleri değiştirmeden bırakın.",
       "dynamic_link": "Dinamik bağlantı ekle",
       "protected_content": "Korumalı e-posta içeriği",
-      "protected_content_description": "Gerekli eylem düğmesi, hedef, markalama ve alt bilgi ClassroomIO tarafından yönetilir ve kaldırılamaz.",
+      "protected_content_description": "Gerekli eylem düğmesi, hedef, markalama ve alt bilgi VuonAI tarafından yönetilir ve kaldırılamaz.",
       "reset": "Çevrilen varsayılana sıfırla",
       "templates": {
         "studentCourseInvite": "Kurs daveti",
@@ -1882,7 +1882,7 @@
     }
   },
   "tags_admin": {
-    "page_title": "Tags - ClassroomIO",
+    "page_title": "Tags - VuonAI",
     "heading": "Tags",
     "page_subtitle": "Filtrelerin ve listelerin taranmasının kolay olması için dersleri etiketlerle düzenleyin.",
     "create": "Create",
@@ -2029,7 +2029,7 @@
         "eyebrow_today": "Early Adopter fiyatı · Bugün bitiyor",
         "title": "Bilerek düşük fiyat. Uzun sürmeyecek.",
         "title_closing": "Bilerek düşük fiyat. Yakında kapanıyor.",
-        "body": "ClassroomIO’yu uygun fiyatlı tutuyoruz çünkü onu yalnızca müşterilerimiz için değil, müşterilerimizle birlikte geliştiriyoruz. Bugünkü fiyatı {date} tarihinden önce sabitleyin. Ardından Early Adopter planı kapanır ve yeni fiyatlar geçerli olur.",
+        "body": "VuonAI’yu uygun fiyatlı tutuyoruz çünkü onu yalnızca müşterilerimiz için değil, müşterilerimizle birlikte geliştiriyoruz. Bugünkü fiyatı {date} tarihinden önce sabitleyin. Ardından Early Adopter planı kapanır ve yeni fiyatlar geçerli olur.",
         "link": "Bunu neden yaptığımızı okuyun"
       },
       "cta": {
@@ -2058,7 +2058,7 @@
         "body": "Müşteri eğitiminiz için bize güvendiğiniz için teşekkürler. Bunu sizinki gibi ekipler için geliştirdik ve yavaşlamıyoruz.",
         "start": "Oluşturmaya başla",
         "see_included": "Neler dahil, görün",
-        "photo_alt": "DevFest'te ClassroomIO ekibi"
+        "photo_alt": "DevFest'te VuonAI ekibi"
       },
       "downgrade": {
         "cta_free": "Free'ye düşür",
@@ -2078,7 +2078,7 @@
         "features_heading": "Kaybedeceğiniz özellikler",
         "feature": {
           "customDomain": "Özel alan adı",
-          "removeBranding": "ClassroomIO markasını kaldırma",
+          "removeBranding": "VuonAI markasını kaldırma",
           "customBranding": "Özel marka",
           "certificates": "Sertifikalar",
           "verifiableCertificates": "Sertifika geçerlilik tarihleri",
@@ -2102,9 +2102,9 @@
         "addons_note": "Gösterilen sınırlar {plan} planına dahil olanlardır. Etkin eklentiler ve tanımlanan ek haklar bunları artırabilir, ancak bitiş tarihi olmayan ek haklar yalnızca ücretli bir planda geçerlidir.",
         "portal_note": "Aboneliğinizi yeni sekmede açılan faturalandırma portalında iptal edin. İptal geçerli olana kadar {current} planınız devam eder, ardından hesap Free planına geçer. Ek depolama veya ek kuruluş gibi her eklenti ayrı bir aboneliktir: Onu da portalda iptal edin, aksi halde faturalandırılmaya devam eder.",
         "portal_note_plan": "{plan} planına geçişi yeni sekmede açılan faturalandırma portalında yapın. Değişiklik geçerli olana kadar {current} planınız devam eder. Ek depolama veya ek kuruluş gibi her eklenti ayrı bir aboneliktir ve portalda iptal edene kadar faturalandırılmaya devam eder.",
-        "portal_note_manual": "Fatura portalı, eklentiler gibi Polar aboneliklerinizi yönetir. {current} planınız ClassroomIO tarafından verildi, bu yüzden onu {plan} planına ClassroomIO değiştirir.",
-        "portal_support_link": "Planı değiştirmek için ClassroomIO desteğine e-posta gönderin",
-        "support_note": "Planınız ClassroomIO tarafından yönetildiği için faturalandırma portalı yoktur. {plan} planına geçmek için ClassroomIO desteğine e-posta gönderin.",
+        "portal_note_manual": "Fatura portalı, eklentiler gibi Polar aboneliklerinizi yönetir. {current} planınız VuonAI tarafından verildi, bu yüzden onu {plan} planına VuonAI değiştirir.",
+        "portal_support_link": "Planı değiştirmek için VuonAI desteğine e-posta gönderin",
+        "support_note": "Planınız VuonAI tarafından yönetildiği için faturalandırma portalı yoktur. {plan} planına geçmek için VuonAI desteğine e-posta gönderin.",
         "cancel": "{current} planında kal",
         "confirm_portal": "Fatura portalını aç",
         "confirm_support": "Destekle iletişime geç"
@@ -2438,14 +2438,14 @@
     "goto": "Şuraya gidin",
     "courses": "Kurslar",
     "home": "Ana Sayfa",
-    "classroomio_home": "ClassroomIO Ana Sayfa",
+    "classroomio_home": "VuonAI Ana Sayfa",
     "dashboard": "Dashboard",
     "discussion": "Tartışma",
     "people": "Kişiler",
     "goto_lms": "Git LMS",
     "goto_dashboard": "Gösterge Paneli",
     "join_academy": "Akademiye Katılın",
-    "goto_home": "ClassroomIO Ana Sayfasına Git",
+    "goto_home": "VuonAI Ana Sayfasına Git",
     "login": "LGiriş",
     "signup": "Kaydol",
     "redirecting": "Yönlendiriyor",
@@ -2830,7 +2830,7 @@
   "course": {
     "creator": {
       "heading": "Hangi kursu oluşturmak istiyorsunuz?",
-      "placeholder": "ClassroomIO'dan sizin için bir kurs oluşturmasını isteyin...",
+      "placeholder": "VuonAI'dan sizin için bir kurs oluşturmasını isteyin...",
       "drafting": {
         "heading": "Kurs fikrinizin taslağını oluşturma",
         "subtext": "İsteminizi bir kurs başlığına ve taslağa dönüştürüyoruz.",
@@ -4604,7 +4604,7 @@
           "results_placeholder_description": "Öğrenciler paketi açtıktan sonra puanlar, denemeler ve süre burada görünür.",
           "settings": {
             "completion_rule": "Tamamlama kuralı",
-            "completion_rule_helper": "ClassroomIO'nun paketin tamamlandığına nasıl karar verdiği.",
+            "completion_rule_helper": "VuonAI'nun paketin tamamlandığına nasıl karar verdiği.",
             "rule_auto": "Otomatik",
             "rule_completed": "Tamamlandı",
             "rule_passed": "Geçti",
@@ -5153,7 +5153,7 @@
           "audit_actor": "Actor",
           "audit_ip": "IP",
           "scan_qr": "Scan QR",
-          "classroomio_brand": "ClassroomIO.com",
+          "classroomio_brand": "VuonAI.com",
           "snackbar_invite_link_copied": "Davet bağlantısı kopyalandı",
           "snackbar_invite_link_regenerated": "Yeni bir davet bağlantısı oluşturuldu",
           "snackbar_failed_generate_link": "Davet bağlantısı oluşturulamadı",
@@ -6249,7 +6249,7 @@
       }
     },
     "mcp": {
-      "page_subtitle": "Giriş yaparak yapay zeka araçlarını ClassroomIO'ya bağlayın. Erişimini kesmek için bir uygulamayı istediğiniz zaman kaldırın.",
+      "page_subtitle": "Giriş yaparak yapay zeka araçlarını VuonAI'ya bağlayın. Erişimini kesmek için bir uygulamayı istediğiniz zaman kaldırın.",
       "keys": {
         "title": "MCP anahtarları",
         "description": "Bu eski anahtarlar çalışmaya devam eder, ancak artık yeni MCP anahtarları oluşturulamaz. Bunları buradan yenileyin veya iptal edin, yeni istemcileri giriş yaparak bağlayın.",
@@ -6260,13 +6260,13 @@
       "connections_tab": "Bağlantılar"
     },
     "api": {
-      "subtitle": "ClassroomIO genel API'si ile entegre olmak için API anahtarlarını yönetin.",
+      "subtitle": "VuonAI genel API'si ile entegre olmak için API anahtarlarını yönetin.",
       "keys": {
         "title": "API anahtarları",
-        "description": "Bu anahtarlar, ClassroomIO genel API'si çağrılırken mevcut kuruluşun kimliğini doğrular.",
+        "description": "Bu anahtarlar, VuonAI genel API'si çağrılırken mevcut kuruluşun kimliğini doğrular.",
         "generate": "API anahtarı oluştur",
         "empty_title": "Henüz API anahtarı yok",
-        "empty_description": "ClassroomIO genel API'sini kullanmak için ilk kuruluş kapsamlı API anahtarını oluşturun.",
+        "empty_description": "VuonAI genel API'sini kullanmak için ilk kuruluş kapsamlı API anahtarını oluşturun.",
         "modal": {
           "title": "API anahtarı oluşturun",
           "description": "Oluşturulmadan önce bu API anahtarı için bir ad seçin.",
@@ -6284,12 +6284,12 @@
       }
     },
     "zapier": {
-      "page_subtitle": "ClassroomIO'yu Zapier aracılığıyla binlerce uygulamayla otomatikleştirin.",
+      "page_subtitle": "VuonAI'yu Zapier aracılığıyla binlerce uygulamayla otomatikleştirin.",
       "permissions_description": "Yalnızca kuruluş yöneticileri Zapier'ı bağlayabilir ve bağlantılarını yönetebilir.",
       "create_zap": "Bir Zap oluştur",
       "upgrade": {
         "title": "Zapier'i bağlamak için yükseltin",
-        "description": "Mevcut planınız Zapier'ı içermiyor. ClassroomIO'yu binlerce uygulamaya bağlamak için yükseltin.",
+        "description": "Mevcut planınız Zapier'ı içermiyor. VuonAI'yu binlerce uygulamaya bağlamak için yükseltin.",
         "cta": "Planı yükselt"
       },
       "error": {
@@ -6302,7 +6302,7 @@
         "description": "Planınız artık Zapier'ı içermiyor. Yükseltme yapana kadar Zap'ler başarısız olur; bağlantılarınız korunur."
       },
       "selfhosted": {
-        "title": "Zapier, ClassroomIO Cloud'da mevcuttur",
+        "title": "Zapier, VuonAI Cloud'da mevcuttur",
         "description": "Kendi kendine barındırılan bir kurulumda, eylemler için Webhooks by Zapier tetikleyicisi ve API anahtarlarıyla Webhook'ları kullanın."
       },
       "page_title": "Zap'ler",
@@ -6311,7 +6311,7 @@
       },
       "my_zaps": "Zap'lerim",
       "listing_card": {
-        "title": "Zapier'de ClassroomIO'ya göz atın",
+        "title": "Zapier'de VuonAI'ya göz atın",
         "description": "Tüm tetikleyicileri ve eylemleri, kullandığınız uygulamalar için hazır Zap'leri görün."
       },
       "connection": {
@@ -6336,13 +6336,13 @@
         "title": "Zapier'in bağlantısı kesilsin mi?",
         "description": "Bu bağlantıyı kullanan Zap'ler hemen durdurulur ve {count} aktif tetikleyicisi kaldırılır. Bunları tekrar kullanmak için Zapier'den yeniden bağlanın.",
         "confirm": "Bağlantıyı kes",
-        "zapier_side": "ClassroomIO, Zapier hesabınızdaki bağlantıyı kaldıramaz; dolayısıyla onu oradan da silin.",
+        "zapier_side": "VuonAI, Zapier hesabınızdaki bağlantıyı kaldıramaz; dolayısıyla onu oradan da silin.",
         "open_zapier_connections": "Zapier bağlantılarını aç"
       }
     },
     "webhooks": {
-      "page_subtitle": "ClassroomIO olaylarını gerçek zamanlı olarak Slack'e, CRM'inize veya kendi arka ucunuza gönderin.",
-      "description": "Seçili bir olay gerçekleştiğinde ClassroomIO, URL'nize imzalı bir HTTP POST isteği gönderir. Başarısız teslimatlar otomatik olarak yeniden denenir.",
+      "page_subtitle": "VuonAI olaylarını gerçek zamanlı olarak Slack'e, CRM'inize veya kendi arka ucunuza gönderin.",
+      "description": "Seçili bir olay gerçekleştiğinde VuonAI, URL'nize imzalı bir HTTP POST isteği gönderir. Başarısız teslimatlar otomatik olarak yeniden denenir.",
       "permissions_description": "Webhook'ları yalnızca kuruluş yöneticileri oluşturabilir, düzenleyebilir veya silebilir.",
       "create": "Yeni webhook",
       "empty_title": "Henüz webhook yok",
@@ -6383,7 +6383,7 @@
       "form": {
         "create_title": "Yeni webhook",
         "edit_title": "Webhook'u düzenle",
-        "description": "ClassroomIO'nun olayları nereye göndereceğini ve hangi olayları göndereceğini seçin.",
+        "description": "VuonAI'nun olayları nereye göndereceğini ve hangi olayları göndereceğini seçin.",
         "sections": {
           "endpoint": "Uç nokta",
           "events": "Olaylar"
@@ -6394,7 +6394,7 @@
         "payload_url_help": "10 saniye içinde 2xx yanıtı döndüren herkese açık bir HTTPS URL'si olmalıdır.",
         "secret": "İmza sırrı",
         "secret_placeholder": "Oluşturmak için boş bırakın",
-        "secret_help": "Her isteği imzalamak için kullanılır; böylece isteğin ClassroomIO'dan geldiğini doğrulayabilirsiniz.",
+        "secret_help": "Her isteği imzalamak için kullanılır; böylece isteğin VuonAI'dan geldiğini doğrulayabilirsiniz.",
         "secret_edit_placeholder": "Mevcut sırrı korumak için boş bırakın",
         "secret_edit_help": "Sırrı değiştirmek için yeni bir değer girin. Mevcut sır asla gösterilmez.",
         "verify_ssl": "SSL sertifikasını doğrula",
@@ -7814,14 +7814,14 @@
     "gallery": {
       "back": "Tüm kurslar",
       "title": "Şablon galerisi",
-      "subtitle": "Şablonlarınızın birinden bir kurs başlatın veya ClassroomIO.",
+      "subtitle": "Şablonlarınızın birinden bir kurs başlatın veya VuonAI.",
       "search": "Şablon bul",
       "scope_all": "Tüm şablonlar",
       "scope_org": "Şablonlarım",
-      "scope_global": "ClassroomIO",
+      "scope_global": "VuonAI",
       "empty_org": "Henüz herhangi bir şablon oluşturmadınız. ⋯ menüsünden herhangi bir kursu şablon olarak kaydedin.",
       "no_match": "“{query}” ile eşleşen şablon yok.",
-      "empty_global": "Henüz ClassroomIO şablonu yok.",
+      "empty_global": "Henüz VuonAI şablonu yok.",
       "scope_account": "Paylaşılan"
     },
     "preview": {
@@ -8015,8 +8015,8 @@
   },
   "oauth": {
     "consent": {
-      "page_title": "ClassroomIO'ya bir uygulama bağla",
-      "title": "{client} uygulamasını ClassroomIO'ya bağla",
+      "page_title": "VuonAI'ya bir uygulama bağla",
+      "title": "{client} uygulamasını VuonAI'ya bağla",
       "subtitle": "{client} uygulamasının erişebileceği kuruluşu seçin.",
       "organization_label": "Kuruluş",
       "no_organizations_title": "Kullanılabilir kuruluş yok",
@@ -8099,10 +8099,10 @@
     },
     "connect": {
       "title": "Claude veya ChatGPT'den bağlan",
-      "description": "Bu URL ile ClassroomIO'yu yapay zeka uygulamanıza özel bağlayıcı olarak ekleyin, ardından giriş yapıp erişimi onaylayın.",
+      "description": "Bu URL ile VuonAI'yu yapay zeka uygulamanıza özel bağlayıcı olarak ekleyin, ardından giriş yapıp erişimi onaylayın.",
       "step_1": "Yapay zeka uygulamanızda bağlayıcılar veya entegrasyonlar ayarlarını açın ve özel bir bağlayıcı ekleyin.",
       "step_2": "Yukarıdaki URL'yi yapıştırın ve bağlantıyı başlatın.",
-      "step_3": "ClassroomIO'ya giriş yapın, bu kuruluşu seçin ve izinleri onaylayın."
+      "step_3": "VuonAI'ya giriş yapın, bu kuruluşu seçin ve izinleri onaylayın."
     },
     "connected_apps": {
       "title": "Bağlı uygulamalar",
@@ -8119,8 +8119,8 @@
     "watch_video": "Videoyu izle",
     "new_badge": "Yeni",
     "connect_claude": {
-      "title": "ClassroomIO'yu Claude'a bağlayın",
-      "description": "ClassroomIO'yu Claude'a nasıl bağlayacağınızı ve ona neler sorabileceğinizi görün. 4 dakika."
+      "title": "VuonAI'yu Claude'a bağlayın",
+      "description": "VuonAI'yu Claude'a nasıl bağlayacağınızı ve ona neler sorabileceğinizi görün. 4 dakika."
     },
     "lesson_blocks": {
       "title": "Ders bloklarıyla tanışın",

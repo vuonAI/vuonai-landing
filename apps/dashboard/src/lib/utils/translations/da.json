@@ -1717,7 +1717,7 @@
           "audit_actor": "Aktør",
           "audit_ip": "IP",
           "scan_qr": "Scan QR",
-          "classroomio_brand": "ClassroomIO.com",
+          "classroomio_brand": "VuonAI.com",
           "snackbar_invite_link_copied": "Invitationslinket er kopieret",
           "snackbar_invite_link_regenerated": "Et nyt invitationslink er blevet genereret",
           "snackbar_failed_generate_link": "Kunne ikke generere invitationslink",
@@ -3446,7 +3446,7 @@
           "results_placeholder_description": "Scorer, forsøg og tid vises her, når eleverne åbner pakken.",
           "settings": {
             "completion_rule": "Fuldførelsesregel",
-            "completion_rule_helper": "Hvordan ClassroomIO afgør, at pakken er færdig.",
+            "completion_rule_helper": "Hvordan VuonAI afgør, at pakken er færdig.",
             "rule_auto": "Automatisk",
             "rule_completed": "Fuldført",
             "rule_passed": "Bestået",
@@ -4015,7 +4015,7 @@
     },
     "creator": {
       "heading": "Hvilket kursus vil du lave?",
-      "placeholder": "Bed ClassroomIO om at oprette et kursus til dig...",
+      "placeholder": "Bed VuonAI om at oprette et kursus til dig...",
       "type": {
         "self_paced": "Selv tempo",
         "live_class": "Live klasse"
@@ -4466,13 +4466,13 @@
     "goto": "Gå til",
     "courses": "Kurser",
     "home": "Hjem",
-    "classroomio_home": "ClassroomIO Home",
+    "classroomio_home": "VuonAI Home",
     "dashboard": "Dashboard",
     "discussion": "Diskussion",
     "people": "Mennesker",
     "goto_lms": "Gå til LMS",
     "join_academy": "Tilmeld dig akademiet",
-    "goto_home": "Gå til ClassroomIO Home",
+    "goto_home": "Gå til VuonAI Home",
     "login": "Log ind",
     "signup": "Tilmeld dig",
     "redirecting": "Omdirigerer",
@@ -4568,7 +4568,7 @@
         "eyebrow_today": "Early Adopter-pris · Slutter i dag",
         "title": "Lav pris med vilje. Ikke for evigt.",
         "title_closing": "Lav pris med vilje. Lukker snart.",
-        "body": "Vi holder ClassroomIO billig, fordi vi bygger det sammen med vores kunder, ikke kun til dem. Lås dagens pris inden {date}. Derefter lukker Early Adopter-planen, og nye priser træder i kraft.",
+        "body": "Vi holder VuonAI billig, fordi vi bygger det sammen med vores kunder, ikke kun til dem. Lås dagens pris inden {date}. Derefter lukker Early Adopter-planen, og nye priser træder i kraft.",
         "link": "Læs hvorfor vi gør det"
       },
       "cta": {
@@ -4597,7 +4597,7 @@
         "body": "Tak fordi du stoler på os med din kundetræning. Vi har bygget det her til teams som dit, og vi sætter ikke farten ned.",
         "start": "Kom i gang",
         "see_included": "Se hvad der er inkluderet",
-        "photo_alt": "ClassroomIO-teamet til DevFest"
+        "photo_alt": "VuonAI-teamet til DevFest"
       },
       "downgrade": {
         "cta_free": "Nedgrader til Free",
@@ -4617,7 +4617,7 @@
         "features_heading": "Funktioner, du mister",
         "feature": {
           "customDomain": "Eget domæne",
-          "removeBranding": "Fjernelse af ClassroomIO-branding",
+          "removeBranding": "Fjernelse af VuonAI-branding",
           "customBranding": "Eget branding",
           "certificates": "Certifikater",
           "verifiableCertificates": "Udløbsdatoer for certifikater",
@@ -4641,9 +4641,9 @@
         "addons_note": "De viste grænser er det, {plan} indeholder. Aktive tilføjelser og tildelte ekstra kan øge dem, men tildelte ekstra uden slutdato gælder kun på en betalt plan.",
         "portal_note": "Opsig dit abonnement i faktureringsportalen, som åbner i en ny fane. Du beholder {current}, indtil opsigelsen træder i kraft, og derefter skifter kontoen til Free. Hvert tilføjelsesprodukt, fx ekstra lagerplads eller en ekstra organisation, er et separat abonnement: Opsig det også i portalen, ellers bliver det ved med at blive faktureret.",
         "portal_note_plan": "Foretag skiftet til {plan} i faktureringsportalen, som åbner i en ny fane. Du beholder {current}, indtil ændringen træder i kraft. Hvert tilføjelsesprodukt, fx ekstra lagerplads eller en ekstra organisation, er et separat abonnement og bliver faktureret, indtil du opsiger det i portalen.",
-        "portal_note_manual": "Faktureringsportalen administrerer dine Polar-abonnementer, f.eks. tilføjelser. Din {current}-plan er tildelt af ClassroomIO, så ClassroomIO ændrer den til {plan}.",
-        "portal_support_link": "Skriv til ClassroomIO-support for at ændre planen",
-        "support_note": "Din plan administreres af ClassroomIO, så den har ingen faktureringsportal. Skriv til ClassroomIO-support for at skifte til {plan}.",
+        "portal_note_manual": "Faktureringsportalen administrerer dine Polar-abonnementer, f.eks. tilføjelser. Din {current}-plan er tildelt af VuonAI, så VuonAI ændrer den til {plan}.",
+        "portal_support_link": "Skriv til VuonAI-support for at ændre planen",
+        "support_note": "Din plan administreres af VuonAI, så den har ingen faktureringsportal. Skriv til VuonAI-support for at skifte til {plan}.",
         "cancel": "Behold {current}",
         "confirm_portal": "Åbn faktureringsportal",
         "confirm_support": "Kontakt support"
@@ -4693,7 +4693,7 @@
     "plan_usage": "Abonnementsforbrug"
   },
   "media_manager": {
-    "page_title": "Medieadministrator - ClassroomIO",
+    "page_title": "Medieadministrator - VuonAI",
     "heading": "Mediemanager",
     "empty": "Ingen aktiver fundet",
     "usage": {
@@ -4957,7 +4957,7 @@
         "of_limit": "{used} af {limit}"
       },
       "plans_heading": "Abonnementer",
-      "page_subtitle": "Din plan, faktureringsportal og hvordan du betaler for ClassroomIO.",
+      "page_subtitle": "Din plan, faktureringsportal og hvordan du betaler for VuonAI.",
       "banner": {
         "label": "Din plan",
         "upgrade": "Opgrader plan",
@@ -4986,7 +4986,7 @@
     "integrations": {
       "heading": "Telegram",
       "sub_heading": "Tilslut din konto til telegram for at få besked om enhver ændring i applikationen.",
-      "step_authenticate": "Trin 1: Godkend din konto via ClassroomIO-bot.",
+      "step_authenticate": "Trin 1: Godkend din konto via VuonAI-bot.",
       "open_bot_button": "Åbn Bot",
       "step_chatId": "Trin 2: Indtast det chat-id, du har fået af botten.",
       "connect_button": "Forbind",
@@ -5340,7 +5340,7 @@
       "gallery": {
         "heading": "Populære temaer",
         "description": "Lavet med kernefunktioner, du nemt kan tilpasse - ingen kodning nødvendig.",
-        "by_classroomio": "af ClassroomIO",
+        "by_classroomio": "af VuonAI",
         "add": "Tilføj",
         "upgrade": "Opgrader",
         "apply_theme": "Anvend tema",
@@ -5419,7 +5419,7 @@
         "accepted": "Accepteret:",
         "validation_error": "Filstørrelsen overstiger den maksimale grænse:"
       },
-      "page_subtitle": "Dit navn, din e-mail og hvordan du fremstår, uanset hvor du arbejder i ClassroomIO."
+      "page_subtitle": "Dit navn, din e-mail og hvordan du fremstår, uanset hvor du arbejder i VuonAI."
     },
     "tabs": {
       "profile_tab": "Profil",
@@ -5733,7 +5733,7 @@
           "description": "Tilmeldinger, afleveringer, lektioner, meddelelser og gennemførelser i dine kurser."
         }
       },
-      "personal_page_subtitle": "Vælg hvilke e-mailnotifikationer du modtager fra ClassroomIO."
+      "personal_page_subtitle": "Vælg hvilke e-mailnotifikationer du modtager fra VuonAI."
     },
     "account": {
       "language": "Sprog",
@@ -5767,7 +5767,7 @@
       "dynamic_content_description": "Indsæt værdier eller et valgfrit link ved markøren. Hold bøjlerne uændrede, så værdien kan tilføjes på afsendelsestidspunktet.",
       "dynamic_link": "Indsæt dynamisk link",
       "protected_content": "Beskyttet e-mail-indhold",
-      "protected_content_description": "Den nødvendige handlingsknap, destination, branding og sidefod administreres af ClassroomIO og kan ikke fjernes.",
+      "protected_content_description": "Den nødvendige handlingsknap, destination, branding og sidefod administreres af VuonAI og kan ikke fjernes.",
       "reset": "Nulstil til oversat standard",
       "templates": {
         "studentCourseInvite": "Kursusinvitation",
@@ -5977,10 +5977,10 @@
   "welcome_modal": {
     "label": "Du er med",
     "title": "Velkommen om bord. Vi er glade for, at du er her.",
-    "body": "Vi er teamet bag ClassroomIO. Vi har bygget det, så dine kunder kan lære dit produkt at kende uden et opkald. Lad os få dit akademi sat op.",
+    "body": "Vi er teamet bag VuonAI. Vi har bygget det, så dine kunder kan lære dit produkt at kende uden et opkald. Lad os få dit akademi sat op.",
     "create_course": "Opret et kursus",
     "crash_course_link": "Tag lynkurset",
-    "photo_alt": "ClassroomIO-teamet foran ClassroomIO's hovedkontor",
+    "photo_alt": "VuonAI-teamet foran VuonAI's hovedkontor",
     "close": "Luk"
   },
   "onboarding": {
@@ -6030,7 +6030,7 @@
       "subtitle": "Vælg den, der er tættest på, hvordan den fungerer lige nu."
     },
     "use_cases": {
-      "label": "Hvad vil du bruge ClassroomIO til?",
+      "label": "Hvad vil du bruge VuonAI til?",
       "customer_training": "Træn mine kunder i mit produkt",
       "customer_certification": "Certificere kunder eller partnere",
       "partner_training": "Træn partnere eller forhandlere",
@@ -6189,7 +6189,7 @@
     "confirm_link_suffix": "for at bekræfte din e-mail"
   },
   "public_courses": {
-    "page_title": "Kurser - ClassroomIO",
+    "page_title": "Kurser - VuonAI",
     "heading": "Kurser",
     "subtitle": "Gennemse alle offentliggjorte kurser",
     "clear_filters": "Ryd filtre",
@@ -6222,7 +6222,7 @@
     "activities_label": "Aktiviteter"
   },
   "tags_admin": {
-    "page_title": "Mærker - ClassroomIO",
+    "page_title": "Mærker - VuonAI",
     "heading": "Mærker",
     "create": "Opret",
     "tag_modal": {
@@ -6276,7 +6276,7 @@
   },
   "invite": {
     "organization": {
-      "page_title": "Tilmeld dig {orgName} på ClassroomIO",
+      "page_title": "Tilmeld dig {orgName} på VuonAI",
       "heading": "Du er blevet inviteret",
       "description": "Accepter invitationen nedenfor for at komme i gang.",
       "heading_expired": "Denne invitation er udløbet",
@@ -6320,7 +6320,7 @@
       "loading": "Indlæser invitation..."
     },
     "link": {
-      "page_title": "Tilmeld dig {orgName} på ClassroomIO",
+      "page_title": "Tilmeld dig {orgName} på VuonAI",
       "invitation_student": "Du er blevet inviteret til at deltage i {orgName} som elev.",
       "invitation_teacher": "Du er blevet inviteret til at deltage i {orgName} som lærer.",
       "invitation_admin": "Du er blevet inviteret til at deltage i {orgName} som administrator.",
@@ -6367,17 +6367,17 @@
         "deprecated_badge": "Udfaset",
         "secret_once": "Denne hemmelighed vises én gang. Kopier det til din MCP-klient nu."
       },
-      "page_subtitle": "Forbind AI-værktøjer til ClassroomIO ved at logge ind. Fjern en app når som helst for at afbryde dens adgang.",
+      "page_subtitle": "Forbind AI-værktøjer til VuonAI ved at logge ind. Fjern en app når som helst for at afbryde dens adgang.",
       "connections_tab": "Forbindelser"
     },
     "api": {
-      "subtitle": "Administrer API-nøgler til integration med ClassroomIOs offentlige API.",
+      "subtitle": "Administrer API-nøgler til integration med VuonAIs offentlige API.",
       "keys": {
         "title": "API-nøgler",
-        "description": "Disse nøgler autentificerer den aktuelle organisation, når der kaldes til ClassroomIOs offentlige API.",
+        "description": "Disse nøgler autentificerer den aktuelle organisation, når der kaldes til VuonAIs offentlige API.",
         "generate": "Generer API-nøgle",
         "empty_title": "Ingen API-nøgler endnu",
-        "empty_description": "Opret den første organisationsnøgle til API for at bruge ClassroomIOs offentlige API.",
+        "empty_description": "Opret den første organisationsnøgle til API for at bruge VuonAIs offentlige API.",
         "modal": {
           "title": "Opret API-nøgle",
           "description": "Vælg et navn til denne API-nøgle, før den genereres.",
@@ -6439,12 +6439,12 @@
       "disabled_description": "Kun organisationsadministratorer kan administrere automatisering, herunder tilsluttede apps og nøgler."
     },
     "zapier": {
-      "page_subtitle": "Automatiser ClassroomIO med tusindvis af apps via Zapier.",
+      "page_subtitle": "Automatiser VuonAI med tusindvis af apps via Zapier.",
       "permissions_description": "Kun organisationsadministratorer kan forbinde Zapier og administrere forbindelserne.",
       "create_zap": "Opret en Zap",
       "upgrade": {
         "title": "Opgrader for at forbinde Zapier",
-        "description": "Dit nuværende abonnement inkluderer ikke Zapier. Opgrader for at forbinde ClassroomIO med tusindvis af apps.",
+        "description": "Dit nuværende abonnement inkluderer ikke Zapier. Opgrader for at forbinde VuonAI med tusindvis af apps.",
         "cta": "Opgrader plan"
       },
       "error": {
@@ -6457,7 +6457,7 @@
         "description": "Dit abonnement inkluderer ikke længere Zapier. Zaps mislykkes, indtil du opgraderer; dine forbindelser forbliver uændrede."
       },
       "selfhosted": {
-        "title": "Zapier er tilgængelig på ClassroomIO Cloud",
+        "title": "Zapier er tilgængelig på VuonAI Cloud",
         "description": "På en selvhostet installation kan du bruge Webhooks med Zapier's Webhooks by Zapier-udløser og API-nøgler til handlinger."
       },
       "page_title": "Zaps",
@@ -6466,7 +6466,7 @@
       },
       "my_zaps": "Mine Zaps",
       "listing_card": {
-        "title": "Se ClassroomIO på Zapier",
+        "title": "Se VuonAI på Zapier",
         "description": "Se alle triggere og handlinger samt færdige Zaps til de apps, du bruger."
       },
       "connection": {
@@ -6491,13 +6491,13 @@
         "title": "Afbryd forbindelsen til Zapier?",
         "description": "Zaps, der bruger denne forbindelse, stopper med det samme, og dens {count} aktive triggere fjernes. Forbind igen fra Zapier for at bruge dem igen.",
         "confirm": "Afbryd forbindelsen",
-        "zapier_side": "ClassroomIO kan ikke fjerne forbindelsen fra din Zapier-konto, så slet den også der.",
+        "zapier_side": "VuonAI kan ikke fjerne forbindelsen fra din Zapier-konto, så slet den også der.",
         "open_zapier_connections": "Åbn Zapier-forbindelser"
       }
     },
     "webhooks": {
-      "page_subtitle": "Send ClassroomIO-hændelser i realtid til Slack, dit CRM eller din egen backend.",
-      "description": "ClassroomIO sender en signeret HTTP POST til din URL, hver gang en valgt hændelse opstår. Mislykkede leverancer forsøges automatisk igen.",
+      "page_subtitle": "Send VuonAI-hændelser i realtid til Slack, dit CRM eller din egen backend.",
+      "description": "VuonAI sender en signeret HTTP POST til din URL, hver gang en valgt hændelse opstår. Mislykkede leverancer forsøges automatisk igen.",
       "permissions_description": "Kun organisationsadministratorer kan oprette, redigere eller slette webhooks.",
       "create": "Ny webhook",
       "empty_title": "Ingen webhooks endnu",
@@ -6538,7 +6538,7 @@
       "form": {
         "create_title": "Ny webhook",
         "edit_title": "Rediger webhook",
-        "description": "Vælg, hvortil ClassroomIO sender hændelser, og hvilke hændelser der skal sendes.",
+        "description": "Vælg, hvortil VuonAI sender hændelser, og hvilke hændelser der skal sendes.",
         "sections": {
           "endpoint": "Endepunkt",
           "events": "Hændelser"
@@ -6549,7 +6549,7 @@
         "payload_url_help": "Skal være en offentlig HTTPS-URL, der returnerer et 2xx-svar inden for 10 sekunder.",
         "secret": "Signeringshemmelighed",
         "secret_placeholder": "Lad feltet stå tomt for at generere en",
-        "secret_help": "Bruges til at signere hver forespørgsel, så du kan verificere, at den kom fra ClassroomIO.",
+        "secret_help": "Bruges til at signere hver forespørgsel, så du kan verificere, at den kom fra VuonAI.",
         "secret_edit_placeholder": "Lad feltet stå tomt for at beholde den nuværende hemmelighed",
         "secret_edit_help": "Indtast en ny værdi for at erstatte hemmeligheden. Den nuværende vises aldrig.",
         "verify_ssl": "Verificer SSL-certifikat",
@@ -7206,7 +7206,7 @@
     },
     "powered_by": {
       "label": "Drevet af",
-      "brand": "ClassroomIO"
+      "brand": "VuonAI"
     },
     "footer_nav": {
       "previous": "Forrige",
@@ -7687,7 +7687,7 @@
       "disabled": "Invitationslink deaktiveret"
     },
     "join": {
-      "page_title": "Tilmeld dig {resourceName} på ClassroomIO",
+      "page_title": "Tilmeld dig {resourceName} på VuonAI",
       "invitation": "Du er blevet inviteret til at deltage i {resourceName} på {orgName}.",
       "course_button": "Tilmeld dig kurset",
       "cohort_button": "Tilmeld dig kohorte",
@@ -7813,14 +7813,14 @@
     },
     "gallery": {
       "title": "Skabelongalleri",
-      "subtitle": "Start et kursus fra en af dine skabeloner eller en, der er bygget af ClassroomIO.",
+      "subtitle": "Start et kursus fra en af dine skabeloner eller en, der er bygget af VuonAI.",
       "search": "Find skabelon",
       "scope_all": "Alle skabeloner",
       "scope_org": "Mine skabeloner",
       "scope_global": "KlasseværelseIO",
       "empty_org": "Du har ikke lavet nogen skabeloner endnu. Gem ethvert kursus som en skabelon fra dets ⋯-menu.",
       "no_match": "Ingen skabeloner matcher \"{query}\".",
-      "empty_global": "Ingen ClassroomIO-skabeloner endnu.",
+      "empty_global": "Ingen VuonAI-skabeloner endnu.",
       "back": "Alle kurser",
       "scope_account": "Delt"
     },
@@ -8765,8 +8765,8 @@
   },
   "oauth": {
     "consent": {
-      "page_title": "Forbind en app til ClassroomIO",
-      "title": "Forbind {client} til ClassroomIO",
+      "page_title": "Forbind en app til VuonAI",
+      "title": "Forbind {client} til VuonAI",
       "subtitle": "Vælg den organisation, {client} må få adgang til.",
       "organization_label": "Organisation",
       "no_organizations_title": "Ingen organisation tilgængelig",
@@ -8849,10 +8849,10 @@
     },
     "connect": {
       "title": "Forbind fra Claude eller ChatGPT",
-      "description": "Tilføj ClassroomIO som en brugerdefineret connector i din AI-app med denne URL, log derefter ind og godkend adgangen.",
+      "description": "Tilføj VuonAI som en brugerdefineret connector i din AI-app med denne URL, log derefter ind og godkend adgangen.",
       "step_1": "Åbn indstillingerne for connectors eller integrationer i din AI-app, og tilføj en brugerdefineret connector.",
       "step_2": "Indsæt URL'en ovenfor, og start forbindelsen.",
-      "step_3": "Log ind på ClassroomIO, vælg denne organisation, og godkend tilladelserne."
+      "step_3": "Log ind på VuonAI, vælg denne organisation, og godkend tilladelserne."
     },
     "connected_apps": {
       "title": "Forbundne apps",
@@ -8869,8 +8869,8 @@
     "watch_video": "Se video",
     "new_badge": "Ny",
     "connect_claude": {
-      "title": "Forbind ClassroomIO til Claude",
-      "description": "Se, hvordan du forbinder ClassroomIO til Claude, og hvad du kan bede om det. 4 minutter."
+      "title": "Forbind VuonAI til Claude",
+      "description": "Se, hvordan du forbinder VuonAI til Claude, og hvad du kan bede om det. 4 minutter."
     },
     "lesson_blocks": {
       "title": "Introduktion til lektionsblokke",

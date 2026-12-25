@@ -39,7 +39,7 @@
   class="ui:bg-card ui:text-card-foreground flex w-full min-w-0 items-center gap-3 overflow-hidden rounded-lg border p-3 transition {reorder
     ? 'cursor-grab active:cursor-grabbing'
     : 'ui:border-border hover:ui:border-ring/50'}"
-  style={reorder ? 'border: 2px #1d4ed8 solid; border-style: dashed; cursor: grab;' : ''}
+  style={reorder ? 'border: 2px #1f6b3f solid; border-style: dashed; cursor: grab;' : ''}
 >
   {#if reorder}
     <span

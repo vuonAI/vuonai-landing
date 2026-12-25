@@ -11,15 +11,40 @@
     "format:changed": "node scripts/format-changed.mjs --write",
     "format:check": "node scripts/format-changed.mjs --staged --check",
     "postinstall": "node scripts/postinstall.mjs",
-    "clean": "turbo clean && rimraf --glob \"**/node_modules\""
+    "clean": "turbo clean && rimraf --glob \"**/node_modules\"",
+    "start": "turbo run start",
+    "dashboard:dev:full": "pnpm turbo run build --filter=@cio/dashboard^... --filter=@cio/ui^... && pnpm concurrently -n dashboard,ui,utils -c blue,yellow,green \"pnpm --filter=@cio/dashboard run dev\" \"pnpm --filter=@cio/ui run dev\" \"pnpm --filter=@cio/utils run dev\"",
+    "dashboard:dev": "pnpm --filter=@cio/utils... run build && pnpm concurrently -n dashboard,ui,utils -c blue,yellow,green \"pnpm --filter=@cio/dashboard run dev\" \"pnpm --filter=@cio/ui run dev\" \"pnpm --filter=@cio/utils run dev\"",
+    "dashboard:dev:fresh": "pnpm dev:kill-watchers && pnpm dashboard:dev",
+    "dashboard:dev:https": "cross-env HTTPS=true pnpm run dashboard:dev",
+    "dashboard:dev:https:fresh": "pnpm dev:kill-watchers && pnpm dashboard:dev:https",
+    "dashboard:dev:https:full": "cross-env HTTPS=true pnpm run dashboard:dev:full",
+    "dev:kill-watchers": "node scripts/kill-watchers.mjs",
+    "api:dev:full": "pnpm turbo run build --filter=@cio/api^... --filter=@cio/jobs-worker^... && pnpm concurrently -n api,core,jobs -c blue,red,yellow \"pnpm --filter=@cio/api run dev\" \"pnpm --filter=@cio/core run dev\" \"pnpm --filter=@cio/jobs-worker run dev\"",
+    "api:dev": "pnpm concurrently -n api,core,jobs -c blue,red,yellow \"pnpm --filter=@cio/api run dev\" \"pnpm --filter=@cio/core run dev\" \"pnpm --filter=@cio/jobs-worker run dev\"",
+    "jobs:dev": "pnpm --filter=@cio/jobs-worker run dev",
+    "db:reset": "pnpm --filter @cio/db db:reset",
+    "db:studio": "pnpm --filter @cio/db db:studio",
+    "db:backfill-profile-email-verification": "pnpm --filter @cio/db db:backfill-profile-email-verification",
+    "db:push": "pnpm --filter @cio/db db push",
+    "embeds:dev": "pnpm --filter=@cio/embeds --filter=@cio/ui run dev",
+    "embeds:dev:https": "cross-env HTTPS=true pnpm run embeds:dev",
+    "mcp:build": "pnpm --filter @cio/question-types build && pnpm --filter @cio/certificates build && pnpm --filter @cio/utils build && pnpm --filter @classroomio/mcp build",
+    "website:dev:https": "cross-env HTTPS=true pnpm run website:dev",
+    "demo:playwright": "playwright test --config e2e/playwright.config.ts",
+    "platform:build": "pnpm --workspace-concurrency=1 --filter \"@cio/api^...\" --filter \"@cio/dashboard^...\" --filter \"@cio/jobs-worker^...\" build",
+    "platform:infra": "docker compose --env-file apps/api/.env -f docker-compose.yaml up -d postgres redis"
   },
   "license": "MIT",
   "dependencies": {
     "turbo": "^1.10.16"
   },
   "devDependencies": {
+    "@babel/plugin-syntax-jsx": "^7.28.6",
+    "@babel/preset-typescript": "^7.28.5",
     "@cio/tsconfig": "workspace:*",
     "@evilmartians/lefthook": "^1.13.6",
+    "@playwright/test": "^1.57.0",
     "concurrently": "^8.2.2",
     "cross-env": "^10.1.0",
     "eslint": "^9.36.0",
@@ -27,8 +52,8 @@
     "prettier-plugin-svelte": "^3.4.1",
     "prettier-plugin-tailwindcss": "^0.7.2",
     "rimraf": "^6.0.1",
-    "typescript": "^5.1.6",
-    "@playwright/test": "^1.57.0"
+    "standard-version": "^9.5.0",
+    "typescript": "^5.1.6"
   },
   "engines": {
     "node": "24.x"
@@ -40,6 +65,10 @@
     ],
     "overrides": {
       "zod": "4.2.1",
+      "better-auth>zod": "4.6.1",
+      "@better-auth/core>zod": "4.6.1",
+      "@better-auth/sso>zod": "4.6.1",
+      "@better-auth/oauth-provider>zod": "4.6.1",
       "miniflare>zod": "3.22.3",
       "vite-plugin-mkcert>undici": "^7.24.8",
       "strnum": "2.1.2",

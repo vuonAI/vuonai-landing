@@ -6,7 +6,7 @@
 
   let { data } = $props();
 
-  const orgName = $derived(data.org?.name ?? 'ClassroomIO');
+  const orgName = $derived(data.org?.name ?? 'VuonAI');
 
   const learningPathJsonLd = $derived.by(() => {
     if (!data.detail) return null;

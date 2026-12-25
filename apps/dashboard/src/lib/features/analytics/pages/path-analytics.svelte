@@ -79,7 +79,7 @@
 </script>
 
 <svelte:head>
-  <title>{$t('analytics.title')} · {pathName} - ClassroomIO</title>
+  <title>{$t('analytics.title')} · {pathName} - VuonAI</title>
 </svelte:head>
 
 <Page.Root class="mx-auto w-full max-w-6xl px-4">

@@ -255,7 +255,7 @@
             items: selectedPaths,
             flipDurationMs: FLIP_DURATION_MS,
             dropTargetStyle: {
-              border: '2px #1d4ed8 solid',
+              border: '2px #1f6b3f solid',
               'border-style': 'dashed'
             }
           }}

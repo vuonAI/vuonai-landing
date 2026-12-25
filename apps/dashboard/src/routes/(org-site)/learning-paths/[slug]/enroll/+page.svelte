@@ -261,7 +261,7 @@
 </script>
 
 <svelte:head>
-  <title>Join {data.path?.name ?? 'Learning Path'} on ClassroomIO</title>
+  <title>Join {data.path?.name ?? 'Learning Path'} on VuonAI</title>
   <meta name="robots" content="noindex, nofollow" />
 </svelte:head>
 

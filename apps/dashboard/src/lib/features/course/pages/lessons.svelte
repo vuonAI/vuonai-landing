@@ -228,7 +228,7 @@
         type: OUTLINE_DND_TYPE,
         flipDurationMs: ROOT_FLIP_MS,
         dragDisabled: !reorder || isSavingOutline,
-        dropTargetStyle: { border: '2px #1d4ed8 solid', 'border-style': 'dashed' }
+        dropTargetStyle: { border: '2px #1f6b3f solid', 'border-style': 'dashed' }
       }}
       onconsider={handleRootConsider}
       onfinalize={handleRootFinalize}

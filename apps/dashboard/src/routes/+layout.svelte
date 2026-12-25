@@ -151,7 +151,7 @@
 
 <style>
   :global(:root) {
-    --main-primary-color: rgba(29, 78, 216, 1);
+    --main-primary-color: #1f6b3f;
     --border-color: #eaecef;
   }
 

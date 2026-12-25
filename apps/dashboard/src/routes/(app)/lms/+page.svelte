@@ -39,7 +39,7 @@
 </script>
 
 <svelte:head>
-  <title>Student Dashboard - ClassroomIO</title>
+  <title>Student Dashboard - VuonAI</title>
 </svelte:head>
 
 <Page.Root class="mx-auto w-full max-w-4xl">

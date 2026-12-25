@@ -1,15 +1,16 @@
 packages:
   - apps/*
-  # Dashboard (login, learner and admin screens) is kept as source for later.
-  # It needs the backend that was removed, so it is not installed or built yet.
-  - '!apps/dashboard'
   - packages/*
+  - packages/course-app/src/*
 onlyBuiltDependencies:
   - esbuild
   - '@tailwindcss/oxide'
 # Block brand-new registry publishes for 24h (supply-chain cooldown).
 # Locked versions in pnpm-lock.yaml stay installable; this gates adds/updates.
 minimumReleaseAge: 1440
+minimumReleaseAgeExclude:
+  - '@getworkbench/hono'
+  - '@getworkbench/core'
 # Run scripts on Node 24 even when the shell has another version (see .nvmrc).
 # This lives here, not in .npmrc, because Vercel rejects use-node-version in .npmrc.
 useNodeVersion: 24.22.1

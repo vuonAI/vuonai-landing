@@ -43,7 +43,7 @@
 </script>
 
 <svelte:head>
-  <title>Reset Password - ClassroomIO</title>
+  <title>Reset Password - VuonAI</title>
 </svelte:head>
 
 <AuthUI

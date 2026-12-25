@@ -5,7 +5,7 @@
 </script>
 
 <svelte:head>
-  <title>Video - ClassroomIO</title>
+  <title>Video - VuonAI</title>
 </svelte:head>
 
 <Page.Header>

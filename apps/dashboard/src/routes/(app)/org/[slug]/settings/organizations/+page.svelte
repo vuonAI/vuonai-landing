@@ -11,7 +11,7 @@
 </script>
 
 <svelte:head>
-  <title>{$t('account.organizations.page_title')} - ClassroomIO</title>
+  <title>{$t('account.organizations.page_title')} - VuonAI</title>
 </svelte:head>
 
 <Page.Header>

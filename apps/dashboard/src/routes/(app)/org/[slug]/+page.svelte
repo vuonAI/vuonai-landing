@@ -197,7 +197,7 @@
 </script>
 
 <svelte:head>
-  <title>Home - ClassroomIO</title>
+  <title>Home - VuonAI</title>
 </svelte:head>
 
 {#if creatingState === 'creating'}

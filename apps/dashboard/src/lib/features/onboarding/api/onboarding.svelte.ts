@@ -7,7 +7,7 @@ import { findOrgById } from '$features/org/utils/org-memberships';
 
 import { BaseApiWithErrors, classroomio, matchesError } from '$lib/utils/services/api';
 import { ErrorCodes } from '@cio/utils/constants';
-import { handleLocaleChange } from '$lib/utils/functions/translations';
+import { DEFAULT_LOCALE, handleLocaleChange } from '$lib/utils/functions/translations';
 import { profile } from '$lib/utils/store/user';
 import { get } from 'svelte/store';
 import { resolve } from '$app/paths';
@@ -126,7 +126,7 @@ export class OnboardingApi extends BaseApiWithErrors {
       logContext: 'submitting onboarding metadata',
       onSuccess: async (result) => {
         profile.set(result.data);
-        handleLocaleChange(result.data.locale ?? 'en');
+        handleLocaleChange(result.data.locale ?? DEFAULT_LOCALE);
 
         const welcomePopup = `${result.data.isEmailVerified}`;
         const siteName = get(currentOrg)?.siteName ?? data.siteName;

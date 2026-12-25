@@ -248,7 +248,7 @@
 </script>
 
 <svelte:head>
-  <title>Join ClassroomIO</title>
+  <title>Join VuonAI</title>
 </svelte:head>
 
 {#if !$globalStore.isOrgSite || $isFreePlan}

@@ -16,7 +16,7 @@ import { pendingInvitationsApi } from '$features/invite/api/pending-invitations.
 import { snackbar } from '$features/ui/snackbar/store';
 import { get } from 'svelte/store';
 import { goto } from '$app/navigation';
-import { activateLocale, handleLocaleChange } from '$lib/utils/functions/translations';
+import { DEFAULT_LOCALE, activateLocale, handleLocaleChange } from '$lib/utils/functions/translations';
 import { identifyPosthogUser } from '$lib/utils/services/posthog';
 import { identifyUserJotUser } from '$lib/utils/services/userjot';
 import { isOrgStudent } from '$lib/utils/store/app';
@@ -273,7 +273,7 @@ class AppInitApi extends BaseApi {
     if (enforcedLocale) {
       activateLocale(enforcedLocale);
     } else {
-      handleLocaleChange(this.data.profile.locale ?? params?.orgLocale ?? 'en');
+      handleLocaleChange(this.data.profile.locale ?? params?.orgLocale ?? DEFAULT_LOCALE);
     }
 
     this.setOrgStore(params);

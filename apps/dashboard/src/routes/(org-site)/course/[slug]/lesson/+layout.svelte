@@ -55,7 +55,7 @@
     footerNextLabel={$t('public_course.footer_nav.next')}
     courseSlug={data.tree.course.slug}
     poweredByLabel={$t('public_course.powered_by.label')}
-    poweredByBrand="ClassroomIO"
+    poweredByBrand="VuonAI"
     showPoweredBy={!$canRemoveBranding}
     onItemClick={navigateTo}
     onPrev={() => navigateTo(prevItem)}

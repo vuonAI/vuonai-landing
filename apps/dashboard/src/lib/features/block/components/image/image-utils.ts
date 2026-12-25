@@ -6,7 +6,7 @@ export function createExampleImage(): TImageBlockData {
 
   return {
     url,
-    alt: 'ClassroomIO logo on a blue background',
+    alt: 'VuonAI logo on a blue background',
     fit: 'cover'
   };
 }

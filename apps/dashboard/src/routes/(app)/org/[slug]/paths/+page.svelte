@@ -17,7 +17,7 @@
 </script>
 
 <svelte:head>
-  <title>{$t('learningPath.listing.title')} - ClassroomIO</title>
+  <title>{$t('learningPath.listing.title')} - VuonAI</title>
 </svelte:head>
 
 <Page.Root class="w-full">

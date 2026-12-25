@@ -137,7 +137,7 @@
 </script>
 
 <svelte:head>
-  <title>Welcome back to {org.name || 'ClassroomIO'}</title>
+  <title>Welcome back to {org.name || 'VuonAI'}</title>
 </svelte:head>
 
 {#snippet getPasswordAuthAlternative()}

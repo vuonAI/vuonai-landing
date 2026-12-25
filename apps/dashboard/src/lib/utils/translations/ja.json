@@ -285,7 +285,7 @@
     },
     "powered_by": {
       "label": "提供元",
-      "brand": "ClassroomIO"
+      "brand": "VuonAI"
     },
     "exercise": {
       "submit": "私の答えを確認してください",
@@ -367,7 +367,7 @@
       "subtitle": "どちらが私たちを推薦してくれましたか？"
     },
     "use_cases": {
-      "label": "ClassroomIO を何に使いたいですか?",
+      "label": "VuonAI を何に使いたいですか?",
       "subtitle": "該当するものをすべて選択してください。私たちはそれを中心にあなたの組織を形作ります。",
       "customer_training": "私の製品について顧客をトレーニングする",
       "customer_certification": "顧客またはパートナーを認証する",
@@ -438,10 +438,10 @@
   "welcome_modal": {
     "label": "ようこそ",
     "title": "ご登録ありがとうございます。お会いできてうれしいです。",
-    "body": "私たちは ClassroomIO を開発しているチームです。お客様が通話なしで製品を学べるように作りました。さっそくアカデミーを設定しましょう。",
+    "body": "私たちは VuonAI を開発しているチームです。お客様が通話なしで製品を学べるように作りました。さっそくアカデミーを設定しましょう。",
     "create_course": "コースを作成",
     "crash_course_link": "集中講座を受ける",
-    "photo_alt": "ClassroomIO 本社前の ClassroomIO チーム",
+    "photo_alt": "VuonAI 本社前の VuonAI チーム",
     "close": "閉じる"
   },
   "app": {
@@ -861,7 +861,7 @@
       "dynamic_content_description": "カーソル位置に値またはオプションのリンクを挿入します。送信時に値を追加できるように、中括弧は変更しないでください。",
       "dynamic_link": "ダイナミックリンクを挿入",
       "protected_content": "保護された電子メールのコンテンツ",
-      "protected_content_description": "必要なアクション ボタン、宛先、ブランド、フッターは ClassroomIO によって管理されており、削除することはできません。",
+      "protected_content_description": "必要なアクション ボタン、宛先、ブランド、フッターは VuonAI によって管理されており、削除することはできません。",
       "reset": "翻訳されたデフォルトにリセット",
       "templates": {
         "studentCourseInvite": "コースへの招待",
@@ -879,7 +879,7 @@
       }
     },
     "profile": {
-      "page_subtitle": "あなたの名前、メールアドレス、そして ClassroomIO のどこで作業している場合でもどのように表示されるか。",
+      "page_subtitle": "あなたの名前、メールアドレス、そして VuonAI のどこで作業している場合でもどのように表示されるか。",
       "profile_picture": {
         "heading": "プロフィール写真",
         "upload_image": "画像をアップロードする",
@@ -909,7 +909,7 @@
       "heading": "通知",
       "page_title": "通知",
       "page_subtitle": "受信する電子メール通知と、管理者として組織が送信する電子メールを選択します。",
-      "personal_page_subtitle": "ClassroomIO からどのメール通知を受け取るかを選択します。",
+      "personal_page_subtitle": "VuonAI からどのメール通知を受け取るかを選択します。",
       "personal": {
         "heading": "メール設定",
         "description": "これらは、この組織内であなたに送信される電子メールに適用されます。あなたの組織では、依然として特定の電子メールを全員に対して無効にしている可能性があります。",
@@ -1266,7 +1266,7 @@
       "gallery": {
         "heading": "人気のテーマ",
         "description": "簡単にカスタマイズできるコア機能で作られており、コーディングは必要ありません。",
-        "by_classroomio": "ClassroomIO 提供",
+        "by_classroomio": "VuonAI 提供",
         "add": "追加",
         "upgrade": "アップグレード",
         "apply_theme": "テーマの適用",
@@ -1566,7 +1566,7 @@
       "page_subtitle": "Telegram に接続すると、重要なことが起こったときに通知を受け取ることができます。",
       "heading": "Telegram",
       "sub_heading": "アカウントをテレグラムに接続すると、アプリケーション内の変更に関する通知を受け取ることができます。",
-      "step_authenticate": "ステップ 1: ClassroomIO ボット経由でアカウントを認証します。",
+      "step_authenticate": "ステップ 1: VuonAI ボット経由でアカウントを認証します。",
       "open_bot_button": "オープンボット",
       "step_chatId": "ステップ 2: ボットによって与えられたチャット ID を入力します。",
       "connect_button": "接続する",
@@ -1574,7 +1574,7 @@
       "disconnect": "切断する"
     },
     "billing": {
-      "page_subtitle": "プラン、請求ポータル、ClassroomIO の支払い方法。",
+      "page_subtitle": "プラン、請求ポータル、VuonAI の支払い方法。",
       "sub_title": "請求の詳細",
       "manage": "請求を管理する",
       "admin_only": "組織管理者のみが請求を管理できます。",
@@ -1730,7 +1730,7 @@
     }
   },
   "media_manager": {
-    "page_title": "メディアマネージャー - ClassroomIO",
+    "page_title": "メディアマネージャー - VuonAI",
     "heading": "メディアマネージャー",
     "page_subtitle": "コースのファイル、ビデオ、リンクを 1 つのライブラリに保管します。",
     "empty": "アセットが見つかりません",
@@ -1961,7 +1961,7 @@
     }
   },
   "tags_admin": {
-    "page_title": "タグ - ClassroomIO",
+    "page_title": "タグ - VuonAI",
     "heading": "タグ",
     "page_subtitle": "ラベルを使用してコースを整理すると、フィルターやリストを簡単に閲覧できるようになります。",
     "create": "作成",
@@ -2014,7 +2014,7 @@
     }
   },
   "public_courses": {
-    "page_title": "コース - ClassroomIO",
+    "page_title": "コース - VuonAI",
     "heading": "コース",
     "subtitle": "公開されているすべてのコースを参照する",
     "clear_filters": "フィルターをクリアする",
@@ -2177,7 +2177,7 @@
         "eyebrow_today": "早期導入者料金 · 本日終了",
         "title": "意図的に低価格に設定されています。長くは続かない。",
         "title_closing": "意図的に低価格に設定されています。もうすぐ閉店します。",
-        "body": "ClassroomIO を手頃な価格に保っているのは、顧客のためではなく、顧客とともに構築しているためです。 {date} までに今日のレートを確定してください。その後、Early Adopter プランは終了し、新しい価格が適用されます。",
+        "body": "VuonAI を手頃な価格に保っているのは、顧客のためではなく、顧客とともに構築しているためです。 {date} までに今日のレートを確定してください。その後、Early Adopter プランは終了し、新しい価格が適用されます。",
         "link": "なぜそれを行うのかをお読みください"
       },
       "cta": {
@@ -2206,7 +2206,7 @@
         "body": "お客様向けトレーニングを私たちに任せていただきありがとうございます。あなたのようなチームのために作りました。これからも進み続けます。",
         "start": "作成を始める",
         "see_included": "含まれる内容を見る",
-        "photo_alt": "DevFest での ClassroomIO チーム"
+        "photo_alt": "DevFest での VuonAI チーム"
       },
       "downgrade": {
         "cta_free": "Free にダウングレード",
@@ -2226,7 +2226,7 @@
         "features_heading": "利用できなくなる機能",
         "feature": {
           "customDomain": "カスタムドメイン",
-          "removeBranding": "ClassroomIO ブランディングの削除",
+          "removeBranding": "VuonAI ブランディングの削除",
           "customBranding": "カスタムブランディング",
           "certificates": "修了証",
           "verifiableCertificates": "修了証の有効期限",
@@ -2250,9 +2250,9 @@
         "addons_note": "表示されている上限は {plan} に含まれる分です。有効なアドオンや付与された追加分で増える場合がありますが、終了日のない付与分は有料プランでのみ適用されます。",
         "portal_note": "新しいタブで開く請求ポータルでサブスクリプションをキャンセルしてください。キャンセルが有効になるまで {current} を利用でき、その後アカウントは Free に移行します。追加ストレージや追加組織などのアドオンはそれぞれ別のサブスクリプションです。ポータルでそれらもキャンセルしないと、請求が続きます。",
         "portal_note_plan": "新しいタブで開く請求ポータルで {plan} への変更を行ってください。変更が有効になるまで {current} を利用できます。追加ストレージや追加組織などのアドオンはそれぞれ別のサブスクリプションで、ポータルでキャンセルするまで請求が続きます。",
-        "portal_note_manual": "請求ポータルでは、アドオンなどの Polar サブスクリプションを管理します。{current} プランは ClassroomIO が付与したものなので、{plan} への変更は ClassroomIO が行います。",
-        "portal_support_link": "プランを変更するには ClassroomIO サポートにメールする",
-        "support_note": "このプランは ClassroomIO が管理しているため、請求ポータルがありません。{plan} に移行するには ClassroomIO サポートにメールでお問い合わせください。",
+        "portal_note_manual": "請求ポータルでは、アドオンなどの Polar サブスクリプションを管理します。{current} プランは VuonAI が付与したものなので、{plan} への変更は VuonAI が行います。",
+        "portal_support_link": "プランを変更するには VuonAI サポートにメールする",
+        "support_note": "このプランは VuonAI が管理しているため、請求ポータルがありません。{plan} に移行するには VuonAI サポートにメールでお問い合わせください。",
         "cancel": "{current} を維持する",
         "confirm_portal": "請求ポータルを開く",
         "confirm_support": "サポートに問い合わせる"
@@ -2586,14 +2586,14 @@
     "goto": "に行く",
     "courses": "コース",
     "home": "ホーム",
-    "classroomio_home": "ClassroomIO ホーム",
+    "classroomio_home": "VuonAI ホーム",
     "dashboard": "ダッシュボード",
     "discussion": "ディスカッション",
     "people": "人々",
     "goto_lms": "LMSに移動",
     "goto_dashboard": "ダッシュボード",
     "join_academy": "アカデミーに参加する",
-    "goto_home": "ClassroomIO ホームに移動",
+    "goto_home": "VuonAI ホームに移動",
     "login": "ログイン",
     "signup": "サインアップ",
     "redirecting": "リダイレクト",
@@ -2978,7 +2978,7 @@
   "course": {
     "creator": {
       "heading": "どのようなコースを作りたいですか？",
-      "placeholder": "ClassroomIO にコースの作成を依頼してください...",
+      "placeholder": "VuonAI にコースの作成を依頼してください...",
       "drafting": {
         "heading": "コースのアイデアの下書き",
         "subtext": "プロンプトをコースのタイトルとアウトラインに変換しています。",
@@ -4965,7 +4965,7 @@
           },
           "settings": {
             "completion_rule": "完了ルール",
-            "completion_rule_helper": "ClassroomIOがパッケージの完了を判定する方法です。",
+            "completion_rule_helper": "VuonAIがパッケージの完了を判定する方法です。",
             "rule_auto": "自動",
             "rule_completed": "完了",
             "rule_passed": "合格",
@@ -5310,7 +5310,7 @@
           "audit_actor": "実行者",
           "audit_ip": "IP",
           "scan_qr": "QRをスキャン",
-          "classroomio_brand": "ClassroomIO.com",
+          "classroomio_brand": "VuonAI.com",
           "snackbar_invite_link_copied": "招待リンクをコピーしました",
           "snackbar_invite_link_regenerated": "新しい招待リンクが生成されました",
           "snackbar_failed_generate_link": "招待リンクの生成に失敗しました",
@@ -6429,8 +6429,8 @@
       "new_badge": "新しい"
     },
     "webhooks": {
-      "page_subtitle": "リアルタイムの ClassroomIO イベントを Slack、CRM、または独自のバックエンドに送信します。",
-      "description": "ClassroomIO は、選択したイベントが発生するたびに、署名付き HTTP POST を URL に送信します。失敗した配信は自動的に再試行されます。",
+      "page_subtitle": "リアルタイムの VuonAI イベントを Slack、CRM、または独自のバックエンドに送信します。",
+      "description": "VuonAI は、選択したイベントが発生するたびに、署名付き HTTP POST を URL に送信します。失敗した配信は自動的に再試行されます。",
       "permissions_description": "Webhook を作成、編集、削除できるのは組織管理者のみです。",
       "create": "新しい Webhook",
       "empty_title": "Webhook はまだありません",
@@ -6471,7 +6471,7 @@
       "form": {
         "create_title": "新しい Webhook",
         "edit_title": "Webhook の編集",
-        "description": "ClassroomIO がイベントを送信する場所と送信するイベントを選択します。",
+        "description": "VuonAI がイベントを送信する場所と送信するイベントを選択します。",
         "sections": {
           "endpoint": "エンドポイント",
           "events": "イベント"
@@ -6482,7 +6482,7 @@
         "payload_url_help": "10 秒以内に 2xx 応答を返すパブリック HTTPS URL である必要があります。",
         "secret": "署名の秘密",
         "secret_placeholder": "空白のままにして生成します",
-        "secret_help": "ClassroomIO から送信されたものであることを確認できるように、すべてのリクエストに署名するために使用されます。",
+        "secret_help": "VuonAI から送信されたものであることを確認できるように、すべてのリクエストに署名するために使用されます。",
         "secret_edit_placeholder": "現在のシークレットを保持するには空白のままにします",
         "secret_edit_help": "シークレットを置き換える新しい値を入力します。現在のものは決して表示されません。",
         "verify_ssl": "SSL証明書を検証する",
@@ -6598,7 +6598,7 @@
       }
     },
     "mcp": {
-      "page_subtitle": "サインインして AI ツールを ClassroomIO に接続します。いつでもアプリを削除してアクセスを遮断できます。",
+      "page_subtitle": "サインインして AI ツールを VuonAI に接続します。いつでもアプリを削除してアクセスを遮断できます。",
       "keys": {
         "title": "MCP キー",
         "description": "これらの古いキーは引き続き機能しますが、新しい MCP キーは作成できなくなります。ここでそれらを回転または取り消し、サインインして新しいクライアントに接続します。",
@@ -6609,14 +6609,14 @@
       "connections_tab": "接続"
     },
     "api": {
-      "subtitle": "API キーを管理して ClassroomIO パブリック API と統合します。",
+      "subtitle": "API キーを管理して VuonAI パブリック API と統合します。",
       "keys": {
         "title": "APIキー",
-        "description": "これらのキーは、ClassroomIO パブリック API を呼び出すときに現在の組織を認証します。",
+        "description": "これらのキーは、VuonAI パブリック API を呼び出すときに現在の組織を認証します。",
         "generate": "APIキーを生成する",
         "reveal_title": "新しい API キー",
         "empty_title": "API キーはまだありません",
-        "empty_description": "ClassroomIO パブリック API を使用するための最初の組織スコープの API キーを作成します。",
+        "empty_description": "VuonAI パブリック API を使用するための最初の組織スコープの API キーを作成します。",
         "modal": {
           "title": "APIキーの作成",
           "description": "この API キーを生成する前に、この API キーの名前を選択してください。",
@@ -6633,13 +6633,13 @@
       }
     },
     "zapier": {
-      "page_subtitle": "Zapier を通じて数千のアプリを使用して ClassroomIO を自動化します。",
+      "page_subtitle": "Zapier を通じて数千のアプリを使用して VuonAI を自動化します。",
       "page_title": "ザップ",
       "permissions_description": "Zapier に接続し、その接続を管理できるのは組織管理者のみです。",
       "create_zap": "ザップを作成する",
       "upgrade": {
         "title": "Zapier に接続するためにアップグレードする",
-        "description": "現在のプランにはZapierが含まれていません。ClassroomIOを数千のアプリと連携するにはアップグレードしてください。",
+        "description": "現在のプランにはZapierが含まれていません。VuonAIを数千のアプリと連携するにはアップグレードしてください。",
         "cta": "アップグレードプラン"
       },
       "error": {
@@ -6652,14 +6652,14 @@
         "description": "あなたのプランには Zapier が含まれなくなりました。 Zaps はアップグレードするまで失敗します。接続はそのまま残ります。"
       },
       "selfhosted": {
-        "title": "Zapier は ClassroomIO Cloud で利用可能です",
+        "title": "Zapier は VuonAI Cloud で利用可能です",
         "description": "セルフホスト型インストールでは、Zapier トリガーによる Webhook とアクション用の API キーを使用して Webhook を使用します。"
       },
       "remove": {
         "title": "Zapier を切断しますか?",
         "description": "この接続を使用する Zap はすぐに停止され、その {count} 個のアクティブなトリガーが削除されます。再度使用するには、Zapier から再接続します。",
         "confirm": "切断する",
-        "zapier_side": "ClassroomIO は Zapier アカウントから接続を削除できないため、そこでも削除してください。",
+        "zapier_side": "VuonAI は Zapier アカウントから接続を削除できないため、そこでも削除してください。",
         "open_zapier_connections": "Zapier 接続を開く"
       },
       "zaps_empty": {
@@ -6667,7 +6667,7 @@
       },
       "my_zaps": "私のザップ",
       "listing_card": {
-        "title": "Zapier で ClassroomIO を見る",
+        "title": "Zapier で VuonAI を見る",
         "description": "すべてのトリガーとアクション、お使いのアプリ向けのすぐに使える Zap を確認できます。"
       },
       "failed_events": {
@@ -7184,7 +7184,7 @@
   },
   "invite": {
     "organization": {
-      "page_title": "ClassroomIO で {orgName} に参加してください",
+      "page_title": "VuonAI で {orgName} に参加してください",
       "heading": "招待されています",
       "description": "始めるには、以下の招待を承諾してください。",
       "heading_expired": "この招待は期限切れです",
@@ -7228,7 +7228,7 @@
       "loading": "招待状を読み込んでいます..."
     },
     "link": {
-      "page_title": "ClassroomIO で {orgName} に参加してください",
+      "page_title": "VuonAI で {orgName} に参加してください",
       "invitation_student": "あなたは学生として {orgName} に参加するよう招待されました。",
       "invitation_teacher": "あなたは、教師として {orgName} に参加するよう招待されました。",
       "invitation_admin": "管理者として {orgName} に参加するよう招待されました。",
@@ -7918,7 +7918,7 @@
     "generate_failed": "招待リンクを作成できませんでした",
     "toggle_failed": "招待リンクを更新できませんでした",
     "join": {
-      "page_title": "ClassroomIO の {resourceName} に参加します",
+      "page_title": "VuonAI の {resourceName} に参加します",
       "invitation": "{orgName} の {resourceName} に参加するよう招待されました。",
       "course_button": "参加コース",
       "cohort_button": "コホートに参加する",
@@ -8772,14 +8772,14 @@
     "gallery": {
       "back": "全コース",
       "title": "テンプレートギャラリー",
-      "subtitle": "テンプレートの 1 つ、または ClassroomIO によって作成されたテンプレートからコースを開始します。",
+      "subtitle": "テンプレートの 1 つ、または VuonAI によって作成されたテンプレートからコースを開始します。",
       "search": "テンプレートを検索",
       "scope_all": "すべてのテンプレート",
       "scope_org": "私のテンプレート",
-      "scope_global": "ClassroomIO",
+      "scope_global": "VuonAI",
       "empty_org": "まだテンプレートを作成していません。 ⋯ メニューからコースをテンプレートとして保存します。",
       "no_match": "「{query}」に一致するテンプレートはありません。",
-      "empty_global": "ClassroomIO テンプレートはまだありません。",
+      "empty_global": "VuonAI テンプレートはまだありません。",
       "scope_account": "共有"
     },
     "preview": {
@@ -8978,8 +8978,8 @@
       "description": "レッスンはブロックから構築されるようになりました。 5 分でその仕組みをご覧ください。"
     },
     "connect_claude": {
-      "description": "ClassroomIO を Claude に接続する方法と、ClassroomIO に質問できる内容をご覧ください。 4分。",
-      "title": "ClassroomIO を Claude に接続する"
+      "description": "VuonAI を Claude に接続する方法と、VuonAI に質問できる内容をご覧ください。 4分。",
+      "title": "VuonAI を Claude に接続する"
     }
   },
   "whats_new": {
@@ -9674,8 +9674,8 @@
   },
   "oauth": {
     "consent": {
-      "page_title": "アプリを ClassroomIO に接続する",
-      "title": "{client} を ClassroomIO に接続します",
+      "page_title": "アプリを VuonAI に接続する",
+      "title": "{client} を VuonAI に接続します",
       "subtitle": "{client} がアクセスできる組織を選択してください。",
       "organization_label": "組織",
       "no_organizations_title": "利用できる組織がありません",
@@ -9758,10 +9758,10 @@
     },
     "connect": {
       "title": "Claude または ChatGPT から接続する",
-      "description": "この URL を使用して ClassroomIO を AI アプリのカスタム コネクタとして追加し、サインインしてアクセスを承認します。",
+      "description": "この URL を使用して VuonAI を AI アプリのカスタム コネクタとして追加し、サインインしてアクセスを承認します。",
       "step_1": "AI アプリで、コネクタまたは統合設定を開き、カスタム コネクタを追加します。",
       "step_2": "上記の URL を貼り付けて、接続を開始します。",
-      "step_3": "ClassroomIO にサインインし、この組織を選択して権限を承認してください。"
+      "step_3": "VuonAI にサインインし、この組織を選択して権限を承認してください。"
     },
     "connected_apps": {
       "title": "接続されたアプリ",
