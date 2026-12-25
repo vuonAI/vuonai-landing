@@ -1,0 +1,6 @@
+{
+  "extends": "@cio/tsconfig/base.json",
+  "files": [],
+  "exclude": ["node_modules", "dist", "build", ".svelte-kit", "coverage"],
+  "references": [{ "path": "./packages/ui" }, { "path": "./packages/utils" }]
+}

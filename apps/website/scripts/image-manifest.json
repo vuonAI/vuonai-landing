@@ -1,0 +1,270 @@
+{
+  "style": "Natural candid documentary photograph, soft daylight, realistic skin and fabric. Every person is Vietnamese. Modern Vietnamese university classroom, co-working space or home desk. Subtle deep green and warm gold accents in clothing or decor. No text, no logos, no watermarks, no brand names on screens or clothes.",
+  "images": [
+    {
+      "target": "static/home/images/winner-trainer.jpg",
+      "size": "1149x1600",
+      "prompt": "Portrait, three-quarter body, of a Vietnamese university student in her early twenties standing with arms crossed and a warm confident smile, plain soft grey-lilac studio background, subject on the right half of the frame."
+    },
+    {
+      "target": "static/home/images/workshop.jpg",
+      "size": "1500x1000",
+      "prompt": "A short AI workshop: a Vietnamese mentor presenting beside a screen while about ten Vietnamese students follow on laptops."
+    },
+    {
+      "target": "static/home/images/team-meeting.jpg",
+      "size": "1920x1080",
+      "prompt": "A study group of six Vietnamese students and one mentor discussing around a table with laptops and notebooks."
+    },
+    {
+      "target": "static/home/images/plugin-pick.jpg",
+      "size": "1400x934",
+      "prompt": "Two Vietnamese students looking at one laptop together, one pointing at the screen, both engaged."
+    },
+    {
+      "target": "static/home/images/hero-boardroom.jpg",
+      "size": "1800x1080",
+      "prompt": "Seen from behind the audience: a Vietnamese mentor explaining something on a large screen to a small class of Vietnamese students."
+    },
+    {
+      "target": "static/home/images/team-office-laptop.jpg",
+      "size": "1600x900",
+      "prompt": "A young Vietnamese professional working on a laptop at an office desk, colleagues blurred in the background."
+    },
+    {
+      "target": "static/home/images/team-laptop-talk.jpg",
+      "size": "1600x1200",
+      "prompt": "A Vietnamese mentor explaining an idea to two Vietnamese students across a table with an open laptop."
+    },
+    {
+      "target": "static/home/images/onboarding.jpg",
+      "size": "1500x1000",
+      "prompt": "A Vietnamese student studying online at a home desk with a laptop and a notebook, evening light."
+    },
+    {
+      "target": "static/home/images/hero-team-room.jpg",
+      "size": "1600x1200",
+      "prompt": "A classroom of Vietnamese students listening to a talk, a few of them laughing, laptops open."
+    },
+    {
+      "target": "static/home/images/analytics.jpg",
+      "size": "1400x1000",
+      "prompt": "Close-up over the shoulder of a Vietnamese student at a laptop showing simple abstract charts with no readable text."
+    },
+    {
+      "target": "static/home/images/team-vision-smile.jpg",
+      "size": "1600x1200",
+      "prompt": "A Vietnamese student smiling at a laptop during a group session, classmates blurred behind."
+    },
+    {
+      "target": "static/home/images/team-laptops.jpg",
+      "size": "1500x1000",
+      "prompt": "A row of Vietnamese students working on laptops at a long shared table."
+    },
+    {
+      "target": "static/home/images/team-focus-smile.jpg",
+      "size": "1400x1050",
+      "prompt": "A focused Vietnamese student with a slight smile taking notes in class."
+    },
+    {
+      "target": "static/vuonai/gen/journey-1.jpg",
+      "size": "1200x900",
+      "prompt": "A Vietnamese student at a cafe table reading about a workshop on a laptop, curious expression."
+    },
+    {
+      "target": "static/vuonai/gen/journey-2.jpg",
+      "size": "1200x900",
+      "prompt": "An online admission interview: a Vietnamese mentor on a laptop video call talking with a Vietnamese applicant, seen from the side."
+    },
+    {
+      "target": "static/vuonai/gen/journey-3.jpg",
+      "size": "1200x900",
+      "prompt": "A Vietnamese student working through an assignment on a laptop in an office-like study room."
+    },
+    {
+      "target": "static/vuonai/gen/journey-4.jpg",
+      "size": "1200x900",
+      "prompt": "Four Vietnamese students gathered around one laptop looking at a finished project, pleased."
+    },
+    {
+      "target": "static/vuonai/gen/journey-5.jpg",
+      "size": "1200x900",
+      "prompt": "A team of Vietnamese students presenting their project on a projector screen at a demo day, small audience."
+    },
+    {
+      "target": "static/vuonai/gen/master-talk.jpg",
+      "size": "1000x1250",
+      "prompt": "A Vietnamese speaker in his thirties holding a microphone and gesturing while giving a talk to students."
+    },
+    {
+      "target": "static/vuonai/gen/nhom-hoc.jpg",
+      "size": "1200x900",
+      "prompt": "A small study group of six Vietnamese students with one mentor, seated in a circle with laptops."
+    },
+    {
+      "target": "static/vuonai/gen/ung-tuyen-hero.jpg",
+      "size": "1200x1200",
+      "prompt": "A Vietnamese university student smiling and holding a laptop, bright simple background."
+    },
+    {
+      "target": "static/home/images/faces/brightline.jpg",
+      "size": "512x512",
+      "prompt": "Square head-and-shoulders portrait of a young Vietnamese man, short black hair, aged 19 to 24 unless stated, friendly natural expression, plain soft neutral background."
+    },
+    {
+      "target": "static/home/images/faces/kestrel.jpg",
+      "size": "512x512",
+      "prompt": "Square head-and-shoulders portrait of a young Vietnamese woman, shoulder-length black hair, aged 19 to 24 unless stated, friendly natural expression, plain soft neutral background."
+    },
+    {
+      "target": "static/home/images/faces/halden.jpg",
+      "size": "512x512",
+      "prompt": "Square head-and-shoulders portrait of a young Vietnamese man with glasses, aged 19 to 24 unless stated, friendly natural expression, plain soft neutral background."
+    },
+    {
+      "target": "static/home/images/faces/orbit.jpg",
+      "size": "512x512",
+      "prompt": "Square head-and-shoulders portrait of a young Vietnamese woman with a ponytail, aged 19 to 24 unless stated, friendly natural expression, plain soft neutral background."
+    },
+    {
+      "target": "static/home/images/faces/mavu.jpg",
+      "size": "512x512",
+      "prompt": "Square head-and-shoulders portrait of a young Vietnamese man, slightly wavy hair, aged 19 to 24 unless stated, friendly natural expression, plain soft neutral background."
+    },
+    {
+      "target": "static/home/images/faces/tidewell.jpg",
+      "size": "512x512",
+      "prompt": "Square head-and-shoulders portrait of a young Vietnamese woman with glasses, aged 19 to 24 unless stated, friendly natural expression, plain soft neutral background."
+    },
+    {
+      "target": "static/home/images/faces/corvane.jpg",
+      "size": "512x512",
+      "prompt": "Square head-and-shoulders portrait of a young Vietnamese man in a casual shirt, aged 19 to 24 unless stated, friendly natural expression, plain soft neutral background."
+    },
+    {
+      "target": "static/home/images/faces/lumio.jpg",
+      "size": "512x512",
+      "prompt": "Square head-and-shoulders portrait of a young Vietnamese woman in a plain t-shirt, aged 19 to 24 unless stated, friendly natural expression, plain soft neutral background."
+    },
+    {
+      "target": "static/home/images/faces/fernbrook.jpg",
+      "size": "512x512",
+      "prompt": "Square head-and-shoulders portrait of a young Vietnamese man in a hoodie, aged 19 to 24 unless stated, friendly natural expression, plain soft neutral background."
+    },
+    {
+      "target": "static/home/images/faces/ashby.jpg",
+      "size": "512x512",
+      "prompt": "Square head-and-shoulders portrait of a young Vietnamese woman with short hair, aged 19 to 24 unless stated, friendly natural expression, plain soft neutral background."
+    },
+    {
+      "target": "static/home/images/av-a.jpg",
+      "size": "512x512",
+      "prompt": "Square head-and-shoulders portrait of a Vietnamese man in his late twenties, aged 19 to 24 unless stated, friendly natural expression, plain soft neutral background."
+    },
+    {
+      "target": "static/home/images/av-b.jpg",
+      "size": "512x512",
+      "prompt": "Square head-and-shoulders portrait of a Vietnamese woman in her late twenties, aged 19 to 24 unless stated, friendly natural expression, plain soft neutral background."
+    },
+    {
+      "target": "static/home/images/av-c.jpg",
+      "size": "512x512",
+      "prompt": "Square head-and-shoulders portrait of a young Vietnamese man smiling broadly, aged 19 to 24 unless stated, friendly natural expression, plain soft neutral background."
+    },
+    {
+      "target": "static/home/images/av-d.jpg",
+      "size": "512x512",
+      "prompt": "Square head-and-shoulders portrait of a young Vietnamese woman smiling softly, aged 19 to 24 unless stated, friendly natural expression, plain soft neutral background."
+    },
+    {
+      "target": "static/home/images/av-e.jpg",
+      "size": "512x512",
+      "prompt": "Square head-and-shoulders portrait of a young Vietnamese man looking thoughtful, aged 19 to 24 unless stated, friendly natural expression, plain soft neutral background."
+    },
+    {
+      "target": "static/vuonai/gen/face-1.jpg",
+      "size": "512x512",
+      "prompt": "Square head-and-shoulders portrait of a young Vietnamese woman looking confident, aged 19 to 24 unless stated, friendly natural expression, plain soft neutral background."
+    },
+    {
+      "target": "static/vuonai/gen/face-2.jpg",
+      "size": "512x512",
+      "prompt": "Square head-and-shoulders portrait of a young Vietnamese man in a polo shirt, aged 19 to 24 unless stated, friendly natural expression, plain soft neutral background."
+    },
+    {
+      "target": "static/vuonai/gen/hero-person-1.png",
+      "size": "1200x1400",
+      "prompt": "Half-body studio portrait of a Vietnamese mentor in his early thirties, speaking and gesturing with one hand, facing the camera, plain pure white background so the person can be cut out, even soft lighting."
+    },
+    {
+      "target": "static/vuonai/gen/hero-person-2.png",
+      "size": "1200x1400",
+      "prompt": "Half-body studio portrait of a Vietnamese female university student, smiling, holding a laptop against her chest, facing the camera, plain pure white background so the person can be cut out, even soft lighting."
+    },
+    {
+      "target": "static/vuonai/gen/hero-person-3.png",
+      "size": "1200x1400",
+      "prompt": "Half-body studio portrait of a Vietnamese male university student, laughing, wearing a backpack strap on one shoulder, facing the camera, plain pure white background so the person can be cut out, even soft lighting."
+    },
+    {
+      "target": "static/vuonai/gen/hero-person-4.png",
+      "size": "1200x1400",
+      "prompt": "Half-body studio portrait of a Vietnamese female mentor in her late twenties, arms relaxed, warm smile, facing the camera, plain pure white background so the person can be cut out, even soft lighting."
+    },
+    {
+      "target": "static/vuonai/gen/doanh-nghiep-hero.jpg",
+      "size": "1600x1000",
+      "prompt": "A Vietnamese trainer leading an AI training session for office staff in a company meeting room, everyone with laptops."
+    },
+    {
+      "target": "static/vuonai/gen/doanh-nghiep-1.jpg",
+      "size": "1400x1000",
+      "prompt": "Vietnamese office workers in a company training, one presenting a workflow on a screen, colleagues taking notes."
+    },
+    {
+      "target": "static/vuonai/gen/doanh-nghiep-2.jpg",
+      "size": "1400x1000",
+      "prompt": "A team of Vietnamese students presenting a project to two Vietnamese business people in a meeting room."
+    },
+    {
+      "target": "static/vuonai/gen/lo-trinh-hero.jpg",
+      "size": "1600x1000",
+      "prompt": "A small cohort of Vietnamese students learning together with one mentor around a table, laptops open, relaxed and focused."
+    },
+    {
+      "target": "static/vuonai/gen/lo-trinh-1.jpg",
+      "size": "1400x1000",
+      "prompt": "A Vietnamese student showing a finished project on a laptop to a Vietnamese mentor who is giving feedback."
+    },
+    {
+      "target": "static/vuonai/gen/lo-trinh-2.jpg",
+      "size": "1400x1000",
+      "prompt": "Vietnamese students celebrating after presenting projects at a demo day, a projector screen behind them with no readable text."
+    },
+    {
+      "target": "static/vuonai/gen/khoa-hoc-hoc-vien.jpg",
+      "size": "1200x1600",
+      "prompt": "Portrait orientation. A Vietnamese female university student, about 21, sitting at a wooden desk by a window with an open laptop and a notebook, turned toward the camera with a relaxed smile, plants in the background, soft daylight. No readable text on screen."
+    },
+    {
+      "target": "static/vuonai/gen/team-1.jpg",
+      "size": "1200x1500",
+      "prompt": "A Vietnamese man in his mid 40s, a university lecturer, short neat hair, wearing a dark green button-up shirt. Portrait orientation, chest-up portrait for a team page, subject centred with the face in the upper third, looking at the camera with a calm friendly expression, standing in a bright modern classroom with green plants softly blurred behind. No text anywhere."
+    },
+    {
+      "target": "static/vuonai/gen/team-2.jpg",
+      "size": "1200x1500",
+      "prompt": "A Vietnamese man around 40, a university lecturer with glasses, wearing a cream shirt under a dark green cardigan. Portrait orientation, chest-up portrait for a team page, subject centred with the face in the upper third, looking at the camera with a calm friendly expression, standing in a bright modern classroom with green plants softly blurred behind. No text anywhere."
+    },
+    {
+      "target": "static/vuonai/gen/team-3.jpg",
+      "size": "1200x1500",
+      "prompt": "A Vietnamese man in his mid 20s, a software engineer, wearing a dark green polo shirt. Portrait orientation, chest-up portrait for a team page, subject centred with the face in the upper third, looking at the camera with a calm friendly expression, standing in a bright modern classroom with green plants softly blurred behind. No text anywhere."
+    },
+    {
+      "target": "static/vuonai/gen/team-4.jpg",
+      "size": "1200x1500",
+      "prompt": "A Vietnamese man in his mid 20s with short hair, wearing a mustard yellow overshirt on a white t-shirt. Portrait orientation, chest-up portrait for a team page, subject centred with the face in the upper third, looking at the camera with a calm friendly expression, standing in a bright modern classroom with green plants softly blurred behind. No text anywhere."
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+packages:
+  - apps/*
+  # Dashboard (login, learner and admin screens) is kept as source for later.
+  # It needs the backend that was removed, so it is not installed or built yet.
+  - '!apps/dashboard'
+  - packages/*
+onlyBuiltDependencies:
+  - esbuild
+  - '@tailwindcss/oxide'
+# Block brand-new registry publishes for 24h (supply-chain cooldown).
+# Locked versions in pnpm-lock.yaml stay installable; this gates adds/updates.
+minimumReleaseAge: 1440

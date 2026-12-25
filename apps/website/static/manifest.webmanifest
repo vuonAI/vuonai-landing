@@ -1,0 +1,14 @@
+{
+  "name": "VuonAI",
+  "short_name": "VuonAI",
+  "description": "Nơi gieo hạt kỹ năng AI.",
+  "lang": "vi",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#f5f2ea",
+  "theme_color": "#1f3d2b",
+  "icons": [
+    { "src": "/logo-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/logo-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}

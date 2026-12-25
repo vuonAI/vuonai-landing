@@ -1,0 +1,64 @@
+import * as z from 'zod';
+
+export const ZCommunityQuestions = z.object({
+  orgId: z.guid('orgId must be a valid id')
+});
+
+export const ZCommunityQuestion = z.object({
+  slug: z.string().min(1, 'slug is required')
+});
+
+export const ZNewCommunityQuestion = z.object({
+  slug: z.string().min(1, 'slug is required'),
+  body: z.string().min(1, 'body is required'),
+  title: z.string().min(1, 'title is required'),
+  courseId: z.guid('courseId must be a valid id')
+});
+
+export const ZCreateCommunityQuestion = z.object({
+  body: z.string().min(1),
+  title: z.string().min(1),
+  courseId: z.string().optional()
+});
+
+export const ZGetCommunity = z.object({
+  id: z.coerce.number()
+});
+
+export const ZCommunityQuestionUpdate = z.object({
+  title: z.string().min(1, 'title is required'),
+  body: z.string().min(1, 'body is required'),
+  courseId: z.guid('courseId must be a valid id')
+});
+
+// --- comment
+export const ZCommunityCommentDelete = z.object({
+  id: z.string().min(1, 'id is required')
+});
+
+export const ZGetCommunityCommentQuestionId = z.object({
+  questionId: z.coerce.number()
+});
+
+export const ZCommunityComment = z.object({
+  body: z.string().min(1, 'body is required')
+});
+
+export const ZUpvotePost = z.object({
+  isQuestion: z.boolean()
+});
+
+export const ZUpvotePostParam = z.object({
+  id: z.union([z.string().min(1, 'id is required'), z.number().min(1, 'id is required')])
+});
+
+export type TNewCommunityQuestion = z.infer<typeof ZNewCommunityQuestion>;
+export type TCreateCommunityQuestion = z.infer<typeof ZCreateCommunityQuestion>;
+export type TCommunityQuestions = z.infer<typeof ZCommunityQuestions>;
+export type TCommunityQuestion = z.infer<typeof ZCommunityQuestion>;
+
+export type TCommunityComment = z.infer<typeof ZCommunityComment>;
+export type TUpvotePost = z.infer<typeof ZUpvotePost>;
+
+export type TCommunityCommentDelete = z.infer<typeof ZCommunityCommentDelete>;
+export type TGetCommunity = z.infer<typeof ZGetCommunity>;
