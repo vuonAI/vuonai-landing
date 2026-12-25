@@ -69,14 +69,22 @@ Mỗi trang dùng một bộ CSS và JavaScript tĩnh trong `apps/website/static
 - `/sitemap.xml`, `/sitemap.md`, `/robots.txt`, `/llms.txt`, `/llms-full.txt`: sinh lúc dựng từ dữ liệu trang, mã nguồn ở `apps/website/src/lib/server/site-resources.ts`.
 - Dữ liệu cấu trúc (tổ chức giáo dục, đường dẫn trang, câu hỏi thường gặp, khóa học) được chèn trong `+layout.svelte`, `faq-section.svelte` và trang Khóa học.
 
-## Đưa lên Cloudflare
+## Đưa lên mạng
+
+Bản dựng là trang tĩnh, chạy được trên Vercel hoặc Cloudflare. Tệp `apps/website/svelte.config.js` tự chọn bộ chuyển đổi: trên Vercel dùng `adapter-vercel`, còn lại dùng `adapter-cloudflare`.
+
+### Vercel
+
+Nhập repo vào Vercel là đủ. Tệp `vercel.json` ở thư mục gốc khai báo một dịch vụ duy nhất tên `website`, lấy mã ở `apps/website` và nhận mọi đường dẫn. `apps/dashboard` và `packages/ui` không được đưa lên: dashboard cần phần máy chủ chưa có, còn `packages/ui` là thư viện dùng chung.
+
+### Cloudflare
 
 ```bash
 pnpm build
 pnpm --filter @cio/website exec wrangler deploy
 ```
 
-Cấu hình nằm ở `apps/website/wrangler.jsonc`.
+Cấu hình nằm ở `apps/website/wrangler.jsonc`, tiêu đề HTTP ở `apps/website/_headers`.
 
 ## Nguồn gốc mã
 

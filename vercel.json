@@ -1,0 +1,24 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "services": {
+    "website": {
+      "root": "apps/website",
+      "framework": "sveltekit-1",
+      "buildCommand": "pnpm --filter \"@cio/website^...\" build && pnpm build"
+    }
+  },
+  "rewrites": [
+    {
+      "source": "/(.*)",
+      "destination": {
+        "service": "website"
+      }
+    }
+  ],
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [{ "key": "Link", "value": "</llms.txt>; rel=\"describedby\"; type=\"text/plain\"" }]
+    }
+  ]
+}

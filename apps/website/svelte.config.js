@@ -1,6 +1,7 @@
 import { escapeSvelte, mdsvex } from 'mdsvex';
 
-import adapter from '@sveltejs/adapter-cloudflare';
+import cloudflareAdapter from '@sveltejs/adapter-cloudflare';
+import vercelAdapter from '@sveltejs/adapter-vercel';
 import { dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import path from 'path';
@@ -39,13 +40,7 @@ const config = {
       },
       handleMissingId: 'warn'
     },
-    adapter: adapter({
-      config: 'wrangler.jsonc',
-      platformProxy: {
-        // Local / prerender access to wrangler bindings (including KV).
-        persist: { path: './.wrangler/state' }
-      }
-    }),
+    adapter: process.env.VERCEL ? vercelAdapter() : cloudflareAdapter({ config: 'wrangler.jsonc' }),
     alias: {
       $lib: path.resolve('./src/lib'),
       '$src/tools': path.resolve('./node_modules/@cio/ui/src/tools/index.ts'),
