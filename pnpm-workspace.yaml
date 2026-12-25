@@ -10,3 +10,6 @@ onlyBuiltDependencies:
 # Block brand-new registry publishes for 24h (supply-chain cooldown).
 # Locked versions in pnpm-lock.yaml stay installable; this gates adds/updates.
 minimumReleaseAge: 1440
+# Run scripts on Node 24 even when the shell has another version (see .nvmrc).
+# This lives here, not in .npmrc, because Vercel rejects use-node-version in .npmrc.
+useNodeVersion: 24.22.1
