@@ -1,7 +1,9 @@
 <script lang="ts">
   import type { Snippet } from 'svelte';
   import type { UseCase } from '$lib/data/use-cases';
+  import CompaniesStrip from '$lib/components/homepage/companies-strip.svelte';
   import CtaSection from '$lib/components/homepage/cta-section.svelte';
+  import StoryCarousel from '$lib/components/homepage/story-carousel.svelte';
 
   let { useCase, afterFeatures }: { useCase: UseCase; afterFeatures?: Snippet } = $props();
 </script>
@@ -30,6 +32,8 @@
     </div>
   </div>
 </section>
+
+<CompaniesStrip heading={useCase.strip?.heading} items={useCase.strip?.items} />
 
 <section class="kg-sec" id="features" aria-labelledby="grid-title">
   <div class="k-head" data-rv>
@@ -78,5 +82,7 @@
     </article>
   {/each}
 </section>
+
+<StoryCarousel toneWord="VuonAI." />
 
 <CtaSection />

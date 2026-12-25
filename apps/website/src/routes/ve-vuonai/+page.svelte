@@ -2,7 +2,9 @@
   import { onMount } from 'svelte';
   import PrototypeHead from '$lib/components/homepage/prototype-head.svelte';
   import FaqSection from '$lib/components/homepage/faq-section.svelte';
+  import CompaniesStrip from '$lib/components/homepage/companies-strip.svelte';
   import CtaSection from '$lib/components/homepage/cta-section.svelte';
+  import StoryCarousel from '$lib/components/homepage/story-carousel.svelte';
   import { loadPrototypeScripts } from '$lib/utils/load-prototype-scripts';
 
   type TeamMember = {
@@ -139,6 +141,8 @@
       </div>
     </div>
   </section>
+
+  <CompaniesStrip />
 
   <section
     class="mx-auto mb-3 max-w-[var(--max)] rounded-[var(--radius)] px-14 py-[88px] max-[960px]:px-7 max-[960px]:py-16 max-sm:px-4 max-sm:py-14"
@@ -829,6 +833,8 @@
   </section>
 
   <FaqSection />
+
+  <StoryCarousel toneWord="VuonAI." />
 
   <CtaSection />
 </main>

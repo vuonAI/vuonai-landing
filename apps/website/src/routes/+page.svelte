@@ -1,7 +1,9 @@
 <script>
   import { onMount } from 'svelte';
   import { browser } from '$app/environment';
+  import CompaniesStrip from '$lib/components/homepage/companies-strip.svelte';
   import CtaSection from '$lib/components/homepage/cta-section.svelte';
+  import StoryCarousel from '$lib/components/homepage/story-carousel.svelte';
   import RecordingCourseReel from '$lib/components/homepage/recording-course-reel.svelte';
   import OnboardingLead from '$lib/components/homepage/onboarding-lead.svelte';
   import TrainingInTheTicket from '$lib/components/homepage/training-in-the-ticket.svelte';
@@ -470,6 +472,8 @@
       {/if}
     </div>
   </section>
+
+  <CompaniesStrip />
 
   <section class="float" id="float" aria-label="Vì sao có VuonAI">
     <div class="float-stick">
@@ -2023,6 +2027,8 @@
   </section>
 
   <Academies />
+
+  <StoryCarousel toneWord="VuonAI." sectionClass="rails block" />
 
   <CtaSection />
 </main>

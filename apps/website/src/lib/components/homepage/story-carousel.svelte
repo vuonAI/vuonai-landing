@@ -8,7 +8,7 @@
     sectionClass?: string;
   }
 
-  let { heading = 'See what people say about', toneWord, sectionClass = 'ab-sec' }: Props = $props();
+  let { heading = 'Mỗi level, bạn làm ra một sản phẩm ở', toneWord, sectionClass = 'ab-sec' }: Props = $props();
 
   const MAX_RATING = 5;
   const MIN_TESTIMONIALS_FOR_TWO_ROWS = 6;
@@ -71,7 +71,7 @@
       </span>
     </figcaption>
     {#if testimonial.rating}
-      <span class="tm-stars" role="img" aria-label="Rated {testimonial.rating} out of {MAX_RATING}">
+      <span class="tm-stars" role="img" aria-label="{testimonial.rating} trên {MAX_RATING} sao">
         {#each { length: MAX_RATING } as _, starIndex (starIndex)}
           <svg
             class="tm-star"
@@ -92,7 +92,7 @@
   </figure>
 {/snippet}
 
-<section class={sectionClass} id="story" aria-label="Customer stories">
+<section class={sectionClass} id="story" aria-label="Sản phẩm cuối mỗi level">
   <h2 class="h2 story-h" data-split data-rv>{heading} <span class="tone">{toneWord}</span></h2>
   <div class="tm-marquee" data-in data-rv>
     {#each rows as row, rowIndex (rowIndex)}

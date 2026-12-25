@@ -4,6 +4,7 @@
   import { loadPrototypeScripts } from '$lib/utils/load-prototype-scripts';
   import { JsonLd } from 'svelte-meta-tags';
   import CtaSection from '$lib/components/homepage/cta-section.svelte';
+  import StoryCarousel from '$lib/components/homepage/story-carousel.svelte';
   import { SITE_NAME, SITE_ORIGIN } from '$lib/data/site-origin';
   import { LINES } from '$lib/data/vuonai';
   import FaqSection from '$lib/components/homepage/faq-section.svelte';
@@ -597,5 +598,6 @@
   </section>
 
   <FaqSection />
+  <StoryCarousel toneWord="VuonAI." sectionClass="rails block" />
   <CtaSection />
 </main>

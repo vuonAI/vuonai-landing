@@ -55,5 +55,33 @@ Kiểm tra điều khoản trên trang của từng ảnh trước khi dùng và
 | `static/vuonai/gen/hero-person-2.webp` | https://www.pexels.com/photo/9158368/ |
 | `static/vuonai/gen/hero-person-3.webp` | https://www.pexels.com/photo/9655047/ |
 | `static/vuonai/gen/hero-person-4.webp` | https://www.pexels.com/photo/24389353/ |
+| `static/vuonai/stock/level-1-thu-vien.jpg` | https://www.pexels.com/photo/32526073/ |
+| `static/vuonai/stock/level-2-nhom-ba.jpg` | https://www.pexels.com/photo/7972949/ |
+| `static/vuonai/stock/level-3-quanh-may.jpg` | https://www.pexels.com/photo/7988216/ |
+| `static/vuonai/stock/level-4-bang-ghi-chu.jpg` | https://www.pexels.com/photo/4623465/ |
+| `static/vuonai/stock/ket-trai-an-mung.jpg` | https://www.pexels.com/photo/7988239/ |
+| `static/vuonai/stock/nhom-ban-dai.jpg` | https://www.pexels.com/photo/7651637/ |
+| `static/vuonai/stock/doi-du-an.jpg` | https://www.pexels.com/photo/7413888/ |
+| `static/vuonai/stock/chu-de-hoc-doi.jpg` | https://www.pexels.com/photo/7777667/ |
+| `static/vuonai/stock/chu-de-ngoai-san.jpg` | https://www.pexels.com/photo/5553051/ |
+| `static/vuonai/stock/chu-de-ben-may.jpg` | https://www.pexels.com/photo/8518616/ |
+| `static/vuonai/stock/chu-de-mentor.jpg` | https://www.pexels.com/photo/8101753/ |
+| `static/vuonai/stock/ung-dung-hero.jpg` | https://www.pexels.com/photo/37559654/ |
+| `static/vuonai/stock/ung-dung-1.jpg` | https://www.pexels.com/photo/8199759/ |
+| `static/vuonai/stock/ung-dung-2.jpg` | https://www.pexels.com/photo/8546800/ |
+| `static/vuonai/stock/ky-thuat-hero.jpg` | https://www.pexels.com/photo/7988745/ |
+| `static/vuonai/stock/ky-thuat-1.jpg` | https://www.pexels.com/photo/5530515/ |
+| `static/vuonai/stock/ky-thuat-2.jpg` | https://www.pexels.com/photo/34774313/ |
+| `static/vuonai/stock/khu-vuon-1.jpg` | https://www.pexels.com/photo/5527542/ |
+| `static/vuonai/stock/khu-vuon-2.jpg` | https://www.pexels.com/photo/16420473/ |
+| `static/vuonai/stock/khu-vuon-3.jpg` | https://www.pexels.com/photo/8055482/ |
+| `static/vuonai/stock/workshop-1.jpg` | https://www.pexels.com/photo/8761559/ |
+| `static/vuonai/stock/workshop-2.jpg` | https://www.pexels.com/photo/7989089/ |
+| `static/vuonai/stock/workshop-3.jpg` | https://www.pexels.com/photo/6913220/ |
+| `static/vuonai/stock/workshop-4.jpg` | https://www.pexels.com/photo/16323394/ |
+| `static/vuonai/stock/workshop-5.jpg` | https://www.pexels.com/photo/5530437/ |
+| `static/vuonai/stock/workshop-6.jpg` | https://www.pexels.com/photo/8636594/ |
+| `static/vuonai/stock/workshop-chu-de.jpg` | https://www.pexels.com/photo/7120866/ |
+| `static/vuonai/stock/workshop-nhom.jpg` | https://www.pexels.com/photo/7652048/ |
 
-Bốn ảnh `hero-person-*.webp` ở hero trang chủ đã được tách nền. Bốn ảnh mục Đội ngũ (`static/vuonai/gen/team-*.jpg`) vẫn là ảnh minh họa do AI sinh, chưa thay.
+Bốn ảnh `hero-person-*.webp` ở hero trang chủ đã được tách nền. Bốn ảnh mục Đội ngũ (`static/vuonai/gen/team-*.jpg`) vẫn là ảnh minh họa do AI sinh, chưa thay. Các ảnh trong `static/vuonai/stock/` dùng cho những trang mở thêm từ menu: hai hướng học, năm chặng lộ trình, Khu vườn và Workshop.

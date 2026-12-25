@@ -3,6 +3,7 @@
   import PrototypeHead from '$lib/components/homepage/prototype-head.svelte';
   import FaqSection from '$lib/components/homepage/faq-section.svelte';
   import CtaSection from '$lib/components/homepage/cta-section.svelte';
+  import StoryCarousel from '$lib/components/homepage/story-carousel.svelte';
   import { loadPrototypeScripts } from '$lib/utils/load-prototype-scripts';
   import {
     CLOUD_PLANS,
@@ -170,6 +171,8 @@
   </section>
 
   <FaqSection />
+
+  <StoryCarousel toneWord="VuonAI." />
 
   <CtaSection />
 </main>

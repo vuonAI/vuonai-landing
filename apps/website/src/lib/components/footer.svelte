@@ -15,9 +15,9 @@
       title: 'Khóa học',
       href: '/khoa-hoc',
       links: [
-        { label: 'AI ứng dụng', href: '/khoa-hoc' },
-        { label: 'AI kỹ thuật', href: '/khoa-hoc' },
-        { label: 'Workshop AI ngắn hạn', href: '/khoa-hoc' },
+        { label: 'AI ứng dụng', href: '/ai-ung-dung' },
+        { label: 'AI kỹ thuật', href: '/ai-ky-thuat' },
+        { label: 'Workshop AI ngắn hạn', href: '/workshop' },
         { label: 'Đào tạo AI cho doanh nghiệp', href: '/doanh-nghiep' }
       ]
     },
@@ -28,7 +28,7 @@
         { label: 'Hạt giống vườn AI', href: '/lo-trinh' },
         { label: 'Bốn level, mỗi level một sản phẩm', href: '/lo-trinh' },
         { label: 'Học phí và chính sách', href: '/hoc-phi' },
-        { label: 'Câu hỏi thường gặp', href: '/hoc-phi' }
+        { label: 'Câu hỏi thường gặp', href: '/cau-hoi-thuong-gap' }
       ]
     },
     {

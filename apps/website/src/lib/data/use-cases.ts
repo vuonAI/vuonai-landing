@@ -15,6 +15,7 @@ export interface UseCase {
   kgSub: string;
   kgCards: UseCaseCard[];
   ctas: Array<{ label: string; href: string }>;
+  strip?: { heading: string; items: string[] };
   fcCards: Array<{ title: string; desc: string; caption: string; pill: string; image: string; features: string[] }>;
 }
 
